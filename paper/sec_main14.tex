@@ -1,0 +1,259 @@
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=\columnwidth]{figs/fig1_v13.pdf}
+  \caption{\textbf{Three parties to a shared error.} (a) Keys: mean error correlation of two models on MMLU by MMLU's key and by the experts' corrected key, for earlier models by accuracy and for twelve frontier models; dotted: the best earlier models by the experts' key. (b) Teachers: error correlation with an LLM judge of its own student, of the student of the real judge most like it, and of the student of its placebo, which has the judge's accuracy and taste for length and nothing else of its judgment. (c) Graders: rank correlation of the order of thirteen groups of students with the human vote's, mean over three bases (markers: each base), graded by one judge, by all judges, or by recusal (\cref{sec:meet}); dashed: the best single judge, picked with labels. Bars: 95\% intervals over questions (a) and test pairs (b, c).}
+  \label{fig:front}
+\end{figure}
+
+\section{Introduction}
+\label{sec:intro}
+
+Ask a frontier model how long the subkey of each round of the DES cipher is, and it answers 48 bits. We asked twelve models from three labs, and all twelve answered 48. The answer key of MMLU says 56. A leaderboard therefore records twelve errors, and anyone who compares the models finds that all twelve failed on the same question. Either twelve models made one mistake, or one key did.\footnote{The key did. The standard gives each round ``a 48-bit block $K_n$ which is a permuted selection of bits from KEY'' (FIPS~46-1).}
+
+This is not a curiosity. On \VunanAll{} MMLU questions all twelve models give one answer and the key another, and wherever experts or published sources can settle the question, the key is wrong: \VunanSettled{} times out of \VunanSettled. These questions are \VpctUnan\% of the ones we use, yet they carry \VcovUnan\% of the covariance of the twelve models' errors (\cref{fig:keys}a).
+
+That models fail together is well documented. Across hundreds of LLMs, two models that miss a question usually choose the same wrong answer, the more so if both are accurate, and LLM judges favour models whose errors resemble their own \citep{kim2025correlated,goel2025great,panickssery2024llm}. The overlap limits every remedy that uses one model to check another: a panel of judges \citep{verga2024replacing}, an ensemble of reward models \citep{coste2024reward}, one model overseeing another. It is read as a fact about the models. In the words of a recent title, great models think alike \citep{goel2025great}.
+
+We ask whose mistakes these are. A shared error has three parties: two models that agree, and a reference that disagrees with them (\cref{sec:setup}). It can therefore be made on either side, by the reference, or by whatever made the two models agree, such as a teacher whose labels both learned from. We change each party in turn and hold the rest fixed. Shared errors, we find, are made by keys, teachers and graders before they are made by models.
+
+\textbf{One law runs through all three.} As models improve, learn from teachers, or are pooled by graders, independent errors wash out and shared tilts, errors made the same way every time, concentrate. A better model sheds its own errors but keeps its key's, so two models that never err share every error the key makes. A student drops its teacher's noise and keeps its tilt. A panel of graders cancels its members' independent errors and adds up the tilts they share. Wherever the tilt sits, in the key, the labels or the grader, the better models get, the more of what they share is made by us (\cref{fig:law}).
+\begin{itemize}[leftmargin=1.2em,itemsep=2pt,topsep=2pt]
+\item \textbf{Keys} (\cref{sec:graded}). A wrong key marks every model wrong on the same question, and as models improve, wrong keys become more of what they miss: they are \VbestShareKnown\% of the misses of the most accurate model. By MMLU's key, frontier models err more alike than the best earlier models. By the experts' corrected key, they do not (\VphiRedux{} against \VphiReduxHelmTop; \cref{fig:front}a), and we prove that the correlation a wrong key forces grows as models improve (\cref{prop:monotone}). Cleaning fourteen saturated benchmarks doubles the independent evidence in a leaderboard of 17 models.
+\item \textbf{Teachers} (\cref{sec:taught}). We assign the teacher. Twelve LLM judges label the same 15{,}000 pairs of chatbot responses, and \VnStud{} reward models learn from one judge's labels, from a placebo with that judge's accuracy and taste for length, or from human votes. Every judge passes its errors to its students, beyond its placebo on every base and, in \VmcPosAll{} of \VmcNAll{} cases, beyond the real judge most like it (\cref{fig:front}b). Better students borrow more: from 1.7B to 8B, the share of a student's errors that its teacher also makes rises from \VtrShareT\% to \VtrShareL\%, \nosign\VtrDmh{} points more than for the students of human votes. Alike teachers make alike students (\cref{thm:inherit}), the 142 public reward models count as \VpoolEq{} independent ones, and a pool can be priced before it is built (\cref{prop:price}).
+\item \textbf{Graders} (\cref{sec:meet}). Whoever grades, wins. Thirteen graders, the twelve judges and the human vote, crown \VgrChampT{} different champions among thirteen groups of students, and no judge ranks the students of human votes above \VflipHBest. The crown grows with the students, from \VgainSixT{} points at 1.7B to \VgainSixL{} at 8B for the six judges with students at both sizes, and judges favour their own makers' chatbots on a public leaderboard too. Averaging the judges keeps the crown. Recusal removes it: it grades each model only with the judges unrelated to it, finds them from the judges' own agreement without human labels, and ranks the students of human votes first on every base (\cref{fig:front}c, \cref{prop:recuse}).
+\end{itemize}
+
+\section{Three parties to a shared error}
+\label{sec:setup}
+
+Model $j$ gives item $i$ an answer $y_{ij}$, a reference gives $r_i$, and the model errs against the reference when the two differ: $m_{ij}=\mathbb 1[y_{ij}\ne r_i]$. A leaderboard sees $m$. Where the truth $t_i$ is known, we also write $e_{ij}=\mathbb 1[y_{ij}\ne t_i]$. We measure how alike two models err by the correlation of their errors over items, $\phi_{jl}=\corr(m_j,m_l)$. To locate their shared error we split its covariance over the items: the share that a set of items carries is the sum over them of $(m_{ij}-\bar m_j)(m_{il}-\bar m_l)$, divided by the same sum over all items. On a question with two options, two models are both wrong exactly when they agree with each other and the reference disagrees with them:
+\begin{equation}
+P(m_j{=}m_l{=}1)=\underbrace{P(y_j{=}y_l)}_{\text{agreement}}\cdot\underbrace{P(r\ne y_j\mid y_j{=}y_l)}_{\text{the reference disagrees}}.\label{eq:three}
+\end{equation}
+The identity names the two places to intervene. A teacher that two models share moves both factors: it makes them agree more often, and it changes on which items they agree. \Cref{sec:graded} changes the reference and holds the models fixed. \Cref{sec:taught} changes a model's teacher and holds everything else fixed; it also measures agreement, which needs no reference. \Cref{sec:meet} makes the teacher the reference. With more options, \cref{eq:three} covers the joint misses on the same wrong option, which are \Vsame\% of the joint misses of frontier models on MMLU.
+
+\textbf{What a reference adds.} Let $F$ mark the items on which the reference is wrong, a share $\eta$. Write $C^m_{jl}$ and $C^e_{jl}$ for the covariances of two models' errors against the reference and against the truth, and $C^{m|F}_{jl}$, $C^{e|F}_{jl}$ for the same over the flawed items.
+
+\begin{lemma}[What a reference adds]\label{thm:root}
+For every pair, with no assumption on how models and reference depend on one another,
+\begin{align}
+C^m_{jl}-C^e_{jl}={}&\eta\,\big[C^{m|F}_{jl}-C^{e|F}_{jl}\big]\nonumber\\
+&+\eta(1-\eta)\big[\Delta^m_j\Delta^m_l-\Delta^e_j\Delta^e_l\big],\label{eq:root}
+\end{align}
+where $\Delta^m_j=\E[m_j\mid F{=}1]-\E[e_j\mid F{=}0]$ and $\Delta^e_j=\E[e_j\mid F{=}1]-\E[e_j\mid F{=}0]$.
+\end{lemma}
+
+\Cref{eq:root} is the law of total covariance over $F$ (proofs in \cref{app:proofs}). Its second term needs only each model's own error rates, and its first is zero when models err independently given $F$. With two answers, what a reference adds has a sign.
+
+\begin{corollary}[Inflate or hide]\label{cor:sign}
+With two answers, let $q_j=\E[e_j\mid F{=}1]$ be the share of the flawed items on which model $j$ sides with the reference. Then
+\begin{align}
+\E[m_j]-\E[e_j]&=\eta\,(1-2q_j),\label{eq:sign1}\\
+\E[m_jm_l]-\E[e_je_l]&=\eta\,(1-q_j-q_l).\label{eq:sign}
+\end{align}
+A reference inflates the error and the shared error of models that leave its errors ($q_j<\tfrac12$, $q_j+q_l<1$) and hides those of models that follow them.
+\end{corollary}
+
+A wrong key does the first to every model it grades. A teacher that grades its own students does the second: by \cref{eq:sign1} it raises their grade by $\eta(2q-1)$. Here $\eta$ is the share of items on which teacher and truth differ, and $q$ the share of those on which a student sides with its teacher.
+
+\textbf{What a pool is worth.} If $k$ evaluators have errors of equal variance with mean pairwise correlation $\bar\rho>0$, the mean of their votes has the error variance of the mean of
+\begin{equation}
+\neff=\frac{k}{1+(k-1)\bar\rho}\;\le\;\frac1{\bar\rho}\label{eq:neff}
+\end{equation}
+independent evaluators \citep{kish1965survey}. Errors that a pool shares cap the evidence it holds, however large it grows.
+
+\paragraph{Data.} We use public per-item results for MMLU \citep{hendrycks2021measuring,liang2023holistic,gema2025mmlu}, for hand-cleaned benchmarks \citep{vendrow2025large} and for reward models \citep{malik2026rewardbench2}. We add three things of our own: the answers of twelve frontier models to MMLU, a check of disputed keys against published sources, and the labels of twelve judges on 15{,}000 pairs of responses. On those labels, on placebos and on human votes we train \VnStud{} reward models. \Cref{app:limits} gives every headline number with its 95\% interval (\cref{tab:evidence}) and the scope of each result.
+
+\section{Keys: graded alike}
+\label{sec:graded}
+
+A wrong key is a tilt that every model it grades shares, and as models improve it becomes more of what they share.
+
+\subsection{When strong models agree against the key}
+\label{sec:mmlu}
+
+\textbf{Experts audited every question.} MMLU-Redux's experts re-annotated MMLU and corrected \mWrongN{} keys among the 5{,}406 questions we use \citep{gema2025mmlu}. Their audit does not depend on how models answer, so it measures the key's part in every group of models alike. We take the stored answers of 79 earlier models from HELM \citep{liang2023holistic} and add twelve current models, four each from Anthropic, Google and OpenAI, at their lowest reasoning setting (\cref{app:mmlu}).
+
+\textbf{Where all twelve agree against the key, every key that can be checked is wrong.} On \VunanAll{} questions all twelve frontier models give one answer and the key another (\cref{tab:examples} shows four). The experts had already corrected \VunanRedux{} of these keys. For the other \VunanLeft, which they had kept, we looked for a published source that decides between the two answers. The sources include a NIST standard, NASA, two Federal Reserve Banks, the World Health Organization, encyclopedias, textbooks and the texts the questions cite (\cref{tab:sources} quotes each passage). The sources show \VsrcWrong{} of these keys wrong and uphold none; \VsrcOpen{} stay open. A blind crowd check agrees. Workers judged one option at a time without knowing whose it was, and with their noise modelled on control questions, the key's option is right on an estimated 12\% of these questions and the models' on 78\% (\cref{app:mmlu}). So the key is wrong on all \VunanSettled{} questions that can be settled, and the models are right on \VunanModelsRight{} of them.
+
+\begin{table}[t]
+\caption{Four of the \VunanAll{} questions, with the key, the answer of all twelve frontier models and the deciding source (\cref{tab:sources} quotes each). The blind crowd check upheld the first key, and one other; the sources show both wrong.}
+\label{tab:examples}
+\centering\scriptsize
+\input{tab_examples8}
+\end{table}
+
+\textbf{Agreement is the signal.} The more strong models agree against a key, the likelier the key is wrong. The experts' audit, which did not depend on the models, shows it (\cref{fig:keys}b). The experts corrected \VunanRTwo\% of the keys that at least two frontier models contradict with one answer, \VunanREight\% of those that at least eight contradict, and \VunanRTwelve\% of those that all twelve contradict. With the sources, \VunanSettled{} of these \VunanAll{} keys are wrong. Agreement of all twelve alone flags \VunanRedux{} of the experts' \mWrongN{} corrections.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figs/fig2_v13.pdf}
+  \caption{\textbf{Keys.} (a) The error covariance of twelve frontier models, split over the questions (counts above the bars) by how many of the models give one and the same answer against the key, and by what is known of the key. (b) Among the questions on which at least $k$ of the twelve give one answer against the key, the share whose key MMLU-Redux's experts corrected (squares); for $k=12$, the share wrong by the experts or by a published source, \VunanSettled{} of \VunanAll{} (diamond). (c) Questions that two models both miss, per pair, among the experts' \mWrongN{} wrong keys and among the other questions, for earlier models by accuracy and for the frontier models. Bars: 95\% intervals over questions (b) and over models and questions (c).}
+  \label{fig:keys}
+\end{figure}
+
+\subsection{Correcting the key}
+\label{sec:short}
+
+\textbf{Wrong keys are much of what the best models miss.} The most accurate model, \VbestName, misses \VbestMiss{} questions, and \VbestMissKnown{} of them (\VbestShareKnown\% \VbestShareKnownCi) have a key known to be wrong; for the least accurate of the twelve, the share is \VworstShareKnown\%. A model that answered every question correctly would score at most \Vceiling\% by MMLU's key, and \VbestName{} scores \VbestAcc\%. Of the questions that two frontier models both miss, \VkeyFront\% \VkeyFrontCi{} have a key known to be wrong.
+
+\textbf{The better the models, the more correcting the key removes.} Correcting the experts' \mWrongN{} keys removes \VremHelmLowD\% of the error covariance of two earlier models below 70\% accuracy, \VremHelmTopD\% of two above 80\%, and \VremFrontD\% of the twelve frontier models'. The frontier's share exceeds that of the best earlier models by \nosign\VremdD{} \VremdDCi{} points when models and questions are resampled. Correcting all \VnWrongAll{} keys known to be wrong removes \VcovSrc\% \VcovSrcCi.
+
+\textbf{A few questions carry most of it.} The \VpctAgEight\% of questions on which at least eight frontier models agree against the key carry \VcovAgEight\% \VcovAgEightCi{} of their error covariance (\cref{fig:keys}a).
+
+\subsection{Why the key matters more as models improve}
+\label{sec:root}
+
+\textbf{Wrong keys stay while other misses fall} (\cref{fig:keys}c). Two weak earlier models both miss about as many of the experts' \mWrongN{} questions as two frontier models do (\VcntRHelmLow{} against \VcntRFront), while their other joint misses fall from \VcntOHelmLow{} to \VcntOFront. Wrong keys catch every model alike, so as models improve they become a larger part of what remains. With $F$, $\eta$, $m_j$ and $e_j$ as in \cref{sec:setup}:
+
+\begin{proposition}[A wrong key forces more correlation on better models]\label{prop:monotone}
+Let $0<\eta<1$ and let two models err independently given $F$. Let $x_j=\E[e_j\mid F{=}0]$ be model $j$'s error rate where the reference is right and $a_j=\E[m_j\mid F{=}1]$ the rate at which it departs from the reference where the reference is wrong, with $x_j<a_j$ for both models. Their measured errors have correlation
+\begin{equation}
+\phi^F_{jl}=\frac{\eta(1-\eta)\,(a_j-x_j)(a_l-x_l)}{\sqrt{\bar m_j(1-\bar m_j)\,\bar m_l(1-\bar m_l)}},\label{eq:forced}
+\end{equation}
+with $\bar m_j=(1-\eta)x_j+\eta a_j$. It is strictly decreasing in $x_j$ and in $x_l$, strictly increasing in $a_j$ and in $a_l$, and equal to one at $x_j=x_l=0$, $a_j=a_l=1$.
+\end{proposition}
+
+A model improves by lowering $x$ and by raising $a$, and each step raises the correlation that the key forces between it and every other model. Two models that never err have error correlation exactly one against a flawed key: every miss they have left is the key's. The numerator is the covariance that an imperfect reference induces between two tests that are independent given the truth \citep{vacek1985effect}; \cref{prop:monotone} gives the direction in which it moves as models improve.
+
+\textbf{MMLU follows \cref{prop:monotone}.} Through the second term of \cref{eq:root}, the experts' wrong keys add \VkeyPartFront{} \VkeyPartFrontCi{} to the error correlation of two frontier models, four times as much as for two earlier models above 80\% accuracy (\VkeyPartHelmTop), while the first term is negligible (\VwithinFront). Correcting the keys lowers the frontier's correlation only from \VphiOFront{} to \VphiRFront, less than the keys add, because it also lowers each model's error rate, and with it the variance that the covariance is divided by. From each model's own rates alone, \cref{eq:root} predicts the change for all \VfitPairs{} pairs of the 91 models: predicted and observed changes correlate at $r=\VfitR$, and at \VfitOos{} \VfitOosCi{} on held-out questions (\cref{cor:kopt}, \cref{app:proofs}).
+
+\textbf{The frontier's extra error correlation is the key's.} By MMLU's key, the frontier models' errors correlate more than those of the \VparNTop{} earlier models above 80\% accuracy (\VphiOrig{} against \VphiOrigHelmTop). By the experts' key they do not (\VphiRedux{} against \VphiReduxHelmTop). Correcting the keys takes \nosign\VparKey{} \VparKeyCi{} more from the frontier's correlation than from theirs, more than the whole difference of \nosign\VparGapO. What the key does not explain is which wrong answer two models pick. With every known wrong key corrected, two frontier models that both miss a question still choose the same wrong answer \VsameFullFront\% of the time, against \VsameFullHelmTop\% for the best earlier models \citep{kim2025correlated}; that share is the models' own. With reasoning on, the picture is the same (\cref{app:reason}).
+
+\subsection{Beyond MMLU}
+\label{sec:beyond}
+
+\textbf{MMLU is not special.} Platinum Benchmarks re-examined by hand every item of fifteen saturated benchmarks that some frontier model got wrong \citep{vendrow2025large}. On the fourteen with stored outputs, we score 17 models of eight labs against the original and the cleaned targets. Cleaning removes \cShare\% \VplatShareCi{} of the error covariance on the eleven sets with one answer per question. Over all fourteen sets, the 17 models amount to \cNeffOrig{} independent models by the original targets and \cNeffClean{} by the cleaned ones (\cref{eq:neff}). Cleaning a benchmark doubles the independent evidence in its leaderboard.
+
+\textbf{Nor is it special to multiple choice.} The same holds for free-form answers (\cref{app:human}). For 6{,}513 answers to quiz questions, the reference is a string key read by a Claude model, and two graders, Claude Opus~5.5 and Fable~5.2, judge the same answers. Where a grader disagrees with the reference and two crowd workers agree on the case, they side with the grader on \aSide{} of \aSideOf{} answers, and on \aInfl\% of all answers the reference is wrong while both graders are right. A reference of the graders' own family also hides errors (\cref{eq:sign}). On answers where the reference and both graders agree, panels of five new workers found all three wrong \aUp{} times, every time among the \aUpOf{} answers on which judges of other labs dissent and never among the \aNoneOf{} others (Fisher's exact test, $p=\aP$).
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig3_v11.pdf}
+  \caption{\textbf{Teachers and graders.} (a) Each judge's error correlation with its own student and with its placebo's student, on three base models: twelve judges on SmolLM2-1.7B and OLMo-2-1B, six on Llama-3.1-8B (\cref{tab:judges} names the judges). (b) SmolLM2-1.7B: a student's error correlation with a judge, by the judge's tie to the student's teacher (the teacher, its series partner, another judge of its group, a judge of the other group), for the students of judges and of placebos; bars, means over teachers; dots, teachers. (c) Whoever grades, wins: thirteen graders (twelve judges and people) rank thirteen groups of students on SmolLM2-1.7B by agreement with the grader's labels; darker is a higher rank, and each grader's own students are outlined.}
+  \label{fig:teach}
+\end{figure*}
+
+\section{Teachers: taught alike}
+\label{sec:taught}
+
+A teacher's tilt is shared by every student that learns from its labels; its noise is not.
+
+\subsection{Swapping the teacher}
+\label{sec:swap}
+
+Twelve LLM judges label the same 15{,}000 Chatbot Arena battles, pairs of responses with a human vote \citep{chiang2024chatbot}. Six judges are served through APIs (two each of Claude, Gemini and GPT models) and six have open weights (two each of Qwen, Phi and Granite). The two judges of one product line form a \emph{series}, and the API and the open-weight judges form two \emph{groups}. Each judge teaches reward models, its students, on its labels. All students on a base train on the same 12{,}000 pairs in the same order, so between two students only the labels differ. The bases come from three families: SmolLM2-1.7B (three seeds per judge), OLMo-2-1B and, for one judge of each series, Llama-3.1-8B, each fine-tuned with LoRA.
+
+Each judge also has a \emph{placebo}: the human vote, flipped at random at the judge's own rate of disagreement with it, separately for the pairs where the human prefers the longer response and where it prefers the shorter. A placebo has its judge's accuracy and taste for length, and nothing else of its judgment. Placebos and human votes have students too, \VnStud{} reward models in all, on these three bases and SmolLM2-360M (\cref{app:wave}). An error is a preference that differs from the human vote, on the \swTest{} held-out pairs that carry every judge's label.
+
+\subsection{A student repeats its teacher's errors}
+\label{sec:repeat}
+
+\textbf{Every judge passes its errors on.} On SmolLM2-1.7B, a student's errors correlate \VownT{} with its teacher's, against \VplacT{} for the student of the teacher's placebo. The difference is positive for every judge on every base (\cref{fig:teach}a, \cref{tab:judges}): \VgapT{} \VgapTJ{} across judges here, \VgapO{} on OLMo-2-1B and \VgapL{} on Llama-3.1-8B. No reference is needed to see it. A judge agrees with its own student on \VagOwnTD\% of the test pairs and with its placebo's student on \VagPlacTD\%.
+
+\textbf{A learnable control gives the same answer.} For each judge we take the judge of another series most like it in accuracy and in taste for length, at most \VmcDistMax{} points apart on the two (\cref{app:graders}). A judge's errors correlate \VmcOwnT{} with its own student's and \VmcMatchT{} with the student of the judge most like it. Its own student is the closer in \VmcPosAll{} of \VmcNAll{} cases over the three bases (\VmcGapT{} \VmcGapTCi{} on SmolLM2-1.7B).
+
+\textbf{The closer the judge, the more it shares} (\cref{fig:teach}b). A student's errors correlate \VkinOwnT{} with its teacher, \VkinPartT{} with its teacher's series partner, \VkinKindT{} with the other judges of its teacher's group and \VkinOtherT{} with the judges of the other group. The placebo's student correlates about \VkinZOwnT{} with every judge of its judge's group, which shares its taste for length (\cref{app:moreapi}). The part that belongs to the teacher alone, its own student against its series partner's, is \VdOwnPartT{} \VdOwnPartTCi{} on SmolLM2-1.7B and \VdOwnPartL{} on Llama-3.1-8B.
+
+\textbf{Better students borrow more.} From 1.7B to 8B, the share of a student's errors that its teacher also makes rises from \VtrShareT\% to \VtrShareL\%, \nosign\VtrDmh{} \VtrDmhCi{} points more than for the students of human votes. Over the same step, the judge's credit to its own students grows by \nosign\VtrDgain{} \VtrDgainCi{} points (\cref{app:graders}). Measured against the largest correlation that their error rates allow, the teacher's margin does not shrink as students grow (\cref{app:wave}).
+
+\subsection{Why a student keeps its teacher's judgment}
+\label{sec:why}
+
+A placebo leaves no mark because a student learns what is predictable in its teacher's labels, and a coin flip is not.
+
+\begin{lemma}[What a student inherits]\label{thm:inherit}
+Let a teacher label an item with features $z$ by $\ell\in\{-1,1\}$, and let $t(z)=\E[\ell\mid z]$ be its \emph{tendency}. The student that predicts the teacher's label best is $s(z)=\operatorname{sign}t(z)$. Hence (i) \emph{noise is dropped}: flipping each label independently with a probability below one half leaves the student unchanged; (ii) \emph{a tilt becomes a rule}: a response that the teacher prefers with probability above one half at every item of a set is preferred by the student on all of it; (iii) two teachers whose tendencies agree in sign have the same student, however often their labels disagree.
+\end{lemma}
+
+A finite student approaches this limit without reaching it, and a tilt becomes a rule. The placebos of the open-weight judges prefer the longer response on \VtiltLoT--\VtiltHiT\% of pairs, by construction and for no other reason; their students on SmolLM2-1.7B prefer it on \VruleLoT--\VruleHiT\% (\cref{app:moreinherit}). The base model is a second teacher. Two students that share neither labels nor base err as alike as two judges (\VttNoneTO{} against \VpairTeach); a shared base raises their error correlation to \VttBaseT, shared labels to \VttLabTO, and both to \VttBoth{} (\cref{app:moretwo}).
+
+\textbf{Alike teachers make alike students.} Over the \VampPairsT{} pairs of judges, the share of test pairs on which their students prefer the same response follows the judges' own share, with slope \VinhSlopeT{} \VinhSlopeTCi{} on one base and \VinhSlopeCross{} across bases (\cref{app:graders}). The base adds agreement of its own: the students of two judges agree on \VampStudT\% of test pairs on one base and \VampCrossTO\% across bases, against \VampTeachT\% for the judges.
+
+\subsection{In public: recipes, pools and prices}
+\label{sec:public}
+
+\textbf{The more two recipes share, the more errors two models share.} For RewardBench~2, AllenAI released per-prompt results of reward models trained with varied bases, preference data, learning rates, epochs and seeds \citep{malik2026rewardbench2}. Two of them correlate \VladSeed{} in their errors when only the seed differs, \VladHp{} for another learning rate or number of epochs, \VladBase{} for a base from another pretrained model, and \VladDev{} for a model of another developer (\cref{tab:public}). Counted against the benchmark's references, the 142 public reward models of 17 developers are worth \VpoolEq{} \VpoolEqCi{} independent ones (\cref{eq:neff}). Counted against human votes, the twelve judges of our experiment are worth \VneffJ, and at equal member accuracy, panels of five that mix the two groups beat panels of one group by \VjuryMix{} \VjuryMixCi{} points. Because a pool's shared errors are set by its members' recipes, the same algebra prices a pool before it is built.
+
+\begin{proposition}[Pricing a pool]\label{prop:price}
+Let member $j$ of a pool $J$ have margin $\delta_j$ (its score for the right answer minus that of a wrong one) with mean $\mu_j$ and standard deviation $\sigma_j$, and let $R$ be the correlation matrix of the margins. The margin of the equal-weight pool has signal-to-noise
+\begin{equation}
+D_J=\frac{\sum_{j\in J}\mu_j}{\sqrt{\sum_{j,l\in J}\sigma_j\sigma_lR_{jl}}},\label{eq:price}
+\end{equation}
+which for exchangeable members with correlation $\rho$ is $D_1\sqrt{\neff}\le D_1/\sqrt\rho$.
+\end{proposition}
+
+$R$ can be read off the members' recipes, and $(\mu_j,\sigma_j)$ off each member's own leaderboard entry. With a third of the models held out, \cref{eq:price} predicts the accuracy of \VpriceN{} held-out ensembles of two to eight models within \VpriceMae{} points, against \VpriceShared{} for one shared correlation and \VpriceIndep{} for independent errors (\cref{app:public}).
+
+\section{Graders: whoever grades, wins}
+\label{sec:meet}
+
+A grader is a reference with tilts of its own, and by \cref{eq:sign1} it credits every model that shares them.
+
+\textbf{Thirteen graders, eleven champions.} Now let every source of labels grade every group of students on SmolLM2-1.7B. The thirteen graders are the twelve judges and the human vote, and a grader scores a student by its agreement with the grader's labels. They crown \VgrChampT{} different champions. \VgrFirstTCap{} of the thirteen, the human vote among them, rank their own students first (\cref{fig:teach}c, \cref{tab:flip}). No judge ranks the students of human votes above \VflipHBest{} of thirteen, and the students of GPT-5.4 nano, last by the human vote, are first by GPT-5.4 nano's own. Graders of one group order the groups alike, and graders of different groups order them nearly in reverse (rank correlation \VgrRhoCrossT{} \VgrRhoCrossTCi). The other bases are alike (\cref{app:graders}).
+
+\textbf{The size of the crown is \cref{cor:sign}.} With the human vote as the truth and a judge as the reference, the judge's grade exceeds the human vote's by $\eta(2q-1)$ (\cref{eq:sign1}). The excess is largest for the judge's own students, which side with it most: \VgainTPlain{} points on SmolLM2-1.7B (\VgainTJ{} across the twelve judges). It falls with distance from the judge, to \VgainPartT{} points for the students of its series partner, \VgainKindT{} for those of another judge of its group, and $-$\VgainOtherKindT{} for those of the other group. Judges are known to favour the students of related models \citep{li2025preference}; the swap shows that every grader, people included, does.
+
+\textbf{The crown is public.} Arena-Hard-Auto publishes the verdicts of LLM judges on chatbots' answers to 500 hard prompts \citep{li2024crowdsourced}. On the \VcrModels{} chatbots that four judges all graded, a judge places the chatbots of its own maker \VcrSame{} \VcrSameCi{} places higher than the other judges do, and other chatbots \VcrOther{} lower. The difference, \VcrDiff{} \VcrDiffCiTwo, holds with prompts and chatbots resampled. Llama-3-70B places Llama-2-70B \VcrLlama{} places higher (\cref{app:recuse}).
+
+\textbf{The mean of all judges keeps the crown.} Averaging cancels the judges' independent errors and adds up the tilts of each group. The mean grade of all judges orders the groups at rank correlation \VrecAllMean{} with the human vote's order, against \VrecOneMean{} for one judge (mean of three bases). On SmolLM2-1.7B it ranks the students of human votes \VflipHAllT{} and crowns those of \VflipAllChampT{} (\cref{tab:flip}).
+
+\begin{table}[t]
+\caption{\textbf{Whoever grades, wins.} By grader: the ranks (of thirteen) of the students of human votes (people) and of GPT-5.4 nano on SmolLM2-1.7B, the champion, and the rank correlation $\rho$ with the human vote's order. Blind recusal uses only the judges' verdicts.}
+\label{tab:flip}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\fitbox{\input{tab_flip132}}
+\end{table}
+
+\begin{algorithm}[t]
+\caption{Blind recusal}
+\label{alg:recuse}
+\begin{algorithmic}[1]
+\REQUIRE the judges' labels; the grade $G_{gk}$ of model $k$ by judge $g$
+\STATE \textbf{Split} the judges into two groups by how often their labels agree.
+\STATE \textbf{Assign} model $k$ to the group whose judges favour it most. Judge $g$'s favour is $G_{gk}$ minus the other judges' mean grade of $k$, less $g$'s mean favour.
+\STATE \textbf{Recuse:} $r_k\leftarrow$ the mean grade of $k$ from the judges of the other group.
+\STATE \textbf{Mix:} $\rho\leftarrow$ the rank correlation of the two groups' mean grades; $w\leftarrow(1-\rho)/2$.
+\STATE \textbf{return} $w\,r_k+(1-w)\,a_k$, with $a_k$ the mean grade from all judges.
+\end{algorithmic}
+\end{algorithm}
+
+\textbf{Blind recusal} (\cref{alg:recuse}) grades each model only with the judges unrelated to it, and finds the relation in the judges' own verdicts. No step uses a human label or knows who taught whom. The mix adapts to the judges: when the two groups rank the models alike, recusal reduces to the mean of all judges, and when they rank them in reverse, each model is graded by the other group alone. Formally, $w$ is the share of the groups' standardised variation on which they disagree. Recusal is right when the judges of a group credit every model outside it equally:
+
+\begin{proposition}[Recusal]\label{prop:recuse}
+Let judge $g$ grade model $k$ by agreement with its labels, so that by \cref{eq:sign1} the grade is $\theta_k+\eta_g(2q_{gk}-1)$, with $\theta_k$ the model's agreement with the truth. If every judge credits the models outside its own group equally ($q_{gk}=\bar q_g$ there), the mean grade from the judges outside a model's group is $\theta_k$ plus a constant of that group, and orders the models by $\theta$ within each group; the mean grade from all judges orders them by $\theta$ only if the total credit $\sum_g\eta_g(2q_{gk}-1)$ is the same for every model.
+\end{proposition}
+
+\noindent The order across the two groups is right when the two constants are equal.
+
+\textbf{Recusal puts the students of human votes first.} On the swap students, step~1 finds exactly the API and open-weight judges, and step~2 gives every group of students its teacher's group (\VrfKin{} of \VrfKinN). The two groups order the students nearly in reverse ($\rho$ = \VadSwapPolar, so $w$ = \VadSwapW). From the judges' verdicts alone, blind recusal ranks the students of human votes first on every base (\cref{tab:flip}). Its order has rank correlation \VadSwap{} \VadSwapCi{} with the human vote's over the three bases, against \VrecOneMean{} \VrecOneCi{} for one judge (\cref{fig:front}c). It holds with one judge in each group, at \VrfPanelO{} or more, and with any judge left out, at \VrfLooMin{} or more (\cref{tab:recfree}).
+
+\textbf{On public judges and models,} the procedure matches the mean of all judges, whether the groups agree ($\rho$ = \VadAhPolar{} on \VadAhN{} Arena-Hard chatbots) or disagree without favouring relatives ($\rho$ = \VrmPolar{} on \VrmN{} public reward models graded by our judges). It beats one judge by \nosign\VadAhGainOne{} \VadAhGainOneCi{} and \VrmGainOne{} \VrmGainOneCi{} (\cref{tab:recpub}). Recusal works because a grader hides the errors it shares with a model (\cref{eq:sign}), and a judge of the other group shares the fewest.
+
+\section{Related work}
+\label{sec:related}
+
+\textbf{Correlated models and judges.} Hundreds of LLMs have correlated errors, more so within a provider and among accurate models \citep{kim2025correlated}. Judges favour similar models \citep{goel2025great}, their own outputs \citep{panickssery2024llm,wataoka2024self} and the students of related models \citep{li2025preference}, and panels of frontier judges count as two to four votes \citep{kohli2026nine,hossain2026agreement}.
+
+\textbf{Imperfect references.} Label errors dominate the remaining mistakes of the best models \citep{northcutt2021pervasive,vasudevan2022does,gema2025mmlu,vendrow2025large}, and models flag them \citep{brodley1999identifying,northcutt2021confident,nahum2025llms}. Diagnostic testing corrects for an imperfect reference standard, which correlates tests that are independent given the truth \citep{gart1966comparison,rogan1978estimating,vacek1985effect,torrance1997effects}. Checking only the flagged cases biases the estimates \citep{begg1983assessment,hadgu1996discrepancy}.
+
+\textbf{What students inherit.} Reward models and judges learn from other models' labels \citep{bai2022constitutional,lee2024rlaif,cui2023ultrafeedback,yuan2024self,zhu2023judgelm,kim2024prometheus,sharma2024critical}. Students take on a teacher's biases \citep{lukasik2022teacher,cloud2025subliminal} and learn through random label noise \citep{rolnick2017deep,natarajan2013learning}, and a much stronger student imitates its supervisor's errors less \citep{burns2024weak}. In reinforcement learning with an LLM judge, the judge's belief about a kind of question passes to the policy, and its knowledge of single answers does not \citep{yue2026blind}.
+
+\section{What follows}
+\label{sec:practice}
+
+\begin{figure}[!b]
+  \centering
+  \includegraphics[width=\columnwidth]{figs/fig4_law.pdf}
+  \caption{The better the models, the more of what they share is made by us. (a) Share of two models' error covariance removed by correcting the experts' keys. (b, c) The six judges with students on all four bases, ordered by their students' accuracy (\cref{tab:trend}). Bars: 95\% intervals over models and questions (a), test pairs (b, c).}
+  \label{fig:law}
+\end{figure}
+
+\textbf{When strong models agree against the key, check the key.} Agreement among strong models of several labs is a cheap audit. On MMLU it flags \VunanAll{} of 5{,}406 questions, and the key is wrong on every one that could be settled. Compare models on audited items.
+
+\textbf{Name the grader, and recuse the teacher.} Every grader in our experiment, people included, ranks its own students at or near the top (\cref{cor:sign}). A leaderboard of reward models or judges is a statement about its grader: name it, and grade each model with the judges unrelated to it.
+
+\textbf{Count teachers, not models.} Report a pool of judges or reward models with its effective number (\cref{eq:neff}), and price it before building it (\cref{prop:price}).
+
+None of this fades as models improve (\cref{fig:law}). The fewer independent errors models make, the more of what they share is a tilt of the key, the teacher or the grader. When one family of models supplies both the training labels and the references, inherited errors are counted as correct answers, and the evaluation certifies what it was meant to catch.

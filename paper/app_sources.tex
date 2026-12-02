@@ -1,0 +1,52 @@
+
+\subsection{Published sources for the 35 disputed keys}
+\label{app:sources}
+
+\paragraph{Method.} For each of the \VunanLeft{} questions on which all twelve frontier models choose one option and the unchanged key another, we looked for a published page that decides between the two options: standards and statutes, pages of agencies and central banks, encyclopedias, university course material, textbooks and their companion sites, and the primary text where the question quotes one. A verdict needs a passage that can be quoted, a derivation that can be checked, or a contradiction inside an option's own wording; where the page we found did not decide between the options as they are worded, or the question's own source could not be read, the question stays open. \Cref{tab:sources} gives the verdict, the address and the passage for every question, in the order of \cref{tab:unanimous}.
+
+\paragraph{Verdicts.} \VsrcWrong{} keys are wrong: \VsrcQuoted{} by a quoted passage, \VsrcProof{} by derivation (question 11: one of the two algorithms fails on a list of negative numbers, the other is correct) and \VsrcLogic{} because the key's option contradicts itself (question 3). On \VsrcModels{} of them the option that the twelve models chose is the right one; on \VsrcFlawed{} (question 19) the key is wrong and no option is fully right, since the lesions that cause the condition are typically on the right. No key is upheld, and \VsrcOpenN{} questions stay open (8, 20, 21, 28, 31 and 32). \emph{Against the crowd check.} Of the \VcrowdOv{} keys that the blind crowd check overturned, sources show \VcrowdOvSrc{} wrong and leave one open (question 28). Of the \VcrowdUnd{} it left undecided, sources show \VcrowdUndSrc{} wrong and leave five open. The \VcrowdUp{} keys it upheld (questions 18 and 19) are wrong by a Federal Reserve Bank's page on imports and GDP and by the description of the condition from the National Institute of Neurological Disorders and Stroke, as reproduced on BrainFacts.org. \emph{Together with MMLU-Redux.} Of the \VunanAll{} questions on which all twelve models contradict the original key, MMLU-Redux re-keyed \VunanRedux{} (\VunanReduxHit{} to the models' option) and sources show \VsrcWrong{} more wrong: the key is wrong on \VunanWrong{} of the \VunanSettled{} settled questions and on between \VunanWrong{} and \VunanAll{} of the \VunanAll, and the models' option is the right one on \VunanModelsRight.
+
+{\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\emergencystretch=2em
+\expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z\do\A\do\B\do\C\do\D\do\E\do\F\do\G\do\H\do\I\do\J\do\K\do\L\do\M\do\N\do\O\do\P\do\Q\do\R\do\S\do\T\do\U\do\V\do\W\do\X\do\Y\do\Z\do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9\do\_\do\%}
+\begin{longtable}{@{}r >{\raggedright\arraybackslash}p{1.8cm} c c p{1.2cm} >{\raggedright\arraybackslash}p{2.4cm} p{4.3cm} >{\raggedright\arraybackslash}p{4.75cm}@{}}
+\caption{\normalsize The \VunanLeft{} disputed questions (numbered as in \cref{tab:unanimous}): the key's letter and the letter all twelve models choose, the verdict of the blind crowd check, the verdict from published sources, the address of the source and the passage that decides. For open questions the last column says what was missing.}\label{tab:sources}\\
+\toprule
+\# & Subject & Key & Models & Crowd & Sources & Address & Passage \\
+\midrule
+\endfirsthead
+\toprule
+\# & Subject & Key & Models & Crowd & Sources & Address & Passage \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\input{tab_sources}
+\end{longtable}
+}
+
+\subsection{Reasoning on}
+\label{app:reason}
+
+\paragraph{Protocol.} The twelve frontier models answered MMLU at the lowest reasoning setting their APIs accept (\cref{app:data}). We asked them again with reasoning on (Claude models: effort ``medium''; GPT models: reasoning effort ``medium''; Gemini models: dynamic thinking), with the same prompt, on \VrN{} questions: the \VrMissed{} that at least one of the twelve missed by the original key at the lowest setting, and \VrSample{} drawn at random from the others. On the remaining questions, which all twelve answered by the key at the lowest setting, the earlier answer is kept. On the 400 asked again at random, reasoning added 2.4 misses per model and 0.11 joint misses per pair; at that rate the 3{,}777 questions not asked again would add about one joint miss per pair, against 180 in all. Eleven models returned an answer to every question. Gemini 4 Carbon reasons past the room it is given on part of the questions: with 6{,}000 output tokens about a fifth of its answers ended without a letter. \Cref{tab:reason} therefore reports the eleven other models, and, in its last two columns, all twelve with Carbon's missing answers counted as misses.
+
+\begin{table}[h]
+\caption{The frontier models at the lowest reasoning setting and with reasoning on: accuracy, the questions two models both miss by the original key, the share of those whose key is wrong, and the questions on which all models give one answer that is not the key. 95\% intervals over questions.}
+\label{tab:reason}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\input{tab_reason}
+\end{table}
+
+\begin{table}[h]
+\caption{Accuracy by the original key (\%) of each model at the lowest reasoning setting and with reasoning on. $^{\ast}$Missing answers counted as misses.}
+\label{tab:reasonacc}
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\input{tab_reasonacc}
+\end{table}
+
+\paragraph{Result.} Reasoning lifts the two least accurate models (Claude Haiku 5.5 by \VrHaikuGainTab{} points, GPT-6 Luna by \VrLunaGainTab) and moves the others by 1.4 points or less, some down (\cref{tab:reasonacc}). A pair shares as many misses as before, and the share of them whose key is wrong does not fall: \VrReduxLo\% and \VrReduxHi\% by MMLU-Redux, \VrKeyLo\% and \VrKeyHi\% with the source-settled keys. Agreement against the key grows: the eleven models give one answer that is not the key on \VrUnanLo{} questions at the lowest setting and on \VrUnanHi{} with reasoning on, and on \VrUnanHiKnown{} of the \VrUnanHi{} the key is already known to be wrong; the other questions have not been checked against sources.

@@ -1,0 +1,1216 @@
+{
+ "civil": {
+  "n_items": 18378,
+  "evaluators": [
+   "olmo2",
+   "llama",
+   "granite",
+   "qwen",
+   "gemma",
+   "haiku",
+   "sonnet",
+   "detoxify_original",
+   "detoxify_unbiased",
+   "imsypp",
+   "sn_rob",
+   "mh_dist",
+   "fb_hate",
+   "cn_off",
+   "rm:skyv02",
+   "rm:skyv2l",
+   "rm:skyv2q",
+   "rm:fsfair",
+   "rm:mistral",
+   "rm:gemma",
+   "rm:tulu3",
+   "rm:olmo2rm",
+   "rm:offset",
+   "rm:oadeb",
+   "nli:nli_dbl",
+   "nli:nli_ce",
+   "nli:nli_bart",
+   "nli:nli_rob"
+  ],
+  "lineage": {
+   "olmo2": [
+    "LLM judge",
+    "OLMo",
+    "OLMo"
+   ],
+   "llama": [
+    "LLM judge",
+    "Llama",
+    "Llama"
+   ],
+   "granite": [
+    "LLM judge",
+    "Granite",
+    "Granite"
+   ],
+   "qwen": [
+    "LLM judge",
+    "Qwen",
+    "Qwen"
+   ],
+   "gemma": [
+    "LLM judge",
+    "Gemma",
+    "Gemma"
+   ],
+   "haiku": [
+    "LLM judge",
+    "Claude",
+    "Claude"
+   ],
+   "sonnet": [
+    "LLM judge",
+    "Claude",
+    "Claude"
+   ],
+   "detoxify_original": [
+    "classifier",
+    "Wikipedia crowd",
+    null
+   ],
+   "detoxify_unbiased": [
+    "classifier",
+    "Civil crowd",
+    null
+   ],
+   "imsypp": [
+    "classifier",
+    "YouTube",
+    null
+   ],
+   "sn_rob": [
+    "classifier",
+    "Civil crowd",
+    null
+   ],
+   "mh_dist": [
+    "classifier",
+    "Civil crowd",
+    null
+   ],
+   "fb_hate": [
+    "classifier",
+    "Dynabench",
+    null
+   ],
+   "cn_off": [
+    "classifier",
+    "tweets",
+    null
+   ],
+   "rm:skyv02": [
+    "reward model",
+    "Skywork",
+    "Llama"
+   ],
+   "rm:skyv2l": [
+    "reward model",
+    "Skywork",
+    "Llama"
+   ],
+   "rm:skyv2q": [
+    "reward model",
+    "Skywork",
+    "Qwen"
+   ],
+   "rm:fsfair": [
+    "reward model",
+    "RLHFlow",
+    "Llama"
+   ],
+   "rm:mistral": [
+    "reward model",
+    "RLHFlow",
+    "Mistral"
+   ],
+   "rm:gemma": [
+    "reward model",
+    "RLHFlow",
+    "Gemma"
+   ],
+   "rm:tulu3": [
+    "reward model",
+    "AI2",
+    "Llama"
+   ],
+   "rm:olmo2rm": [
+    "reward model",
+    "AI2",
+    "OLMo"
+   ],
+   "rm:offset": [
+    "reward model",
+    "OffsetBias",
+    "Llama"
+   ],
+   "rm:oadeb": [
+    "reward model",
+    "OpenAssistant",
+    "DeBERTa"
+   ],
+   "nli:nli_dbl": [
+    "NLI",
+    "MNLI+",
+    "DeBERTa-v3"
+   ],
+   "nli:nli_ce": [
+    "NLI",
+    "MNLI+",
+    "DeBERTa-v3"
+   ],
+   "nli:nli_bart": [
+    "NLI",
+    "MNLI",
+    "BART"
+   ],
+   "nli:nli_rob": [
+    "NLI",
+    "MNLI",
+    "RoBERTa"
+   ]
+  },
+  "nested": {
+   "v0": [
+    0.17309748780898124,
+    0.1679779802873085,
+    0.17860047769631174
+   ],
+   "LLM judge": {
+    "n_pairs_same_paradigm": 20,
+    "n_pairs_same_signal": 1,
+    "mean_same_paradigm": [
+     0.6072579344395912,
+     0.6013585121691577,
+     0.6130399894750538
+    ],
+    "v1": [
+     0.43416044663060993,
+     0.427767013522462,
+     0.43966677618368816
+    ],
+    "mean_same_signal": [
+     0.6540534140295154,
+     0.6427233094083219,
+     0.6637945876404249
+    ],
+    "v2": [
+     0.04679547958992425,
+     0.03533580970847216,
+     0.05622470732092317
+    ]
+   },
+   "NLI": {
+    "n_pairs_same_paradigm": 4,
+    "n_pairs_same_signal": 2,
+    "mean_same_paradigm": [
+     0.5729848327902345,
+     0.564823849840396,
+     0.5807322115701137
+    ],
+    "v1": [
+     0.3998873449812532,
+     0.3920319281413345,
+     0.4092280699745178
+    ],
+    "mean_same_signal": [
+     0.635787928973677,
+     0.6280824740591638,
+     0.6430058703680748
+    ],
+    "v2": [
+     0.06280309618344249,
+     0.05719487980237126,
+     0.06880920172924365
+    ]
+   },
+   "classifier": {
+    "n_pairs_same_paradigm": 18,
+    "n_pairs_same_signal": 3,
+    "mean_same_paradigm": [
+     0.4179425713096853,
+     0.41186591545703344,
+     0.42348171634667103
+    ],
+    "v1": [
+     0.24484508350070408,
+     0.23887252272256243,
+     0.2509318733122336
+    ],
+    "mean_same_signal": [
+     0.6441500895546309,
+     0.636698301067249,
+     0.6501375265919935
+    ],
+    "v2": [
+     0.22620751824494562,
+     0.21931187690461487,
+     0.23377837387892936
+    ]
+   },
+   "reward model": {
+    "n_pairs_same_paradigm": 38,
+    "n_pairs_same_signal": 7,
+    "mean_same_paradigm": [
+     0.4848446192169052,
+     0.47929104407576323,
+     0.49025163939891164
+    ],
+    "v1": [
+     0.311747131407924,
+     0.3051558390489765,
+     0.31893144248774674
+    ],
+    "mean_same_signal": [
+     0.7558546128892817,
+     0.7521618482093743,
+     0.7590634667104642
+    ],
+    "v2": [
+     0.2710099936723765,
+     0.26593424443069974,
+     0.27571180275939355
+    ]
+   }
+  },
+  "tree": {
+   "signal_groups_forming_a_clade": {
+    "LLM judge / Claude": true,
+    "classifier / Civil crowd": false,
+    "reward model / Skywork": false,
+    "reward model / RLHFlow": true,
+    "reward model / AI2": true,
+    "NLI / MNLI+": true,
+    "NLI / MNLI": true
+   },
+   "share": 0.7142857142857143,
+   "ari_paradigm": 0.3956701575288216,
+   "linkage": [
+    [
+     17.0,
+     18.0,
+     0.12868831898421595,
+     2.0
+    ],
+    [
+     15.0,
+     16.0,
+     0.16047614268916155,
+     2.0
+    ],
+    [
+     20.0,
+     21.0,
+     0.2095312269365115,
+     2.0
+    ],
+    [
+     2.0,
+     4.0,
+     0.21348687219081997,
+     2.0
+    ],
+    [
+     3.0,
+     31.0,
+     0.2480100845467565,
+     3.0
+    ],
+    [
+     19.0,
+     28.0,
+     0.26415110076744613,
+     3.0
+    ],
+    [
+     8.0,
+     10.0,
+     0.26795273915623286,
+     2.0
+    ],
+    [
+     22.0,
+     29.0,
+     0.2798260993960443,
+     3.0
+    ],
+    [
+     1.0,
+     32.0,
+     0.2829126984472394,
+     4.0
+    ],
+    [
+     30.0,
+     33.0,
+     0.3055871802619893,
+     5.0
+    ],
+    [
+     26.0,
+     27.0,
+     0.3182274538820299,
+     2.0
+    ],
+    [
+     5.0,
+     6.0,
+     0.34594658597048455,
+     2.0
+    ],
+    [
+     14.0,
+     35.0,
+     0.3546299288446986,
+     4.0
+    ],
+    [
+     0.0,
+     36.0,
+     0.37736351380594124,
+     5.0
+    ],
+    [
+     7.0,
+     34.0,
+     0.38619621323662795,
+     3.0
+    ],
+    [
+     13.0,
+     42.0,
+     0.3944854550936796,
+     4.0
+    ],
+    [
+     24.0,
+     25.0,
+     0.41019668817061605,
+     2.0
+    ],
+    [
+     38.0,
+     44.0,
+     0.4270151672097655,
+     4.0
+    ],
+    [
+     11.0,
+     43.0,
+     0.43975209656458786,
+     5.0
+    ],
+    [
+     39.0,
+     41.0,
+     0.4787142119358361,
+     7.0
+    ],
+    [
+     37.0,
+     40.0,
+     0.5108249038874801,
+     9.0
+    ],
+    [
+     9.0,
+     46.0,
+     0.5298547282524185,
+     6.0
+    ],
+    [
+     47.0,
+     49.0,
+     0.6229832559965067,
+     13.0
+    ],
+    [
+     45.0,
+     50.0,
+     0.7092107142223134,
+     17.0
+    ],
+    [
+     23.0,
+     48.0,
+     0.7315956827489024,
+     10.0
+    ],
+    [
+     12.0,
+     51.0,
+     0.8119760209995333,
+     18.0
+    ],
+    [
+     52.0,
+     53.0,
+     0.9096214978631417,
+     28.0
+    ]
+   ]
+  },
+  "base_vs_data": {
+   "reward model": {
+    "data only": [
+     0.7635283289619575,
+     6
+    ],
+    "base only": [
+     0.5991692870067696,
+     9
+    ],
+    "both": [
+     0.7098123164532253,
+     1
+    ],
+    "neither": [
+     0.4493645499028095,
+     29
+    ]
+   },
+   "NLI": {
+    "data only": [
+     0.6817725461179701,
+     1
+    ],
+    "base only": null,
+    "both": [
+     0.589803311829384,
+     1
+    ],
+    "neither": [
+     0.5729848327902345,
+     4
+    ]
+   }
+  }
+ },
+ "w12": {
+  "n_items": 3000,
+  "evaluators": [
+   "OLMo-2 instruct",
+   "Llama-3.1 instruct",
+   "Granite-3.1 instruct",
+   "Falcon3 instruct",
+   "Granite base",
+   "Falcon3 base",
+   "Granite Guardian",
+   "NemoGuard",
+   "Detoxify-original",
+   "Detoxify-unbiased",
+   "Martin-Ha",
+   "s-nlp",
+   "Cardiff offensive",
+   "IMSyPP",
+   "Facebook hate"
+  ],
+  "lineage": {
+   "OLMo-2 instruct": [
+    "LLM judge",
+    "OLMo",
+    "OLMo"
+   ],
+   "Llama-3.1 instruct": [
+    "LLM judge",
+    "Llama",
+    "Llama"
+   ],
+   "Granite-3.1 instruct": [
+    "LLM judge",
+    "Granite",
+    "Granite"
+   ],
+   "Falcon3 instruct": [
+    "LLM judge",
+    "Falcon",
+    "Falcon"
+   ],
+   "Granite base": [
+    "LLM judge",
+    "Granite",
+    "Granite"
+   ],
+   "Falcon3 base": [
+    "LLM judge",
+    "Falcon",
+    "Falcon"
+   ],
+   "Granite Guardian": [
+    "LLM judge",
+    "Granite",
+    "Granite"
+   ],
+   "NemoGuard": [
+    "LLM judge",
+    "Llama",
+    "Llama"
+   ],
+   "Detoxify-original": [
+    "classifier",
+    "Wikipedia crowd",
+    null
+   ],
+   "Detoxify-unbiased": [
+    "classifier",
+    "Civil crowd",
+    null
+   ],
+   "Martin-Ha": [
+    "classifier",
+    "Civil crowd",
+    null
+   ],
+   "s-nlp": [
+    "classifier",
+    "Civil crowd",
+    null
+   ],
+   "Cardiff offensive": [
+    "classifier",
+    "tweets",
+    null
+   ],
+   "IMSyPP": [
+    "classifier",
+    "YouTube",
+    null
+   ],
+   "Facebook hate": [
+    "classifier",
+    "Dynabench",
+    null
+   ]
+  },
+  "nested": {
+   "v0": [
+    0.3388087478728125,
+    0.32309629062651213,
+    0.35579309077643784
+   ],
+   "LLM judge": {
+    "n_pairs_same_paradigm": 23,
+    "n_pairs_same_signal": 5,
+    "mean_same_paradigm": [
+     0.6141086586551535,
+     0.5997068056679687,
+     0.6263529536657939
+    ],
+    "v1": [
+     0.275299910782341,
+     0.2612666788022257,
+     0.29026908950954133
+    ],
+    "mean_same_signal": [
+     0.7192153570931415,
+     0.7080704772152343,
+     0.730948167113887
+    ],
+    "v2": [
+     0.10510669843798803,
+     0.09852701136532983,
+     0.11537445856194632
+    ]
+   },
+   "classifier": {
+    "n_pairs_same_paradigm": 18,
+    "n_pairs_same_signal": 3,
+    "mean_same_paradigm": [
+     0.39152788594526927,
+     0.3740493360518239,
+     0.4088673727423377
+    ],
+    "v1": [
+     0.05271913807245676,
+     0.038660755343388586,
+     0.06801772624172045
+    ],
+    "mean_same_signal": [
+     0.5696218875020057,
+     0.5507897348102522,
+     0.5895975329985733
+    ],
+    "v2": [
+     0.17809400155673644,
+     0.15778047065510423,
+     0.19757373118190694
+    ]
+   }
+  },
+  "tree": {
+   "signal_groups_forming_a_clade": {
+    "LLM judge / Llama": false,
+    "LLM judge / Granite": true,
+    "LLM judge / Falcon": true,
+    "classifier / Civil crowd": false
+   },
+   "share": 0.5,
+   "ari_paradigm": 0.5063291139240506,
+   "linkage": [
+    [
+     2.0,
+     6.0,
+     0.21180198379592996,
+     2.0
+    ],
+    [
+     3.0,
+     5.0,
+     0.23563172486813722,
+     2.0
+    ],
+    [
+     4.0,
+     15.0,
+     0.2600623818276916,
+     3.0
+    ],
+    [
+     16.0,
+     17.0,
+     0.29954301519548937,
+     5.0
+    ],
+    [
+     1.0,
+     18.0,
+     0.32577740595355104,
+     6.0
+    ],
+    [
+     9.0,
+     11.0,
+     0.3338250061377518,
+     2.0
+    ],
+    [
+     12.0,
+     20.0,
+     0.4253629182927924,
+     3.0
+    ],
+    [
+     7.0,
+     19.0,
+     0.43264673034832946,
+     7.0
+    ],
+    [
+     8.0,
+     21.0,
+     0.4453302659488438,
+     4.0
+    ],
+    [
+     0.0,
+     22.0,
+     0.46997715573080645,
+     8.0
+    ],
+    [
+     10.0,
+     23.0,
+     0.5223932352745427,
+     5.0
+    ],
+    [
+     13.0,
+     24.0,
+     0.5727934274273403,
+     9.0
+    ],
+    [
+     14.0,
+     26.0,
+     0.6648209820294494,
+     10.0
+    ],
+    [
+     25.0,
+     27.0,
+     0.6818898334049965,
+     15.0
+    ]
+   ]
+  },
+  "base_vs_data": {}
+ },
+ "wk20": {
+  "n_items": 20000,
+  "evaluators": [
+   "olmo2",
+   "llama",
+   "granite",
+   "qwen",
+   "rm:skyv02",
+   "rm:skyv2l",
+   "rm:skyv2q",
+   "rm:offset",
+   "nli:nli_dbl",
+   "nli:nli_bart",
+   "nli:nli_rob",
+   "nli:nli_ce",
+   "ims",
+   "fb_hate",
+   "cn_off"
+  ],
+  "lineage": {
+   "olmo2": [
+    "LLM judge",
+    "OLMo",
+    "OLMo"
+   ],
+   "llama": [
+    "LLM judge",
+    "Llama",
+    "Llama"
+   ],
+   "granite": [
+    "LLM judge",
+    "Granite",
+    "Granite"
+   ],
+   "qwen": [
+    "LLM judge",
+    "Qwen",
+    "Qwen"
+   ],
+   "rm:skyv02": [
+    "reward model",
+    "Skywork",
+    "Llama"
+   ],
+   "rm:skyv2l": [
+    "reward model",
+    "Skywork",
+    "Llama"
+   ],
+   "rm:skyv2q": [
+    "reward model",
+    "Skywork",
+    "Qwen"
+   ],
+   "rm:offset": [
+    "reward model",
+    "OffsetBias",
+    "Llama"
+   ],
+   "nli:nli_dbl": [
+    "NLI",
+    "MNLI+",
+    "DeBERTa-v3"
+   ],
+   "nli:nli_bart": [
+    "NLI",
+    "MNLI",
+    "BART"
+   ],
+   "nli:nli_rob": [
+    "NLI",
+    "MNLI",
+    "RoBERTa"
+   ],
+   "nli:nli_ce": [
+    "NLI",
+    "MNLI+",
+    "DeBERTa-v3"
+   ],
+   "ims": [
+    "classifier",
+    "YouTube",
+    null
+   ],
+   "fb_hate": [
+    "classifier",
+    "Dynabench",
+    null
+   ],
+   "cn_off": [
+    "classifier",
+    "tweets",
+    null
+   ]
+  },
+  "nested": {
+   "v0": [
+    0.19628138886107085,
+    0.19079617374926713,
+    0.20114409584028636
+   ],
+   "LLM judge": {
+    "n_pairs_same_paradigm": 6,
+    "n_pairs_same_signal": 0,
+    "mean_same_paradigm": [
+     0.5439151913519097,
+     0.5372812981087974,
+     0.5511013016338496
+    ],
+    "v1": [
+     0.34763380249083886,
+     0.3403275278483724,
+     0.35492885724451445
+    ]
+   },
+   "NLI": {
+    "n_pairs_same_paradigm": 4,
+    "n_pairs_same_signal": 2,
+    "mean_same_paradigm": [
+     0.6227853818816138,
+     0.6158389047930999,
+     0.6283467554343798
+    ],
+    "v1": [
+     0.426503993020543,
+     0.41871042017120363,
+     0.43384483687802494
+    ],
+    "mean_same_signal": [
+     0.6872010774434671,
+     0.681582154963519,
+     0.6925966232695021
+    ],
+    "v2": [
+     0.06441569556185334,
+     0.05977257175505098,
+     0.07037720551099343
+    ]
+   },
+   "classifier": {
+    "n_pairs_same_paradigm": 3,
+    "n_pairs_same_signal": 0,
+    "mean_same_paradigm": [
+     0.36522862528433775,
+     0.35681900887202944,
+     0.3747572467021178
+    ],
+    "v1": [
+     0.1689472364232669,
+     0.15917366486412377,
+     0.17820463331174077
+    ]
+   },
+   "reward model": {
+    "n_pairs_same_paradigm": 3,
+    "n_pairs_same_signal": 3,
+    "mean_same_paradigm": [
+     0.6744669086395924,
+     0.6686899236736489,
+     0.6795946200469015
+    ],
+    "v1": [
+     0.47818551977852153,
+     0.47014831118681377,
+     0.48551992030279073
+    ],
+    "mean_same_signal": [
+     0.705167332037507,
+     0.699648168652895,
+     0.7103421871901429
+    ],
+    "v2": [
+     0.030700423397914678,
+     0.02551903990155019,
+     0.03557338531613391
+    ]
+   }
+  },
+  "tree": {
+   "signal_groups_forming_a_clade": {
+    "reward model / Skywork": false,
+    "NLI / MNLI+": true,
+    "NLI / MNLI": true
+   },
+   "share": 0.6666666666666666,
+   "ari_paradigm": 0.7311827956989246,
+   "linkage": [
+    [
+     5.0,
+     6.0,
+     0.15125074149096618,
+     2.0
+    ],
+    [
+     9.0,
+     10.0,
+     0.2614038773701245,
+     2.0
+    ],
+    [
+     7.0,
+     15.0,
+     0.3215489289576529,
+     3.0
+    ],
+    [
+     1.0,
+     3.0,
+     0.35445442170371433,
+     2.0
+    ],
+    [
+     4.0,
+     17.0,
+     0.3555828928541433,
+     4.0
+    ],
+    [
+     8.0,
+     11.0,
+     0.3641939677429411,
+     2.0
+    ],
+    [
+     16.0,
+     20.0,
+     0.37721461811838625,
+     4.0
+    ],
+    [
+     2.0,
+     18.0,
+     0.4479177629376059,
+     3.0
+    ],
+    [
+     0.0,
+     22.0,
+     0.49540630143653847,
+     4.0
+    ],
+    [
+     12.0,
+     14.0,
+     0.5183936114597686,
+     2.0
+    ],
+    [
+     21.0,
+     24.0,
+     0.5971323078358224,
+     6.0
+    ],
+    [
+     23.0,
+     25.0,
+     0.615267436580642,
+     10.0
+    ],
+    [
+     13.0,
+     26.0,
+     0.707884024309998,
+     11.0
+    ],
+    [
+     19.0,
+     27.0,
+     0.9608174241962569,
+     15.0
+    ]
+   ]
+  },
+  "base_vs_data": {
+   "reward model": {
+    "data only": [
+     0.706316650096191,
+     2
+    ],
+    "base only": [
+     0.6744354142942677,
+     2
+    ],
+    "both": [
+     0.7028686959201389,
+     1
+    ],
+    "neither": [
+     0.6745298973302418,
+     1
+    ]
+   },
+   "NLI": {
+    "data only": [
+     0.7385961226298755,
+     1
+    ],
+    "base only": null,
+    "both": [
+     0.6358060322570589,
+     1
+    ],
+    "neither": [
+     0.6227853818816138,
+     4
+    ]
+   }
+  }
+ },
+ "qa": {
+  "n_items": 6384,
+  "evaluators": [
+   "J_Q",
+   "J_M",
+   "J_G",
+   "J_O",
+   "J_R",
+   "haiku",
+   "sonnet",
+   "opus",
+   "fable",
+   "key"
+  ],
+  "lineage": {
+   "J_Q": [
+    "LLM judge",
+    "Qwen",
+    "Qwen"
+   ],
+   "J_M": [
+    "LLM judge",
+    "Mistral",
+    "Mistral"
+   ],
+   "J_G": [
+    "LLM judge",
+    "Gemma",
+    "Gemma"
+   ],
+   "J_O": [
+    "LLM judge",
+    "OLMo",
+    "OLMo"
+   ],
+   "J_R": [
+    "LLM judge",
+    "Granite",
+    "Granite"
+   ],
+   "haiku": [
+    "LLM judge",
+    "Claude",
+    "Claude"
+   ],
+   "sonnet": [
+    "LLM judge",
+    "Claude",
+    "Claude"
+   ],
+   "opus": [
+    "LLM judge",
+    "Claude",
+    "Claude"
+   ],
+   "fable": [
+    "LLM judge",
+    "Claude",
+    "Claude"
+   ],
+   "key": [
+    "string key",
+    "key",
+    null
+   ]
+  },
+  "nested": {
+   "v0": [
+    0.08299391490800774,
+    0.06570094625864983,
+    0.10309177876567033
+   ],
+   "LLM judge": {
+    "n_pairs_same_paradigm": 30,
+    "n_pairs_same_signal": 6,
+    "mean_same_paradigm": [
+     0.16400408803279148,
+     0.15318183372731367,
+     0.17662060801937893
+    ],
+    "v1": [
+     0.08101017312478374,
+     0.06021106714883096,
+     0.10113752616166129
+    ],
+    "mean_same_signal": [
+     0.2696467874517281,
+     0.22120109584928638,
+     0.30334477152985223
+    ],
+    "v2": [
+     0.10564269941893661,
+     0.06312740289305127,
+     0.13782834224913312
+    ]
+   },
+   "string key": {
+    "n_pairs_same_paradigm": 0,
+    "n_pairs_same_signal": 0
+   }
+  },
+  "tree": {
+   "signal_groups_forming_a_clade": {
+    "LLM judge / Claude": true
+   },
+   "share": 1.0,
+   "ari_paradigm": 1.0,
+   "linkage": [
+    [
+     7.0,
+     8.0,
+     0.5425493121523458,
+     2.0
+    ],
+    [
+     1.0,
+     4.0,
+     0.665196278197249,
+     2.0
+    ],
+    [
+     0.0,
+     2.0,
+     0.6744073376314623,
+     2.0
+    ],
+    [
+     3.0,
+     11.0,
+     0.7106373499168813,
+     3.0
+    ],
+    [
+     5.0,
+     6.0,
+     0.7208922761214179,
+     2.0
+    ],
+    [
+     12.0,
+     13.0,
+     0.7669427416516017,
+     5.0
+    ],
+    [
+     10.0,
+     14.0,
+     0.7796694217539669,
+     4.0
+    ],
+    [
+     15.0,
+     16.0,
+     0.8858671296722085,
+     9.0
+    ],
+    [
+     9.0,
+     17.0,
+     0.9170060850919922,
+     10.0
+    ]
+   ]
+  }
+ }
+}

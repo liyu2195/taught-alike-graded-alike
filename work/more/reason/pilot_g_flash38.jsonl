@@ -1,0 +1,20 @@
+{"custom_id": "m753", "text": "D", "stop": "STOP", "tin": 222, "tout": 1, "tth": 462, "err": null, "sec": 5.4}
+{"custom_id": "m1374", "text": "D", "stop": "STOP", "tin": 158, "tout": 1, "tth": 513, "err": null, "sec": 6.0}
+{"custom_id": "m3922", "text": "B", "stop": "STOP", "tin": 111, "tout": 1, "tth": 942, "err": null, "sec": 11.7}
+{"custom_id": "m3002", "text": "A", "stop": "STOP", "tin": 318, "tout": 1, "tth": 1196, "err": null, "sec": 12.5}
+{"custom_id": "m3576", "text": "A", "stop": "STOP", "tin": 122, "tout": 1, "tth": 860, "err": null, "sec": 7.1}
+{"custom_id": "m5564", "text": "C", "stop": "STOP", "tin": 60, "tout": 1, "tth": 262, "err": null, "sec": 3.8}
+{"custom_id": "m867", "text": "C", "stop": "STOP", "tin": 121, "tout": 1, "tth": 1087, "err": null, "sec": 10.7}
+{"custom_id": "m5114", "text": "D", "stop": "STOP", "tin": 103, "tout": 1, "tth": 682, "err": null, "sec": 7.2}
+{"custom_id": "m5279", "text": "A", "stop": "STOP", "tin": 118, "tout": 1, "tth": 4429, "err": null, "sec": 41.9}
+{"custom_id": "m4362", "text": "B", "stop": "STOP", "tin": 152, "tout": 1, "tth": 196, "err": null, "sec": 5.9}
+{"custom_id": "m2891", "text": "A", "stop": "STOP", "tin": 87, "tout": 0, "tth": 249, "err": null, "sec": 6.3}
+{"custom_id": "m382", "text": "D", "stop": "STOP", "tin": 83, "tout": 1, "tth": 208, "err": null, "sec": 2.6}
+{"custom_id": "m1817", "text": "C", "stop": "STOP", "tin": 104, "tout": 1, "tth": 158, "err": null, "sec": 1.4}
+{"custom_id": "m619", "text": "D", "stop": "STOP", "tin": 123, "tout": 1, "tth": 5758, "err": null, "sec": 62.1}
+{"custom_id": "m531", "text": "D", "stop": "STOP", "tin": 70, "tout": 1, "tth": 276, "err": null, "sec": 3.9}
+{"custom_id": "m683", "text": "To find the spin density ($\\rho_C$) on the central carbon atom of the malonic acid radical, we use the **McConnell equation**:\n\n$$a_{\\text{H}} = |Q| \\cdot \\rho_C$$\n\nFor an $\\alpha$-proton attached to an $sp^2$-hybridized carbon in aliphatic/alkyl-type radicals, the typical semi-empirical parameter $|Q|$ is approximately **$25.8\\text{ G}$** (or $\\sim 26\\text{ G}$):\n\n$$\\rho_C = \\frac{a_{\\text{H}}}{|Q|} = \\frac{21.9\\text{ G}}{25.8\\text{ G}} \\approx 0.85$$\n\nThis reflects that about $85\\%$ of the unpaired electron spin density resides on the central $\\alpha$-carbon, while the remaining $\\sim 15\\%$ is delocalized onto the two adjacent carboxylic acid groups.\n\n**Correct Answer:** **B**", "stop": "STOP", "tin": 96, "tout": 211, "tth": 5759, "err": null, "sec": 51.7}
+{"custom_id": "m3886", "text": "C", "stop": "STOP", "tin": 72, "tout": 1, "tth": 171, "err": null, "sec": 3.1}
+{"custom_id": "m458", "text": "D", "stop": "STOP", "tin": 82, "tout": 1, "tth": 5756, "err": null, "sec": 49.3}
+{"custom_id": "m1794", "text": "B", "stop": "MAX_TOKENS", "tin": 88, "tout": 239, "tth": 5756, "err": null, "sec": 54.4}
+{"custom_id": "m843", "text": "A", "stop": "STOP", "tin": 64, "tout": 1, "tth": 5760, "err": null, "sec": 54.3}

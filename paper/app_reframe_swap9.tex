@@ -1,0 +1,44 @@
+
+\subsection{Agreement without a reference, students against teachers, and judges as graders}
+\label{app:alike}
+
+These analyses use the 39 students on SmolLM2-1.7B with seeds 1 and 2 and the \swTest{} test pairs of \cref{app:swap2} (\cref{app:wave} has all students); intervals resample test pairs and redraw the seeds within each cell (1{,}000 resamples), and intervals marked ``series'' are $t$-intervals across the six series.
+
+\paragraph{Agreement without a reference.} \Cref{eq:three} separates what two models agree on from what the reference says about it, so the first result of \cref{sec:repeat} can be stated with no reference at all. A student prefers the same response as its teacher on 74.1\% of test pairs [73.3, 74.9], as a judge of another series on 66.0\%, and the student of the teacher's placebo agrees with the teacher on 66.2\%. The student exceeds a judge of another series by 8.1 points [7.5, 8.6] (series: [2.0, 14.2]) and the placebo's student by 7.9 points [7.1, 8.7] (series: [6.0, 9.8]), each for all twelve judges (\cref{tab:perjudge}).
+
+\begin{table}[h]
+\caption{Per judge. Error correlation (against the human vote) of a judge with its own students, of its students with judges of other series (mean), and of the judge with its placebo's student; the same three as shares of test pairs with the same preference (\%); rank among the thirteen groups of students of the judge's own students when the human vote is the reference and when the judge is, and of the human-trained students when the judge is; the gain in accuracy of the judge's students when the judge is the reference (points).}
+\label{tab:perjudge}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Error correlation} & \multicolumn{3}{c}{Agreement (\%)} & \multicolumn{3}{c}{Rank of 13} & Gain \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Judge & own & other & placebo & own & other & placebo & own, people & own, judge & human-tr., judge & (pts) \\
+\midrule
+Claude Haiku 5.5 & 0.32 & 0.24 & 0.10 & 69.9 & 65.4 & 59.8 & 6 & 1 & 6 & 5.5 \\
+Claude Sonnet 5.5 & 0.29 & 0.23 & 0.15 & 69.3 & 65.3 & 62.9 & 3 & 1 & 5 & 4.7 \\
+Gemini 3.6 Flash & 0.28 & 0.26 & 0.17 & 69.0 & 66.5 & 64.6 & 2 & 2 & 5 & 4.1 \\
+Gemini 3.5 Flash-Lite & 0.24 & 0.24 & 0.09 & 66.7 & 65.7 & 59.5 & 4 & 2 & 5 & 2.2 \\
+GPT-5.4 mini & 0.32 & 0.21 & 0.05 & 67.9 & 63.0 & 55.8 & 12 & 1 & 8 & 8.1 \\
+GPT-5.4 nano & 0.28 & 0.23 & 0.07 & 65.7 & 64.1 & 56.0 & 13 & 1 & 8 & 6.4 \\
+Qwen2.5-7B & 0.49 & 0.30 & 0.33 & 77.0 & 68.4 & 69.5 & 7 & 1 & 7 & 13.1 \\
+Qwen2.5-3B & 0.52 & 0.27 & 0.34 & 77.7 & 66.9 & 69.3 & 10 & 1 & 7 & 14.9 \\
+Phi-3.5-mini & 0.56 & 0.27 & 0.41 & 79.7 & 66.9 & 72.8 & 9 & 2 & 7 & 16.2 \\
+Phi-3-mini & 0.60 & 0.26 & 0.40 & 81.7 & 66.5 & 72.3 & 11 & 1 & 7 & 18.9 \\
+Granite-3.1-8B & 0.56 & 0.27 & 0.38 & 79.9 & 67.2 & 71.7 & 8 & 1 & 7 & 16.4 \\
+Granite-3.1-2B & 0.65 & 0.24 & 0.56 & 84.1 & 65.9 & 79.5 & 5 & 1 & 7 & 19.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Students against teachers.} For each of the 66 pairs of judges we compare the error correlation of the two judges with the mean error correlation of their students (four pairs of students). The judges correlate 0.332 on average and their students 0.464, a difference of 0.131 [0.112, 0.150], positive for all 66 pairs (by 0.002 for the two Phi judges, whose errors already correlate 0.79, and by at least 0.056 for the other 65; with all three seeds, for \VaboveT{} of 66); across pairs the two follow each other at $r=0.97$ (students $=0.15+0.93\times$ teachers; with all seeds, \cref{fig:taught}a). With no reference, two judges prefer the same response on 70.7\% of pairs and their students on 75.0\% ($+4.3$ points [3.4, 5.2]; higher for 64 of 66 pairs). By group of judge: two API judges 0.42, their students 0.57; two open-weight judges 0.57, their students 0.68. By class of pair: two judges of one group and different series, teachers 0.48, students 0.61; two judges of different groups, 0.20 and 0.33; two judges of one series, 0.56 and 0.67. Two students of one teacher correlate 0.75 and agree on 88.6\% of pairs.
+
+\paragraph{Placebos.} A placebo is the human vote with independent flips, so two placebos share nothing but the human vote and, for the open-weight judges, a tilt toward the longer response. The labels of two placebos agree on 58.1\% of pairs (error correlation 0.04) and their students on 76.1\% (0.49), higher for all 66 pairs; for the API judges' placebos 58.2\% against 75.7\%, and for the open-weight judges' placebos, whose ideal student is the length rule (\cref{thm:inherit}), 62.2\% against 91.8\%.
+
+\paragraph{Students on two base models.} The 360M students (one per judge) give pairs of students that do not share a base. Across bases two students of one teacher correlate 0.57. A 1.7B student of one judge and a 360M student of another correlate 0.347, against 0.332 for the two teachers (132 ordered pairs; students higher in 92): without a shared base, students are about as alike as their teachers. In plain agreement the cross-base students agree on 69.2\% of pairs and their teachers on 70.7\%. In this experiment the narrowing of the same-base students is therefore what a shared base, shared training pairs and a shared reference add, on top of a resemblance between teachers that is passed on almost in full.
+
+\paragraph{Effective numbers.} On the test pairs the twelve judges have a mean error correlation of 0.332 and count as 2.58 [2.48, 2.67] independent judges with equal votes; one 1.7B student of each has 0.464 and counts as 1.97 [1.90, 2.02].
+
+\paragraph{Judges as graders.} With each of the thirteen labellings as the reference in turn, we rank the thirteen groups of students by accuracy (\cref{tab:perjudge}). By the human vote the human-trained students are first and the judges' own students have a mean rank of 7.5. With a judge as the reference its own students are first for nine judges and second for the other three (mean rank 1.25), and the human-trained students have a mean rank of 6.6. With all three seeds, \VfirstT{} judges rank their own students first (\cref{tab:w3grader}).

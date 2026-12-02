@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & Order flips & \multicolumn{2}{c}{All test pairs} & \multicolumn{2}{c}{Order-consistent pairs} & \multicolumn{2}{c}{Students side with the label (\%)} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-8}
+Judge & (\%) & own & another judge & own & another judge & orders agree & orders disagree \\
+\midrule
+Claude Haiku 5.5 & 19 & 0.31 & 0.24 & 0.37 & 0.25 & 74 & 52 \\
+Claude Sonnet 5.5 & 8 & 0.29 & 0.23 & 0.31 & 0.24 & 71 & 49 \\
+Gemini 3.6 Flash & 13 & 0.29 & 0.25 & 0.32 & 0.26 & 72 & 53 \\
+Gemini 3.5 Flash-Lite & 21 & 0.24 & 0.24 & 0.33 & 0.26 & 72 & 46 \\
+GPT-5.4 mini & 21 & 0.32 & 0.21 & 0.40 & 0.24 & 73 & 50 \\
+GPT-5.4 nano & 36 & 0.28 & 0.24 & 0.45 & 0.29 & 75 & 49 \\
+\midrule
+Mean, SmolLM2-1.7B & & 0.29 & 0.23 & \multicolumn{2}{c}{margin $+0.106$ [0.087, 0.124]} & 73 & 50 \\
+Mean, OLMo-2-1B & & 0.30 & 0.24 & \multicolumn{2}{c}{margin $+0.112$ [0.093, 0.131]} & 74 & 50 \\
+Mean, SmolLM2-360M & & 0.23 & 0.19 & \multicolumn{2}{c}{margin $+0.080$ [0.061, 0.100]} & 68 & 50 \\
+Mean, Llama-3.1-8B & & 0.47 & 0.28 & \multicolumn{2}{c}{margin $+0.255$ [0.231, 0.278]} & 83 & 48 \\
+\bottomrule
+\end{tabular}

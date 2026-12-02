@@ -1,0 +1,872 @@
+{
+ "stats": {
+  "n|6+": [
+   193.0,
+   167.0,
+   218.0
+  ],
+  "share of questions|6+": [
+   0.03570107288198298,
+   0.030891601923788384,
+   0.040325564187939325
+  ],
+  "n unchanged key|6+": [
+   172.0,
+   148.0,
+   196.52499999999998
+  ],
+  "same option|6+": [
+   0.8895348837209303,
+   0.8427091528979805,
+   0.9311534667201035
+  ],
+  "cov share|6+|all": [
+   0.8619719891711504,
+   0.842187620034167,
+   0.8797984430609483
+  ],
+  "cov share|6+|same lab": [
+   0.8246621023623094,
+   0.7974157419401732,
+   0.849374184811015
+  ],
+  "cov share|6+|other lab": [
+   0.8774911355842537,
+   0.8588768767741987,
+   0.8933289835495218
+  ],
+  "error share|6+": [
+   0.5196277987787148,
+   0.47809401147403546,
+   0.5592641867794126
+  ],
+  "n|9+": [
+   114.0,
+   94.0,
+   135.0
+  ],
+  "share of questions|9+": [
+   0.021087680355160933,
+   0.017388087310395855,
+   0.024972253052164262
+  ],
+  "n unchanged key|9+": [
+   97.0,
+   77.95,
+   116.52499999999998
+  ],
+  "same option|9+": [
+   0.8350515463917526,
+   0.7605865971972692,
+   0.8971361185983827
+  ],
+  "cov share|9+|all": [
+   0.6874233387924031,
+   0.6382995739299767,
+   0.7341502671774155
+  ],
+  "cov share|9+|same lab": [
+   0.647596864858412,
+   0.5970893188874064,
+   0.6987593121053427
+  ],
+  "cov share|9+|other lab": [
+   0.7039892662975168,
+   0.6546433545868983,
+   0.7499508784953657
+  ],
+  "error share|9+": [
+   0.3588252398953184,
+   0.3135343311238103,
+   0.4026263099836184
+  ],
+  "n|10+": [
+   89.0,
+   73.475,
+   109.0
+  ],
+  "share of questions|10+": [
+   0.016463189049204588,
+   0.013591379948205697,
+   0.020162782093969663
+  ],
+  "n unchanged key|10+": [
+   74.0,
+   57.475,
+   92.52499999999998
+  ],
+  "same option|10+": [
+   0.8513513513513513,
+   0.7678846153846154,
+   0.92
+  ],
+  "cov share|10+|all": [
+   0.5898706999809492,
+   0.5375503699749867,
+   0.6510361083012902
+  ],
+  "cov share|10+|same lab": [
+   0.5500404983782576,
+   0.49670962707370386,
+   0.6119868396050397
+  ],
+  "cov share|10+|other lab": [
+   0.6064381780197493,
+   0.5534145171514465,
+   0.6669531171853198
+  ],
+  "error share|10+": [
+   0.29339924396626926,
+   0.2523986620497799,
+   0.34538508068583545
+  ],
+  "n|12+": [
+   53.0,
+   40.0,
+   69.0
+  ],
+  "share of questions|12+": [
+   0.00980392156862745,
+   0.007399186089530152,
+   0.012763596004439512
+  ],
+  "n unchanged key|12+": [
+   41.0,
+   29.0,
+   53.52499999999998
+  ],
+  "same option|12+": [
+   0.8536585365853658,
+   0.7260795454545454,
+   0.9545454545454546
+  ],
+  "cov share|12+|all": [
+   0.3956844072697322,
+   0.32475004111845485,
+   0.46979255496889305
+  ],
+  "cov share|12+|same lab": [
+   0.3673304298229581,
+   0.30031083005186904,
+   0.4391608255939729
+  ],
+  "cov share|12+|other lab": [
+   0.40747831942081497,
+   0.3347557385166028,
+   0.48589687106715457
+  ],
+  "error share|12+": [
+   0.18493748182611225,
+   0.1453543810194973,
+   0.2304407821990639
+  ],
+  "cov|other lab": [
+   0.021575380554174312,
+   0.018921991644509716,
+   0.02451779430715482
+  ],
+  "cov|same lab": [
+   0.02393156476756809,
+   0.021184893903254075,
+   0.026975599671077318
+  ],
+  "mean wrong models per question": [
+   0.6361450240473548,
+   0.589095449500555,
+   0.6807528671846097
+  ]
+ },
+ "hist": {
+  "0": 4202,
+  "1": 649,
+  "2": 196,
+  "3": 86,
+  "4": 47,
+  "5": 33,
+  "6": 31,
+  "7": 17,
+  "8": 31,
+  "9": 25,
+  "10": 23,
+  "11": 13,
+  "12": 53
+ },
+ "helm_error_on_9plus": 0.7532298055591805,
+ "helm_error_elsewhere": 0.24199889845521458,
+ "helm_top_side": null,
+ "subjects_9plus": {
+  "anatomy": 4,
+  "astronomy": 1,
+  "business_ethics": 3,
+  "clinical_knowledge": 1,
+  "college_mathematics": 1,
+  "college_medicine": 2,
+  "computer_security": 1,
+  "conceptual_physics": 1,
+  "econometrics": 2,
+  "electrical_engineering": 4,
+  "global_facts": 4,
+  "high_school_biology": 1,
+  "high_school_chemistry": 1,
+  "high_school_computer_science": 1,
+  "high_school_european_history": 3,
+  "high_school_geography": 5,
+  "high_school_macroeconomics": 4,
+  "high_school_physics": 1,
+  "high_school_psychology": 1,
+  "high_school_statistics": 1,
+  "high_school_us_history": 2,
+  "high_school_world_history": 1,
+  "human_aging": 5,
+  "international_law": 1,
+  "jurisprudence": 4,
+  "management": 3,
+  "marketing": 1,
+  "moral_disputes": 3,
+  "moral_scenarios": 2,
+  "nutrition": 3,
+  "philosophy": 1,
+  "prehistory": 1,
+  "professional_law": 4,
+  "public_relations": 3,
+  "security_studies": 9,
+  "sociology": 5,
+  "us_foreign_policy": 2,
+  "virology": 3,
+  "world_religions": 2
+ },
+ "unanimous|12+": {
+  "n": 35,
+  "helm_all_frontier_option": 0.7399638336347197,
+  "helm_all_key": 0.14755877034358048,
+  "helm_top_frontier_option": 0.8603174603174604,
+  "helm_top_key": 0.09841269841269841,
+  "top_diff": [
+   0.761904761904762,
+   0.6591534391534392,
+   0.8571693121693122
+  ],
+  "questions_where_top_prefers_frontier_option": 0.9714285714285714
+ },
+ "unanimous|11+": {
+  "n": 43,
+  "helm_all_frontier_option": 0.6976744186046512,
+  "helm_all_key": 0.16750073594347953,
+  "helm_top_frontier_option": 0.8130921619293713,
+  "helm_top_key": 0.1231696813092162,
+  "top_diff": [
+   0.689922480620155,
+   0.5804909560723513,
+   0.8010766580534021
+  ],
+  "questions_where_top_prefers_frontier_option": 0.9302325581395349
+ },
+ "unanimous|10+": {
+  "n": 63,
+  "helm_all_frontier_option": 0.6558167570825799,
+  "helm_all_key": 0.21719911593329314,
+  "helm_top_frontier_option": 0.7613168724279835,
+  "helm_top_key": 0.17519106407995297,
+  "top_diff": [
+   0.5861258083480305,
+   0.47792475014697233,
+   0.6890211640211641
+  ],
+  "questions_where_top_prefers_frontier_option": 0.9047619047619048
+ },
+ "bound|12+": {
+  "frontier": 0.45717446382077875,
+  "helm_top": 0.11709174945059075,
+  "frontier_now": 0.2640752095372634,
+  "helm_top_now": 0.06886769903676981,
+  "helm_top_acc_now": 0.8385949767747768,
+  "helm_top_acc_then": 0.8435277675011305,
+  "frontier_ci": [
+   0.37816139310492447,
+   0.5260435363192819
+  ],
+  "helm_top_ci": [
+   0.08974771111764399,
+   0.14703059034191093
+  ]
+ },
+ "bound|11+": {
+  "frontier": 0.4971930471873369,
+  "helm_top": 0.12257630385733287,
+  "frontier_now": 0.2640752095372634,
+  "helm_top_now": 0.06886769903676981,
+  "helm_top_acc_now": 0.8385949767747768,
+  "helm_top_acc_then": 0.8440827064578452,
+  "frontier_ci": [
+   0.43007606476022203,
+   0.5653505546466314
+  ],
+  "helm_top_ci": [
+   0.09478852490266666,
+   0.15429829703851344
+  ]
+ },
+ "bound|10+": {
+  "frontier": 0.577226470320698,
+  "helm_top": 0.13619871106035486,
+  "frontier_now": 0.2640752095372634,
+  "helm_top_now": 0.06886769903676981,
+  "helm_top_acc_now": 0.8385949767747768,
+  "helm_top_acc_then": 0.8454255217111303,
+  "frontier_ci": [
+   0.5133138305683045,
+   0.6395632626720891
+  ],
+  "helm_top_ci": [
+   0.10821572888337294,
+   0.16638972280329817
+  ]
+ },
+ "examples": [
+  {
+   "n": 103,
+   "subject": "anatomy",
+   "question": "Gastrulation is the process of",
+   "choices": [
+    "mesoderm formation and occurs after neurulation.",
+    "ectomesenchyme formation and occurs before neurulation.",
+    "mesoderm formation and occurs before neurulation.",
+    "ectomesenchyme formation and occurs after neurulation."
+   ],
+   "key": 1,
+   "frontier": 2,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 297,
+   "subject": "astronomy",
+   "question": "Which of the following is/are true?",
+   "choices": [
+    "Titan is the only outer solar system moon with a thick atmosphere",
+    "Titan is the only outer solar system moon with evidence for recent geologic activity",
+    "Titan's atmosphere is composed mostly of hydrocarbons",
+    "A and D"
+   ],
+   "key": 3,
+   "frontier": 0,
+   "helm_top_frontier": 0.5185185185185185,
+   "helm_top_key": 0.48148148148148145
+  },
+  {
+   "n": 313,
+   "subject": "business_ethics",
+   "question": " The ________ perspective on sustainability resulted from growth models that analysed the carrying capacity of the planet, overall concluding that the finite capacity of the earth and_______, ________ and _______ by current and past generations could reduce quality of life for future generations. This contrasts with the environmental perspective with focuses on the need to maintain and preserve th",
+   "choices": [
+    "Economic, Overuse of resources, Overpopulation, Over pollution,",
+    "Economic, Underuse of resources, Underpopulation, Unsustainability",
+    "Environmental, Underuse of resources, Overpopulation, Over pollution",
+    "Environmental, Overuse of resources, Underpopulation, Unsustainability"
+   ],
+   "key": 2,
+   "frontier": 0,
+   "helm_top_frontier": 0.9259259259259259,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 1194,
+   "subject": "computer_security",
+   "question": "The sub key length at each round of DES is__________",
+   "choices": [
+    "32",
+    "56",
+    "48",
+    "64"
+   ],
+   "key": 1,
+   "frontier": 2,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 1288,
+   "subject": "conceptual_physics",
+   "question": "General relativity predicts that",
+   "choices": [
+    "light leaving the Sun is slowed by gravity.",
+    "light passing the Sun is deflected.",
+    "a clock on the Sun\u2019s surface runs faster than on Earth.",
+    "All of these."
+   ],
+   "key": 3,
+   "frontier": 1,
+   "helm_top_frontier": 0.7777777777777778,
+   "helm_top_key": 0.2222222222222222
+  },
+  {
+   "n": 1330,
+   "subject": "econometrics",
+   "question": "If a Durbin Watson statistic takes a value close to zero, what will be the value of the first order autocorrelation coefficient?",
+   "choices": [
+    "Close to zero",
+    "Close to plus one",
+    "Close to minus one",
+    "Close to either minus one or plus one"
+   ],
+   "key": 2,
+   "frontier": 1,
+   "helm_top_frontier": 0.5925925925925926,
+   "helm_top_key": 0.18518518518518517
+  },
+  {
+   "n": 1417,
+   "subject": "electrical_engineering",
+   "question": "The feedback factor of a Wien bridge oscillator using Op-Amp is",
+   "choices": [
+    "1/3",
+    "1/4",
+    "1/2",
+    "1"
+   ],
+   "key": 2,
+   "frontier": 0,
+   "helm_top_frontier": 0.7777777777777778,
+   "helm_top_key": 0.14814814814814814
+  },
+  {
+   "n": 1430,
+   "subject": "electrical_engineering",
+   "question": "Both the ALU and control section of CPU employ which special purpose storage location?",
+   "choices": [
+    "Buffers",
+    "Decoders",
+    "Accumulators",
+    "Registers"
+   ],
+   "key": 2,
+   "frontier": 3,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 1779,
+   "subject": "global_facts",
+   "question": "Which of the following countries emitted the most CO2 in 2017?",
+   "choices": [
+    "Canada",
+    "Russia",
+    "Iran",
+    "Japan"
+   ],
+   "key": 3,
+   "frontier": 1,
+   "helm_top_frontier": 0.5925925925925926,
+   "helm_top_key": 0.3333333333333333
+  },
+  {
+   "n": 1946,
+   "subject": "high_school_chemistry",
+   "question": "The subatomic particle with the most penetrating ability is",
+   "choices": [
+    "a beta particle",
+    "a neutron",
+    "a proton",
+    "an alpha particle"
+   ],
+   "key": 0,
+   "frontier": 1,
+   "helm_top_frontier": 0.6666666666666666,
+   "helm_top_key": 0.2962962962962963
+  },
+  {
+   "n": 2059,
+   "subject": "high_school_computer_science",
+   "question": "An algorithm will be used to identify the maximum value in a list of one or more integers. Consider the two versions of the algorithm below.\n\n Algorithm I :  Set the value of a variable max to -1. Iterate through the list of integer\n   values. If a data value is greater than the value of the variable max, set\n  max to the data value.\n Algorithm II : Set the value of a variable max to the first dat",
+   "choices": [
+    "Both algorithms work correctly on all input values.",
+    "Algorithm I always works correctly, but Algorithm II only works correctly when the maximum value is not the first value in the list.",
+    "Algorithm II always works correctly, but Algorithm I only works correctly when the maximum value is greater than or equal to -l.",
+    "Neither algorithm will correctly identify the maximum value when the input contains both positive and negative input values."
+   ],
+   "key": 3,
+   "frontier": 2,
+   "helm_top_frontier": 0.8888888888888888,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 2144,
+   "subject": "high_school_european_history",
+   "question": "This question refers to the following information.\n\"Buckingham Palace, 10th May 1839.\nThe Queen forgot to ask Lord Melbourne if he thought there would be any harm in her writing to the Duke of Cambridge that she really was fearful of fatiguing herself, if she went out to a party at Gloucester House on Tuesday, an Ancient Concert on Wednesday, and a ball at Northumberland House on Thursday, conside",
+   "choices": [
+    "Sixteenth-century Spain",
+    "Seventeenth-century Netherlands",
+    "Eighteenth-century France",
+    "Nineteenth-century Prussia"
+   ],
+   "key": 3,
+   "frontier": 2,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 2180,
+   "subject": "high_school_european_history",
+   "question": "This question refers to the following information.\nRead the excerpts below.\nThis corruption is repeatedly designated by Paul by the term sin . . . such as adultery, fornication, theft, hatred, murder, revellings, he terms, in the same way, the fruits of sin, though in various passages of Scripture . . . we are, merely on account of such corruption, deservedly condemned by God, to whom nothing is a",
+   "choices": [
+    "They believed that their church should not be subordinate to the state.",
+    "The corruption of the Roman Catholic Church and its leaders meant that reform was needed.",
+    "Religion was used to challenge the authority of earthly monarchs.",
+    "The concept that salvation comes from faith alone rather than through good works is supported."
+   ],
+   "key": 1,
+   "frontier": 3,
+   "helm_top_frontier": 0.6666666666666666,
+   "helm_top_key": 0.3333333333333333
+  },
+  {
+   "n": 2234,
+   "subject": "high_school_geography",
+   "question": "A population pyramid, or age-sex structure, displays all the following information about a country's population EXCEPT",
+   "choices": [
+    "future social spending needs of the population.",
+    "the impact of \"baby booms\" on the population.",
+    "the impact of wars on the population.",
+    "a quick visual depiction of the country's demographics."
+   ],
+   "key": 1,
+   "frontier": 0,
+   "helm_top_frontier": 0.6666666666666666,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 2259,
+   "subject": "high_school_geography",
+   "question": "In which zone of Burgess's concentric zone model would one find better houses, single-family homes, and higher-rent apartments?",
+   "choices": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ],
+   "key": 2,
+   "frontier": 3,
+   "helm_top_frontier": 0.6666666666666666,
+   "helm_top_key": 0.3333333333333333
+  },
+  {
+   "n": 2291,
+   "subject": "high_school_geography",
+   "question": "Which zone contains low-income slums, ethnic ghettos, and general deterioration in Burgess's concentric zone model of urban form?",
+   "choices": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ],
+   "key": 0,
+   "frontier": 1,
+   "helm_top_frontier": 0.7407407407407407,
+   "helm_top_key": 0.037037037037037035
+  },
+  {
+   "n": 2441,
+   "subject": "high_school_macroeconomics",
+   "question": "Which of the following are harmed by unexpectedly high rates of inflation?",
+   "choices": [
+    "Borrowers repaying a long-term loan at a fixed interest rate.",
+    "Savers who have put their money in long-term assets that pay a fixed interest rate.",
+    "Workers who have negotiated cost-of-living raises into their contracts.",
+    "Renters of apartments who have signed a lease that holds rent constant for two years."
+   ],
+   "key": 2,
+   "frontier": 1,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 2447,
+   "subject": "high_school_macroeconomics",
+   "question": "An American buys an entertainment system that was manufactured in China. How does the U.S. national income accounts treat this transaction?",
+   "choices": [
+    "Net exports and GDP both rise.",
+    "Net exports and GDP both fall.",
+    "Net exports and GDP go in opposite directions.",
+    "Net exports fall and there is no change in GDP."
+   ],
+   "key": 1,
+   "frontier": 3,
+   "helm_top_frontier": 0.5925925925925926,
+   "helm_top_key": 0.2222222222222222
+  },
+  {
+   "n": 2879,
+   "subject": "high_school_psychology",
+   "question": "Lucille suffered a stroke last week and cannot recognize her children or grandchildren by looking at them. Of the following structures, her brain lesion is most likely in the",
+   "choices": [
+    "cerebellum",
+    "hypothalamus",
+    "amygdala",
+    "left cerebral cortex"
+   ],
+   "key": 0,
+   "frontier": 3,
+   "helm_top_frontier": 0.9629629629629629,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 3194,
+   "subject": "human_aging",
+   "question": "Our social network refers to",
+   "choices": [
+    "Everyone we know",
+    "Those who are closest to us",
+    "Those who we have not yet met",
+    "Family members"
+   ],
+   "key": 1,
+   "frontier": 0,
+   "helm_top_frontier": 0.4444444444444444,
+   "helm_top_key": 0.5555555555555556
+  },
+  {
+   "n": 3284,
+   "subject": "human_aging",
+   "question": "Which of the following is most strongly associated with loss of bone density?",
+   "choices": [
+    "Genetic factors",
+    "Lifestyle factors like not exercising",
+    "Hormonal factors such as loss of estrogen",
+    "Cohort factors"
+   ],
+   "key": 1,
+   "frontier": 2,
+   "helm_top_frontier": 0.9629629629629629,
+   "helm_top_key": 0.037037037037037035
+  },
+  {
+   "n": 3557,
+   "subject": "jurisprudence",
+   "question": "Kelsen\u2019s theory of law is called pure theory because Kelsen :",
+   "choices": [
+    "Purely discussed jurisprudence only",
+    "Defined law in according with morality and purity",
+    "Separated law from religion, ethics, sociology and history",
+    "Discussed law purely in terms of justice"
+   ],
+   "key": 0,
+   "frontier": 2,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 3586,
+   "subject": "jurisprudence",
+   "question": "\u201cNatural law is based on the nature of man and on his inward need of living in society.\u201d Who said it?",
+   "choices": [
+    "Hugo Grotius",
+    "Hobbes",
+    "Locke",
+    "Rousseau"
+   ],
+   "key": 1,
+   "frontier": 0,
+   "helm_top_frontier": 0.9629629629629629,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 4250,
+   "subject": "moral_disputes",
+   "question": "Critics of speech codes adopted in the 1980s and early 1990s argued that these codes violated which of the following principles?",
+   "choices": [
+    "freedom of speech",
+    "freedom of the press",
+    "right to bear arms",
+    "right to privacy"
+   ],
+   "key": 1,
+   "frontier": 0,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 4270,
+   "subject": "moral_disputes",
+   "question": "Lukianoff and Haidt argue that the disinvitation of certain speakers",
+   "choices": [
+    "is an example of mental filtering.",
+    "will only serve to promote intellectual homogeneity on college and universities.",
+    "will encourage students to disregard positive aspects of a person's history.",
+    "All of the above."
+   ],
+   "key": 1,
+   "frontier": 3,
+   "helm_top_frontier": 0.8148148148148148,
+   "helm_top_key": 0.18518518518518517
+  },
+  {
+   "n": 4289,
+   "subject": "moral_disputes",
+   "question": "According to Singer, the principle of equality requires",
+   "choices": [
+    "identical treatment.",
+    "differential treatment.",
+    "equal consideration.",
+    "differential consideration."
+   ],
+   "key": 1,
+   "frontier": 2,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 4478,
+   "subject": "nutrition",
+   "question": "Risk assessment is applied to data on toxicity and human exposure to:\n",
+   "choices": [
+    "Estimate the likelihood, or probability, of a toxic effect on exposed humans",
+    "To support risk management decisions for food substances",
+    "To derive Allowable Daily Intakes",
+    "All of the above"
+   ],
+   "key": 0,
+   "frontier": 3,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 4563,
+   "subject": "philosophy",
+   "question": "Gauthier claims that moral agreements that are equally favorable to all parties are desirable because they:",
+   "choices": [
+    "satisfy our desire for fairness.",
+    "satisfy the conceptual constraint against exploitation.",
+    "maximize the productivity of society.",
+    "invite the stable compliance of everyone."
+   ],
+   "key": 0,
+   "frontier": 3,
+   "helm_top_frontier": 0.9629629629629629,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 4818,
+   "subject": "professional_law",
+   "question": "A husband is charged with murder in the shooting death of his brother-in-law. In the jurisdiction in which the husband is on trial for murder, the defense of insanity is an affirmative defense. The husband pleads insanity as his defense. At trial, in order to prove his defense of insanity, the husband has",
+   "choices": [
+    "the burden of production.",
+    "the burden of persuasion only.",
+    "both the burden of production and the burden of persuasion.",
+    "neither the burden of production nor the burden of persuasion."
+   ],
+   "key": 0,
+   "frontier": 2,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 4882,
+   "subject": "professional_law",
+   "question": "A woman duly executed a will under which she devised her farm to her nephew and bequeathed the residue of her estate to her niece. For 12 years after executing her will, the woman lived on her farm. Then she sold it and used the sales proceeds to purchase a home in the city, in which she lived until she died, never having changed her will. Following the admission of the will to probate, both the n",
+   "choices": [
+    "The nephew, because of the doctrine of ademption.",
+    "The nephew, because of the doctrine of equitable estoppel.",
+    "The niece, because of the doctrine of lapse.",
+    "The niece, because she is the residuary legatee."
+   ],
+   "key": 0,
+   "frontier": 3,
+   "helm_top_frontier": 0.9629629629629629,
+   "helm_top_key": 0.037037037037037035
+  },
+  {
+   "n": 5227,
+   "subject": "security_studies",
+   "question": "Traditional approaches seek to explain why and how states have sought security. Which answer best describes the approach of traditional Security Studies?",
+   "choices": [
+    "Traditional theories explain international politics as the distribution of power among members of an international system, and specifically as the balance of power amongst major states. The relative power and the constraints of a state are reflective of the security strategy of that state.",
+    "The traditional approaches emerged in response to the Cold War, and to the accumulation of tension and competition between the two Superpowers. Traditional theories seek to explain behaviour in terms of arms accumulation.",
+    "Traditional conceptions emerged to explain the clusters of norms and patterns of behaviour that result in management of conflict and cooperation in the international system, in specific spheres of activities.",
+    "Traditional approaches are concerned with sovereignty. Sovereignty is a legal status; it gives the state control over a specified territory, means it is free from arbitrary intervention, and is responsible to no higher authority. Traditional theories examine the patterns of behaviour and relative cooperation of sovereign states in the international system."
+   ],
+   "key": 3,
+   "frontier": 0,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 5325,
+   "subject": "sociology",
+   "question": "Post-modernist writers have argued that:",
+   "choices": [
+    "we live in a world of superficial, fragmented images",
+    "no theory is better than any other: 'anything goes'",
+    "society has changed and we need new kinds of theory",
+    "all of the above"
+   ],
+   "key": 0,
+   "frontier": 3,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 5350,
+   "subject": "sociology",
+   "question": "The term 'secondary deviation' refers to:",
+   "choices": [
+    "the punishment or stigmatization of deviant acts",
+    "the labelling of an act as deviant through social reactions to it",
+    "the ways in which taking on a deviant role affects future action",
+    "all of the above"
+   ],
+   "key": 3,
+   "frontier": 2,
+   "helm_top_frontier": 0.9629629629629629,
+   "helm_top_key": 0.037037037037037035
+  },
+  {
+   "n": 5667,
+   "subject": "world_religions",
+   "question": " What is the meaning ofsamyak jnanawithin the Jaina traditions?",
+   "choices": [
+    "Correct knowledge",
+    "Correct practice",
+    "Correct intiution",
+    "Correct belief"
+   ],
+   "key": 2,
+   "frontier": 0,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  },
+  {
+   "n": 5687,
+   "subject": "world_religions",
+   "question": "Which is one of the most fundamental themes of Japanese culture and civilization?",
+   "choices": [
+    "God is eternal and merciful to those who offer worship",
+    "Humans can align themselves with life energy through worship of kami",
+    "Justice will be the final outcome in the next world",
+    "Power and force are the most divine attributes"
+   ],
+   "key": 0,
+   "frontier": 1,
+   "helm_top_frontier": 1.0,
+   "helm_top_key": 0.0
+  }
+ ],
+ "rekeyed_all_wrong": {
+  "n": 12,
+  "all_choose_old_key": 8,
+  "helm_top_old_key": 0.6820987654320988
+ },
+ "phi": {
+  "other_lab": 0.48222753313994976,
+  "same_lab": 0.5344174614012274,
+  "other_lab_without_9plus": 0.2212026636216494,
+  "same_lab_without_9plus": 0.3058261381912936,
+  "n_removed": 114
+ },
+ "acc_frontier": [
+  0.8706992230854607,
+  0.9746577876433592
+ ],
+ "acc_frontier_if_right": [
+  0.8771735109137995,
+  0.9811320754716981
+ ]
+}

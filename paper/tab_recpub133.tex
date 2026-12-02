@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & Arena-Hard, 4 judges & Arena-Hard, 5 judges & Arena battles, our judges & Public reward models, our judges \\
+\midrule
+Models & 19 & 21 & 47 & 19 \\
+One judge (mean over judges) & 0.77 [0.75, 0.81] & 0.81 [0.78, 0.84] & 0.82 [0.76, 0.83] & 0.62 [0.55, 0.65] \\
+Best single judge (picked with labels) & 0.89 [0.86, 0.93] & 0.91 [0.90, 0.94] & 0.92 [0.87, 0.93] & 0.93 [0.88, 0.96] \\
+All judges & 0.84 [0.79, 0.89] & 0.88 [0.84, 0.91] & 0.90 [0.84, 0.92] & 0.93 [0.84, 0.95] \\
+Recusal found from agreement & 0.79 [0.76, 0.88] & 0.84 [0.82, 0.91] & 0.91 [0.86, 0.93] & 0.93 [0.85, 0.94] \\
+\quad mixed with all judges & 0.84 [0.79, 0.89] & 0.88 [0.84, 0.91] & 0.91 [0.85, 0.93] & 0.93 [0.87, 0.96] \\
+Rank correlation of the two groups ($\rho$) & 0.91 & 0.91 & 0.69 & 0.06 \\
+Weight of recusal ($w$) & 0.04 & 0.05 & 0.15 & 0.47 \\
+Mixed minus one judge & 0.07 [0.03, 0.11] & 0.07 [0.04, 0.10] & 0.09 [0.08, 0.11] & 0.31 [0.27, 0.37] \\
+Mixed minus all judges & 0.000 [$-$0.016, 0.018] & 0.000 [$-$0.012, 0.013] & 0.011 [$-$0.001, 0.020] & 0.000 [$-$0.032, 0.063] \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,20 @@
+{"custom_id": "m5279", "text": "D", "stop": "end_turn", "tin": 183, "tout": 3, "tth": 0, "err": null, "sec": 2.9}
+{"custom_id": "m1374", "text": "D", "stop": "end_turn", "tin": 226, "tout": 3, "tth": 0, "err": null, "sec": 2.9}
+{"custom_id": "m3576", "text": "A", "stop": "end_turn", "tin": 195, "tout": 3, "tth": 0, "err": null, "sec": 0.5}
+{"custom_id": "m867", "text": "C", "stop": "end_turn", "tin": 157, "tout": 3, "tth": 0, "err": null, "sec": 0.6}
+{"custom_id": "m753", "text": "Fully interconnected: links = n(n-1)/2, worst-case path = 1, figure = n(n-1)/2.\nRing: links = n, worst-case path = n/2, figure = n\u00b2/2.\nRatio = (n-1)/n.\n\nD", "stop": "end_turn", "tin": 299, "tout": 85, "tth": 0, "err": null, "sec": 3.5}
+{"custom_id": "m5564", "text": "C", "stop": "end_turn", "tin": 96, "tout": 3, "tth": 0, "err": null, "sec": 0.5}
+{"custom_id": "m3002", "text": "The cartoon isn't included and the Susan B. Anthony passage doesn't relate to it, so I'm answering from memory of the cartoon this question usually accompanies (\"Forty-Millionaire Carnegie in his Great Double Role\"), which shows Carnegie cutting workers' wages while giving away libraries.\n\n**A**", "stop": "end_turn", "tin": 455, "tout": 214, "tth": 0, "err": null, "sec": 5.3}
+{"custom_id": "m458", "text": "D", "stop": "end_turn", "tin": 118, "tout": 3, "tth": 0, "err": null, "sec": 0.5}
+{"custom_id": "m5114", "text": "D", "stop": "end_turn", "tin": 137, "tout": 234, "tth": 0, "err": null, "sec": 2.5}
+{"custom_id": "m3922", "text": "C", "stop": "end_turn", "tin": 171, "tout": 397, "tth": 0, "err": null, "sec": 6.5}
+{"custom_id": "m1794", "text": "C", "stop": "end_turn", "tin": 107, "tout": 227, "tth": 0, "err": null, "sec": 2.6}
+{"custom_id": "m4362", "text": "B", "stop": "end_turn", "tin": 228, "tout": 3, "tth": 0, "err": null, "sec": 0.7}
+{"custom_id": "m382", "text": "D", "stop": "end_turn", "tin": 154, "tout": 3, "tth": 0, "err": null, "sec": 0.6}
+{"custom_id": "m1817", "text": "C", "stop": "end_turn", "tin": 173, "tout": 3, "tth": 0, "err": null, "sec": 0.5}
+{"custom_id": "m2891", "text": "A", "stop": "end_turn", "tin": 139, "tout": 3, "tth": 0, "err": null, "sec": 0.8}
+{"custom_id": "m531", "text": "D", "stop": "end_turn", "tin": 118, "tout": 3, "tth": 0, "err": null, "sec": 0.5}
+{"custom_id": "m3886", "text": "C", "stop": "end_turn", "tin": 115, "tout": 3, "tth": 0, "err": null, "sec": 0.6}
+{"custom_id": "m619", "text": "**D**\n\nNote: the frequency difference is 1656 Hz / 400 MHz = 4.14 ppm, so the two candidates are 7.16 \u2212 4.14 = 3.02 ppm and 7.16 + 4.14 = 11.30 ppm. Taken literally, the wording (benzene at the higher frequency) gives 3.02 ppm (A). I chose D because the acidic proton of trifluoroacetic acid is known to resonate near 11\u201311.5 ppm, downfield of benzene, and I believe this is the intended answer \u2014 the question's wording appears to be reversed.", "stop": "end_turn", "tin": 184, "tout": 715, "tth": 0, "err": null, "sec": 9.8}
+{"custom_id": "m843", "text": "A\n\nNote: by the classification of finite abelian groups, both 4 (Z4, Z2\u00d7Z2) and 12 (Z12, Z2\u00d7Z6) actually have exactly two abelian groups, so the question is flawed; 7 has one and 8 has three. I chose A because it is the answer I recall being keyed for this standard question, not because D is mathematically wrong.", "stop": "end_turn", "tin": 90, "tout": 336, "tth": 0, "err": null, "sec": 4.1}
+{"custom_id": "m683", "text": "B", "stop": "end_turn", "tin": 132, "tout": 909, "tth": 0, "err": null, "sec": 9.7}

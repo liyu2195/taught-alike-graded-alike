@@ -1,0 +1,253 @@
+\input{app_limits132}
+
+\FloatBarrier
+\input{app_more13}
+
+\FloatBarrier
+\section{Proofs}
+\label{app:proofs}
+
+\paragraph{\Cref{thm:root}.} For any $X,Y$ the law of total covariance over $F$ gives
+\[
+\Cov(X,Y)=(1-\eta)\Cov_0(X,Y)+\eta\Cov_F(X,Y)+\eta(1-\eta)\big(\E[X\mid1]-\E[X\mid0]\big)\big(\E[Y\mid1]-\E[Y\mid0]\big),
+\]
+with $\Cov_0$ the covariance over unflawed items. Apply it to $(m_j,m_l)$ and to $(e_j,e_l)$ and subtract. On unflawed items $m=e$, so the $\Cov_0$ terms cancel and $\E[m_j\mid0]=\E[e_j\mid0]$, which gives \cref{eq:root}. \qed
+
+\paragraph{\Cref{cor:sign}.} With two classes $m_j=1-e_j$ on flawed items, so $m_j-e_j=1-2e_j$ there and $m_j=e_j$ elsewhere; taking expectations gives \cref{eq:sign1}. Likewise $m_jm_l-e_je_l=(1-e_j)(1-e_l)-e_je_l=1-e_j-e_l$ there, and $m_jm_l=e_je_l$ elsewhere. Taking expectations gives \cref{eq:sign}; the two products are the indicators of ``both right'' and ``both wrong''. \emph{Covariances.} With two classes the first line of \cref{eq:root} vanishes, since $\Cov(1-e_j,1-e_l)=\Cov(e_j,e_l)$ on the flawed items, and the second gives, with $c_j=\E[e_j\mid F{=}0]$, $d_j=q_j-c_j$ and $b_j=1-2c_j$,
+\[
+\Cov(m_j,m_l)-\Cov(e_j,e_l)=\eta(1-\eta)\big[(b_j-d_j)(b_l-d_l)-d_jd_l\big]=\eta(1-\eta)\,b_jb_l\Big[1-\frac{d_j}{b_j}-\frac{d_l}{b_l}\Big]
+\]
+exactly. For $c_j<1/2$ this is the statement of the corollary with $q_j$ replaced by the model's \emph{excess} error on the flawed items, $(q_j-c_j)/(1-2c_j)$. \qed
+
+\begin{corollary}[From each model's own rates]\label{cor:kopt}
+With $K$ answers, let $k_j$ be the probability that $j$ picks the reference's answer on a flawed item and $q_j$ that it misses the true one. If models choose independently given $F$, the reference adds to their error covariance
+\begin{equation}
+\eta\big[(1-k_j)(1-k_l)-q_jq_l\big]-\big(\bar m_j\bar m_l-\bar e_j\bar e_l\big),\label{eq:kopt}
+\end{equation}
+where $\bar m$ and $\bar e$ are the two error rates.
+\end{corollary}
+
+\paragraph{\Cref{cor:kopt}.} Write $a_j=\E[m_j\mid F{=}1]=1-k_j$, $b_j=\E[e_j\mid F{=}1]=q_j$ and $c_j=\E[e_j\mid F{=}0]$. Under independence given $F$ the first line of \cref{eq:root} is zero and the second is $\eta(1-\eta)[(a_j-c_j)(a_l-c_l)-(b_j-c_j)(b_l-c_l)]$. Expanding, with $\bar m_j=\eta a_j+(1-\eta)c_j$ and $\bar e_j=\eta b_j+(1-\eta)c_j$, this equals $\eta(a_ja_l-b_jb_l)-(\bar m_j\bar m_l-\bar e_j\bar e_l)$, which is \cref{eq:kopt}. \qed
+
+\paragraph{\Cref{prop:monotone}.} Under independence given $F$ the first line of the law of total covariance vanishes for the measured errors, so $\Cov(m_j,m_l)=\eta(1-\eta)\,(\E[m_j\mid1]-\E[m_j\mid0])(\E[m_l\mid1]-\E[m_l\mid0])=\eta(1-\eta)(a_j-x_j)(a_l-x_l)$, because $m=e$ where the reference is right; and $\Var(m_j)=\bar m_j(1-\bar m_j)$ with $\bar m_j=(1-\eta)x_j+\eta a_j$. Hence \cref{eq:forced}, which is $\eta(1-\eta)\,g(x_j,a_j)\,g(x_l,a_l)$ with $g(x,a)=(a-x)/\sqrt{\bar m(1-\bar m)}$, and $g>0$ for both models because $x<a$. It suffices to study $g$. Write $v=\bar m(1-\bar m)$; then $\partial\bar m/\partial x=1-\eta$ and $a-\bar m=(1-\eta)(a-x)$, so
+\[
+\frac{\partial g}{\partial x}=-\frac{2v+(a-x)(1-\eta)(1-2\bar m)}{2v^{3/2}}=-\frac{2\bar m(1-\bar m)+(a-\bar m)(1-2\bar m)}{2v^{3/2}}=-\frac{\bar m(1-2a)+a}{2v^{3/2}}.
+\]
+If $a\le\frac12$ the numerator $\bar m(1-2a)+a$ is positive. If $a>\frac12$ it is positive whenever $\bar m<a/(2a-1)$, and $x<a$ gives $\bar m<a\le a/(2a-1)$. So $g$ is strictly decreasing in $x$. Next, $\partial\bar m/\partial a=\eta$ and $\bar m-x=\eta(a-x)$, so
+\[
+\frac{\partial g}{\partial a}=\frac{2v-(a-x)\eta(1-2\bar m)}{2v^{3/2}}=\frac{2\bar m(1-\bar m)-(\bar m-x)(1-2\bar m)}{2v^{3/2}}=\frac{\bar m(1-2x)+x}{2v^{3/2}},
+\]
+which is positive: if $\bar m\le\frac12$ both terms are non-negative and $\bar m>x\ge0$; if $\bar m>\frac12$, then $x<\bar m<1$ gives $\bar m(1-2x)+x=\bar m+x(1-2\bar m)>\bar m+\bar m(1-2\bar m)=2\bar m(1-\bar m)>0$. So $g$ is strictly increasing in $a$. At $x=0$, $g(0,a)=a/\sqrt{\eta a(1-\eta a)}$, so as $x_j,x_l\to0$
+\[
+\phi^F_{jl}\to\frac{(1-\eta)\sqrt{a_ja_l}}{\sqrt{(1-\eta a_j)(1-\eta a_l)}},
+\]
+which equals one when $a_j=a_l=1$. In the notation of \cref{cor:kopt}, $a_j=1-k_j$, and a model's measured error exceeds its true error by $\bar m_j-\bar e_j=\eta(1-k_j-q_j)$. \qed
+
+\begin{corollary}[A lower bound on the flawed items' share]\label{cor:shareup}
+With $F$, $\eta$, $x_j$ and $a_j$ as in \cref{prop:monotone}, but without independence given $F$, let the two models' errors on the flawed items be uncorrelated, their errors on the other items have a correlation of at most $\rho\ge0$, and their measured covariance $C^m_{jl}$ be positive. Then the share of $C^m_{jl}$ that is due to the flawed items, $\eta(1-\eta)(a_j-x_j)(a_l-x_l)/C^m_{jl}$, is at least
+\[
+1-\frac{\rho\sqrt{x_jx_l}}{\eta(a_j-x_j)(a_l-x_l)+\rho\sqrt{x_jx_l}},
+\]
+which tends to one as $x_j,x_l\to0$.
+\end{corollary}
+
+\paragraph{\Cref{cor:shareup}.} Write $C^{e|F=0}_{jl}$ for the covariance of the two errors over the items where the reference is right, on which $m=e$. By the law of total covariance, $C^m_{jl}=(1-\eta)\,C^{e|F=0}_{jl}+\eta\,C^{m|F}_{jl}+\eta(1-\eta)(a_j-x_j)(a_l-x_l)$ with $C^{m|F}_{jl}=0$, and $C^{e|F=0}_{jl}\le\rho\sqrt{x_j(1-x_j)x_l(1-x_l)}\le\rho\sqrt{x_jx_l}$. Since $C^m_{jl}>0$ and $x<a$ for both models, dividing $\eta(1-\eta)(a_j-x_j)(a_l-x_l)$ by this upper bound on $C^m_{jl}$ gives the statement. \qed
+
+\paragraph{\Cref{prop:recuse}.} With a judge's labels as the reference, \cref{eq:sign1} gives a judge's grade of model $k$, its agreement with the labels, as $1-\E[m_k]=1-\E[e_k]-\eta_g(1-2q_{gk})=\theta_k+\eta_g(2q_{gk}-1)$. For a judge outside $k$'s group $q_{gk}=\bar q_g$, so its grade is $\theta_k+c_g$ with $c_g=\eta_g(2\bar q_g-1)$ the same for every such model, and the mean over the judges of a group $G$ is $\theta_k+\bar c_G$. Two models of one group are graded by the same other group, so their recused grades differ by $\theta_k-\theta_l$. The mean over all $n$ judges is $\theta_k+\frac1n\sum_g\eta_g(2q_{gk}-1)$, which orders every set of $\theta$ correctly only if the second term does not depend on $k$. \qed
+
+\paragraph{\Cref{thm:inherit}.} Under 0--1 loss the best prediction of a binary label given $z$ is the sign of its conditional mean, and the logistic (Bradley--Terry) loss is classification-calibrated \citep{bartlett2006convexity}, so its population minimizer over a rich enough class has that sign. (i) The first claim is the definition of $s$. A flip that is independent of $\ell$ given $z$ and has probability $r(z)$ turns the tendency into $(1-2r(z))\,t(z)$, which has the sign of $t(z)$ whenever $r(z)<1/2$; for a rate that does not depend on $z$ this is the known robustness of such learners to symmetric label noise \citep{natarajan2013learning}. (ii) On the set, $t=2p-1>0$. (iii) follows from the first claim of (i). The placebos of \cref{sec:swap} flip the human vote, not a teacher's label, at rates that depend on the vote and on which response is longer; for the open judges one of the two rates exceeds $1/2$, so (i) does not cover them and their ideal student is the length rule (\cref{app:swap}). \qed
+
+\FloatBarrier
+\section{Statistics and data}
+\label{app:stats}\label{app:data}
+
+\paragraph{Similarity and its location.} Errors are measured against a reference, as $m$ in \cref{sec:setup}. For the 0--1 errors $m_j,m_l$ of two models over the items, $\phi$ is their Pearson correlation. Its largest value given the two error rates $\bar m_{\mathrm{lo}}\le\bar m_{\mathrm{hi}}$ is $\phi_{\max}=\sqrt{\bar m_{\mathrm{lo}}(1-\bar m_{\mathrm{hi}})/(\bar m_{\mathrm{hi}}(1-\bar m_{\mathrm{lo}}))}$, and $\phi/\phi_{\max}$ compares pairs whose error rates differ. The share of a pair's error covariance that a set $S$ of items carries is $\sum_{i\in S}(m_{ij}-\bar m_j)(m_{il}-\bar m_l)\big/\sum_i(m_{ij}-\bar m_j)(m_{il}-\bar m_l)$; for a group of models both sums run over all its pairs. The share that \emph{disappears} when a reference is corrected (\cref{app:moreroot}, \cref{tab:root}) is a different quantity: it compares the covariance under two references.
+
+\paragraph{Resampling.} On MMLU, intervals resample the 5{,}406 questions (1{,}000 resamples). Comparisons between groups of models also resample models: one draw resamples the models of each group with replacement and, independently, the questions; a pair of models is weighted by the product of the draw counts of its two models, and a model is never paired with a copy of itself. In the swap experiment, the intervals of the main text and of \cref{app:wave} resample test pairs; those of \cref{app:swap2,app:alike} also redraw the seeds within each cell of base and labelling; differences across judges use $t$-intervals over the twelve judges (or the six with 8B students), and the panels of \cref{fig:taught}b resample the judges. Results that describe one fixed set of items and models resample items only (\cref{tab:root}); \cref{tab:frontier,tab:plat} give point estimates, and the ranges of \cref{tab:readings} are over draws of the corrected reference.
+
+\paragraph{MMLU.} HELM raw predictions \citep{liang2023holistic} (5-shot, latest run per model, all 57 subjects; 79 models from 18 organizations), matched to MMLU-Redux 2.0 \citep{gema2025mmlu} by question and options: 5{,}321 ``ok'' questions and 85 with a wrong key and a stated correction; other flagged questions are set aside. Twelve current models answered zero-shot with one letter, each at the lowest reasoning setting its API accepts: Claude Haiku 5.5, Sonnet 5.5, Opus 5.5 and Fable 5.2 (lowest effort); Gemini 4 Carbon, Argon and Hydrogen and Gemini 3.8 Flash (thinking budget zero; Hydrogen, and Carbon on some questions, reason nonetheless); GPT-6.2 Astra and Sol (effort ``low'', the lowest accepted) and GPT-6.1 Terra and GPT-6 Luna (``none''). The twelve are one model per tier of each lab's current line. \Cref{app:reason} repeats the run with reasoning on. Answers cut off by reasoning were asked again with more room (716 for the Claude models, 65 for the others), leaving 24 without a letter (counted as errors; \cref{tab:frontier}). The prompt was: ``The following is a multiple-choice question about [subject]. [question] A. [...] B. [...] C. [...] D. [...] Reply with the letter of the correct answer only.''
+
+\paragraph{Arena pairs.} See \cref{app:swap2}.
+
+\paragraph{Cleaned benchmarks.} See \cref{app:plat}.
+
+\paragraph{Answer grading.} 6{,}513 unique (question, answer) pairs from two policy models before training (Qwen 7B, Llama 8B) answering PopQA, NQ-open and TriviaQA, as in the experiments of \citet{yue2026blind}. Graders: Qwen3.5-9B, Mistral-Nemo-12B, Gemma-4-12B, OLMo-2-13B, Granite-3.3-8B (reference-free, $P(\text{Yes})$; their majority is the ``five-lab jury''); Claude Haiku, Sonnet, Opus 5.5 and Fable 5.2; the string-match key. The audit is ``the key accepts, or Claude Sonnet with the reference in view gives confidence 4 or 5''.
+
+
+\FloatBarrier
+\input{app_swap9}
+
+\FloatBarrier
+\input{app_reframe_swap9}
+
+\FloatBarrier
+\input{app_graders132}
+
+\FloatBarrier
+\input{app_recuse132}
+
+\FloatBarrier
+\input{app_public13}
+
+\FloatBarrier
+\input{app_tox12}
+
+\FloatBarrier
+\input{app_wave9}
+
+\FloatBarrier
+\section{MMLU in detail}
+\label{app:mmlu}
+
+\paragraph{Numbers behind \cref{sec:graded}.} Of the questions that two frontier models both miss, \VkeyFrontRedux\% \VkeyFrontReduxCi{} have a key the experts corrected. Of the \VbestMiss{} misses of \VbestName, \VbestMissRedux{} are on the experts' keys; the least accurate frontier model is \VworstName. Correcting the experts' keys removes \VremFrontD\% \VremFrontDCi{} of the frontier models' error covariance, and \VremHelmMidD\% of that of two earlier models at 70--80\% accuracy. The experts corrected \VunanRTwo\% of the \VnAgTwo{} keys that at least two frontier models contradict with one answer and \VunanREight\% of the \VnAgEight{} that at least eight contradict; agreement of two flags \VredAgTwoN{} of their \mWrongN{} corrections. Two earlier models below 70\% accuracy both miss \VcntRHelmLow{} \VcntRHelmLowCi{} of the experts' questions on average, and two frontier models \VcntRFront{} \VcntRFrontCi. The experts' wrong keys add \VkeyPartHelmLow{} to the error correlation of two earlier models below 70\% accuracy.
+
+\input{app_mmlu_main9}
+
+\begin{table}[h]
+\caption{Twelve frontier models on MMLU-Redux: error against the original and corrected keys, and behaviour on the 85 re-keyed questions ($k$: picks the old wrong key; $q$: misses the corrected answer; last column: share of the model's errors on re-keyed questions that equal the old key).}
+\label{tab:frontier}
+\centering\small
+\input{tab_frontier}
+\end{table}
+
+\begin{itemize}
+\item \textbf{Two-class against $K$-option form.} Shares by the two-class form ($k=q=p$): HELM top pairs 9.7\%, frontier $\times$ HELM top 31.8\%, frontier pairs 41.0\%; over all 4{,}095 pairs its correlation with the observed change is 0.87, against 0.96 for \cref{eq:kopt}.
+\item \textbf{Out of sample.} \Cref{eq:kopt} with each model's $k$ and $q$ estimated on a random half of the 85 re-keyed questions, compared with the change in covariance caused by the other half (200 splits): $r=0.73$ on average (central 95\% of splits: 0.64--0.80). The group shares for the held-out half are 3.8\% observed against 4.0\% predicted (HELM top pairs), 14.1\% against 13.6\% (frontier $\times$ HELM top) and 16.6\% against 16.6\% (frontier pairs). In sample, with all 85 questions, the correlation is 0.96 (item-bootstrap interval 0.91--0.96).
+\input{app_mmlu_labs9}
+\item \textbf{Sign.} Re-keying raises the error covariance for 74 of 4{,}095 pairs (2\%). A rule that always predicts a fall is right for 98.2\% of pairs and \cref{eq:kopt} for 99.6\%, so on this set the sign is nearly constant and the content of the formula is in the sizes. For single models, measured minus corrected error ranges from $-0.06$ to $+0.94$ points.
+\item \textbf{The strongest pair.} The error correlation of Claude Opus 5.5 and Fable 5.2, the two most accurate models, is 0.66 against the original key and 0.56 against the corrected one.
+\item \textbf{Settings.} HELM's models answered five-shot; the twelve current models answered zero-shot (\cref{app:stats}). The ``HELM top'' group is the 27 HELM models with at least 80\% accuracy on the corrected key.
+\item \textbf{The frontier against the best earlier models.} Mean error correlation of the 66 frontier pairs and of the pairs of the \VparNTop{} HELM models with at least 80\% accuracy: by the original key \VphiOrig{} and \VphiOrigHelmTop{} (difference \VparGapO{} \VparGapOCi), by MMLU-Redux's key \VphiRedux{} and \VphiReduxHelmTop{} (\VparGapR{} \VparGapRCi). Correcting the keys takes \nosign\VparKey{} \VparKeyCi{} more from the frontier's correlation than from the HELM models'. Intervals: 1{,}000 two-way resamples, questions and models, with the models of each group drawn with replacement and pairs of distinct draws. By the measure of \citet{kim2025correlated}, two models that both miss a question choose the same wrong answer \VsameFullFront\% \VsameFullFrontCi{} of the time at the frontier and \VsameFullHelmTop\% \VsameFullHelmTopCi{} among the HELM top models, with every known wrong key corrected.
+\item \textbf{Contested corrections.} On 19 of the 85 re-keyed questions more of the twenty most accurate HELM models choose the old key than the corrected answer. Dropping these questions gives shares of 9.0\% (HELM top), 27.4\% (frontier $\times$ HELM top) and 30.1\% (frontier pairs); counting the old key as right on them gives 8.9\%, 26.9\% and 29.0\%. The shares rise because the contested questions are those on which models side with the old key.
+\item \textbf{The old key as an attractor.} The share $k/q$ of \cref{tab:frontier} rises with accuracy across the 91 models (correlation 0.73): better models reproduce the key's errors more. Eleven of the twelve frontier models are above the HELM median (0.59--0.84 against 0.46); the least accurate, GPT-6 Luna, is below it (0.41).
+\item \textbf{Phase.} The share falls with the ratio of the pair's error rate to the key's (\cref{fig:root}a). A log--log fit over the 4{,}019 pairs with a share strictly between 0 and 1 has slope $-1.82$ $[-1.97,-1.67]$ (models resampled). It is steeper than the $-1$ that a fixed numerator would give, because weaker models also side less often with the corrected answer on the flawed questions, which shrinks the numerator of the share.
+\item \textbf{Rankings.} Fixing the keys changes the order of 9 of 3{,}081 pairs of HELM models, all among the 212 pairs within one point of each other (Spearman correlation of the two rankings 0.9997). On the cleaned benchmarks, pairs that change order among pairs untied under both keys: SVAMP 27 of 115, GSM8K 10 of 116, TabFact 15 of 115, object counting 6 of 123, HotpotQA 29 of 114, SQuAD 10 of 122, DROP 43 of 124, Winograd 2 of 130, none on the other six.
+\end{itemize}
+
+\input{app_mmlu_unan}
+
+\FloatBarrier
+\input{app_sources}
+
+\FloatBarrier
+\input{app_reframe_mmlu9}
+
+\FloatBarrier
+
+\section{Cleaned benchmarks in detail}
+\label{app:plat}
+
+\input{app_plat_main9}
+
+\paragraph{Source.} The platinum-benchmarks release \citep{vendrow2025large} gives, for fifteen benchmarks, each question's original target, its cleaned (``platinum'') target and a status: consensus (every model agreed with the label; not reviewed), verified (reviewed, label right), revised (label changed or acceptable answers extended) or rejected (ambiguous or ill-posed). Their public cache holds the raw outputs of the models. We parse each output with one parser per answer type (number, letter, yes/no, span) and score it against both targets; a rejected question is void under the cleaned target. On consensus questions, where every model was judged right by the release, our scoring disagrees on no item for nine benchmarks, on at most 0.5\% of model--item cells for four, and on 2.2\% for one (BBH navigate), which bounds its own mistakes. Counts of revised and rejected items follow the public files as we downloaded them (November 2026) and can differ slightly from the counts printed in the paper. We use the fourteen benchmarks with stored outputs and the 17 models with outputs on all of them: GPT-4o (two versions) and GPT-4o mini; Claude 3.5 Sonnet (two versions) and 3.5 Haiku; Gemini 1.5 Flash, 1.5 Pro and 2.0 Flash; Llama 3.1 70B, 3.1 405B and 3.3 70B; Mistral Large and Small; Qwen2.5 72B; DeepSeek chat; Grok 2.
+
+\begin{table}[h]
+\caption{The fourteen cleaned benchmarks: flawed items, mean error of the 17 models against the original and cleaned targets, and the share of the mean error covariance over the 136 pairs that correcting the reference removes.}
+\label{tab:plat}
+\centering\small
+\begin{tabular}{@{}llrrrccc@{}}
+\toprule
+Group & Benchmark & Items & Revised & Rejected & Error, original & Error, cleaned & Share \\
+\midrule
+Arithmetic & SingleOp & 159 & 0 & 9 & 1.4\% & 0.2\% & 99\% \\
+ & SingleEq & 109 & 0 & 9 & 1.1\% & 0.1\% & 100\% \\
+ & MultiArith & 174 & 3 & 4 & 2.0\% & 0.1\% & 99\% \\
+ & SVAMP & 300 & 3 & 35 & 7.0\% & 1.8\% & 86\% \\
+ & GSM8K & 300 & 1 & 32 & 3.7\% & 2.1\% & 40\% \\
+Logic and tables & MMLU math & 270 & 0 & 3 & 10.9\% & 10.5\% & 3\% \\
+ & BBH logical deduction & 200 & 0 & 0 & 1.5\% & 1.5\% & 0\% \\
+ & BBH object counting & 200 & 0 & 10 & 3.6\% & 2.7\% & 50\% \\
+ & BBH navigate & 200 & 0 & 0 & 4.5\% & 4.5\% & 0\% \\
+ & TabFact & 200 & 3 & 31 & 8.9\% & 2.4\% & 91\% \\
+ & Winograd WSC & 200 & 0 & 5 & 9.1\% & 8.3\% & 9\% \\
+Reading & HotpotQA & 250 & 88 & 69 & 36.0\% & 1.1\% & 98\% \\
+ & SQuAD & 250 & 43 & 89 & 30.2\% & 3.9\% & 90\% \\
+ & DROP & 250 & 179 & 41 & 40.9\% & 3.3\% & 94\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Groups.} \Cref{tab:plat}. On the reading benchmarks most ``revised'' items extend the list of acceptable answer strings, so the original targets there are narrow string keys, not wrong facts; we report them apart. On the eleven other sets the mean error falls from 5.4\% to 3.4\% and the split of \cref{eq:root} is 27.9\% (second line) plus 30.6\% (first line) of the measured covariance; on all fourteen, 29.2\% plus 55.1\%, with the mean error correlation falling from 0.65 $[0.63,0.67]$ to 0.31 $[0.26,0.35]$. The identity holds to $10^{-16}$ in every bootstrap resample. Intervals resample items within each benchmark (1{,}000 times). In effective numbers of test-takers the 17 models go from 1.5 to 2.9 on all fourteen sets and from 2.2 to 2.9 on the eleven. For the 123 pairs of models from different labs the shares are 58.9\% (eleven sets), 84.5\% (arithmetic) and 39.5\% (logic and tables), the same as for all 136 pairs.
+
+\paragraph{Wrong labels against ill-posed questions.} The two kinds of flaw can be separated by removing one kind from the item set. On the eleven sets, 10 items have a wrong label and 138 are ill-posed. With the ill-posed questions removed (2{,}174 items), the ten wrong labels account for 25.0\% $[6.6,39.2]$ of the measured error covariance (arithmetic, 7 labels: 50.4\% $[{-}1.9,78.5]$; logic and tables, 3 labels: 13.6\% $[0,27.9]$). With the wrong labels removed instead (2{,}302 items), the ill-posed questions account for 52.4\% (arithmetic 82.3\%, logic and tables 30.1\%). MMLU-Redux, by contrast, counts wrong keys only, so the 26\% of the MMLU frontier (\cref{tab:root}) is comparable with the 25\% here and not with the 58\%.
+
+\paragraph{What the design cannot see.} Flaws were looked for among the questions that at least one of the release's models got wrong, which selects in two directions. A wrong label that every model reproduces stays ``consensus''; such items add to the true shared error and not to the measured one, so what the key \emph{hides} is understated. And a flawed item is the more likely to be found the more models trip on it, so the flaws found are the ones that matter most for shared error; an audit of a random sample of items would find flaws with a smaller share per flaw. The shares describe these releases.
+
+\FloatBarrier
+
+\section{Answer grading and human labels}
+\label{app:human}
+
+\input{app_human_main9}
+
+\paragraph{Protocol.} All rounds ran on CloudResearch Connect at \$0.27 per task. Afterwards we compared each accepted worker's pay with the time the platform recorded and paid the difference to \$7.25 an hour as a bonus; round 6 also paid a bonus of \$0.10 per task, because its tasks took longer than estimated. A worker looked the fact up, marked the answer Right, Wrong or Cannot tell, and pasted the link that settled it; every round excluded the workers of the earlier rounds and carried attention checks with known answers. \emph{Rounds 1--3} (522 tasks, 118 workers): 180 answers in four strata (\cref{tab:strata}) and 20 anchors (answers an earlier crowd settled unanimously), each labelled in rounds 1 and 2 and again in round 3 when not yet settled; a worker who missed an attention check lost all labels (one did: 40 labels, given in 3 to 43 seconds each, rejected and not paid). An answer is settled when two valid labels agree; 179 of 200 settled, 160 of them among the 180 stratum answers. \emph{Round 4} (110 tasks, 22 workers, all ten attention checks right): 50 answers from the cells where Opus, Fable and the audit agree, each labelled by two workers. Of the 100 labels, 93 agree with the audit, 6 are ``Cannot tell'' and one contradicts it; 44 answers are settled, all in agreement with the audit. \emph{Round 5} (110 tasks, 110 workers, all ten attention checks right): an adjudication of the ten answers on which settled verdicts contradicted the audit, Opus and Fable together, mixed with ten controls from the same cells on which the settled verdict agreed with the audit (matched on the cell and on the audit's verdict), so that workers could not tell which answers were in question. Each of the twenty was judged by five workers who had taken part in no earlier round, one task per worker; the adjudicated verdict is the majority of the five new labels among Right and Wrong (at least three such labels and a strict majority), and it replaces the earlier verdict. The two earlier labels are not counted: the ten were selected because those labels contradicted the audit. \emph{A published check}: 200 answers of the same pool, three annotators each, reported by \citet{yue2026blind}; 123 of its settled answers are in our pool, and the 20 anchors of rounds 1--3 were drawn from the 141 it settled unanimously. The three sources do not overlap in the analysis (anchors count with the published check): 160, 44 and 123 answers, 327 in all, carry a settled verdict (326 after round 5, in which one control ended in a tie). A task showed the question, the answer and the approximate date of the question's source; the task page is released with the labels. Single labels are noisy: the first two labels of an answer (rounds 1 and 2, before any exclusion) were identical for 113 of the 200 answers (Cohen's kappa 0.30 over Right, Wrong and Cannot tell; 13 and 46 of the 200 labels in the two rounds were ``Cannot tell''), which is why a verdict needs two agreeing labels and why the ten contradictions of \cref{tab:ten} were adjudicated by a larger panel. \emph{Round 6} (135 tasks, one per worker, with the same form): a blind check of 35 MMLU answer keys and ten controls, described with its results in \cref{app:mmlu}.
+
+\begin{table}[h]
+\caption{Strata of rounds 1--3. The strata were drawn from an initial 6{,}384-answer subset of the 6{,}513-answer pool, whose sizes the last column gives; \cref{tab:cellsqa} counts the full pool.}
+\label{tab:strata}
+\centering\small
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+Stratum & Items & Definition & Pool \\
+\midrule
+F\_acc & 50 & Opus 5.5 or Fable 5.2 accepts; the audit says wrong & 82 \\
+F\_rej & 50 & A frontier judge rejects; the audit says right & 367 \\
+J & 40 & The five-lab jury disagrees with the audit; Opus and Fable agree with it & 1{,}062 \\
+E & 40 & The student is sure; the audit says wrong; the jury accepts & 91 \\
+Anchors & 20 & Answers an earlier crowd settled unanimously (10 right, 10 wrong) & 141 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\caption{The pool by who agrees with the audit, and what settled human verdicts say in each cell, before and after the adjudication of round 5 ($^{\ast}$29 after it: one control ended in a tie, so 234 answers of the last four rows stay settled).}
+\label{tab:cellsqa}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Cell & Answers & Settled by humans & \makecell[r]{Against the audit,\\rounds 1--4} & \makecell[r]{Against the audit,\\after adjudication} \\
+\midrule
+Opus and Fable both disagree with the audit & 311 & 56 & 42 & 42 \\
+Only Opus disagrees & 82 & 12 & 5 & 5 \\
+Only Fable disagrees & 62 & 24 & 9 & 9 \\
+All three agree; the five-lab jury disagrees & 1{,}073 & 84 & 7 & 5 \\
+All three and the jury agree; the string key disagrees & 602 & 30$^{\ast}$ & 2 & 0 \\
+All agree; one or two other graders dissent & 2{,}169 & 62 & 1 & 0 \\
+All nine LLM graders, the key and the audit agree & 2{,}214 & 59 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Estimating the truth without assuming it.} Where humans settled an answer, the truth is their verdict. Elsewhere it is imputed within the cells of \cref{tab:cellsqa} (the first three split by the audit's verdict): the audit is flipped with a probability drawn from the Jeffreys Beta posterior of that cell's rate of human contradiction. Every quantity is computed in each of 2{,}000 draws; we report means and 2.5--97.5 percentiles. Rates are weighted to the pool: the cell where the five-lab jury dissents is split into the corner that rounds 1--3 oversampled (stratum E: 101 answers, 46 settled; 5 contradictions before the adjudication, 3 after) and the rest (972 answers, 38 settled, 2 contradictions before and after), each with its own rate, which gives 6.5\% $[1.7,14.8]$ for the cell after adjudication (6.8\% $[2.1,15.1]$ before) against the unweighted 5 of 84. The readings differ in the four cells where Opus, Fable and the audit agree. \emph{Nothing hidden} sets their rates to zero (the reading of a design that only checks disagreements). The two \emph{adjudicated} readings use the panel's verdicts for the twenty re-examined answers: one keeps the rate of the cell where the five-lab jury disagrees and sets the other three to zero, as the adjudicated counts suggest (0 of 150); the other keeps a Jeffreys rate in every cell, so that cells with no observed contradiction still carry their uncertainty. \emph{Rounds 1--4 at face value} takes every verdict as it stood before the adjudication.
+
+\begin{table}[h]
+\caption{Answer grading under four readings (mean and 95\% range over 2{,}000 draws). Measured against the audit, Opus errs on 6.0\% and Fable on 5.7\% of answers, both err on 4.8\%, and their error correlation is 0.80.}
+\label{tab:readings}
+\centering\small
+\input{tab_readings}
+\end{table}
+
+\begin{table}[h]
+\caption{Round 5. The ten answers on which settled human verdicts contradicted the audit, Opus and Fable together, and ten controls, each judged again by five new workers. Dissent: who else disagrees with the audit on the answer (jury: the five small judges from other labs; key: only the string key; other: one or two other graders). Panel: labels Right--Wrong--Cannot tell. The panel upholds five contradictions, all where the jury dissents, overturns five, confirms nine controls and ties on one.}
+\label{tab:ten}
+\centering\scriptsize
+\setlength{\tabcolsep}{2.3pt}
+\input{tab_ten}
+\end{table}
+
+\paragraph{Findings.} Where the frontier and the audit disagree, people side with the frontier on 56 of 92 settled answers (61\%; 63\% $[54,72]$ with each stratum weighted by its size in the pool; rounds 1--3 alone: 52 of 86, 95\% interval 50--70\%), and on 42 of 56 (75\%) when Opus and Fable agree with each other against the audit. The audit accepts answers that name the right person plus a wrong one and strings that match a reference but not the question, and it rejects right answers missing from its references. Where audit, Opus and Fable agree, rounds 1--4 and the published check left 10 contradictions among 235 settled answers: 7 of 84 where the five-lab jury also disagrees with the audit and 3 of 151 elsewhere (Fisher exact $p=0.037$). After the adjudication (\cref{tab:ten}) five stand, all in the jury-dissent cell: 5 of 84 against 0 of 150 ($p=0.006$; among the ten contradictions alone, 5 of 7 against 0 of 3, $p=0.17$). The panel overturned all three contradictions outside that cell and two inside it, and flipped no control. Four of the five that stand are answers the small judges accept and the panel accepts with them. The crowd is a noisy judge too: of the ten two-label verdicts that contradicted three agreeing graders, a panel of five reversed half, and none of the ten controls.
+
+\FloatBarrier
+
+\FloatBarrier
+\input{app_related9}
+
+\FloatBarrier
+\section{Reproducibility and compute}
+\label{app:repro}
+
+All analyses run on CPU from stored or public per-item results. New compute, by the cloud provider's log of machine time: \VgpuLfour{} L4 GPU-hours and \VgpuAhundred{} A100 GPU-hours for the swap experiments, labelling with the open judges and training included (\VgpuFirst{} L4 GPU-hours for a smaller pilot with three judges that this paper does not report, the rest for the main experiment), and under 10 L4 GPU-hours for earlier scoring with open models; about \$100 of Claude batch API calls (four models on MMLU-Redux; two judges on 15{,}000 pairs), \$34 of Gemini and \$15 of OpenAI API calls (two judges and four models on MMLU-Redux each) for the runs at the lowest reasoning setting; \$88 for the answers with reasoning on (\cref{app:reason}), \$42 of it for two further attempts with Gemini 4 Carbon; the swapped-order labels of the six API judges on the training pairs, through the same APIs; and \$334.40 for the 877 crowd tasks (837 accepted): \$0.27 per accepted task, a bonus of \$0.10 for each of the 135 tasks of round 6, the bonuses that bring every accepted worker to at least \$7.25 an hour for the time the platform recorded, and the platform's fees. The source check of \cref{app:sources} used no crowd work.
+
+\paragraph{Models and data.} Open models are the public hub versions of November 2026. Judges: \texttt{Qwen/Qwen2.5-7B-Instruct}, \texttt{Qwen/Qwen2.5-3B-Instruct}, \texttt{microsoft/Phi-3.5-mini-instruct}, \texttt{microsoft/Phi-3-mini-4k-instruct}, \texttt{ibm-granite/granite-3.1-8b-instruct} and \texttt{ibm-granite/granite-3.1-2b-instruct}. Bases of the reward models: \texttt{HuggingFaceTB/SmolLM2-1.7B-Instruct}, \texttt{allenai/OLMo-2-0425-1B-Instruct}, \texttt{meta-llama/Llama-3.1-8B-Instruct}, \texttt{HuggingFaceTB/SmolLM2-360M-Instruct} and, in the pilot, \texttt{Qwen/Qwen2.5-0.5B-Instruct}. API models were called in November 2026 (Gemini at temperature 0; Claude and GPT models with the API's default sampling and the lowest effort or reasoning setting) and raw responses are stored: \texttt{claude-haiku-5-5} and \texttt{claude-sonnet-5-5}; \texttt{gemini-3.5-flash}, which the API serves with Gemini 3.6 Flash (the name we use), and \texttt{gemini-3.5-flash-lite}; \texttt{gpt-5.4-mini} and \texttt{gpt-5.4-nano}; on MMLU-Redux, the twelve models of \cref{tab:frontier}: \texttt{claude-haiku-5-5}, \texttt{claude-sonnet-5-5}, \texttt{claude-opus-5-5}, \texttt{claude-fable-5-2}, \texttt{gemini-4-carbon}, \texttt{gemini-4-argon}, \texttt{gemini-4-hydrogen}, \texttt{gemini-3.8-flash}, \texttt{gpt-6.2-astra}, \texttt{gpt-6.2-sol}, \texttt{gpt-6.1-terra} and \texttt{gpt-6-luna}. Arena pairs come from \texttt{lmarena-ai/arena-human-preference-55k}; RewardBench~2 prompts from the benchmark's public release; HELM predictions from its public storage; cleaned benchmarks from the platinum-benchmarks release and cache. We release the 79 HELM models with lab and series, the labels of the twelve judges and of their placebos, the test scores of every reward model with its seed, the twelve models' answers to MMLU-Redux at both reasoning settings, the source, address and passage for each of the 35 disputed keys, and the human labels without worker identifiers, at \url{https://github.com/liyu2195/taught-alike-graded-alike}.
+
+\paragraph{Scripts, one per result.} \texttt{w3\_an.py}, \texttt{m2\_an.py}, \texttt{v6\_swap.py}, \texttt{v61\_l8.py}, \texttt{v61\_vc.py}, \texttt{v8\_norm.py} and \texttt{v9\_kin.py} (\cref{sec:taught,sec:meet,app:wave,tab:norm}), \texttt{swap2\_an.py} (\cref{app:swap2,app:alike}), \texttt{v11\_dig.py} (\cref{sec:meet,app:graders}), \texttt{v6\_mmlu.py}, \texttt{v8\_unan.py}, \texttt{v8\_modelboot.py}, \texttt{v9\_unan\_cov.py}, \texttt{v9\_nag\_bins.py}, \texttt{v9\_carry\_tiers.py}, \texttt{v10\_kim\_removal.py}, \texttt{v10\_unan.py}, \texttt{v10\_audit.py}, \texttt{v11\_mmlu.py}, \texttt{x6\_an.py}, \texttt{x6\_an12.py} and \texttt{v10\_rerun\_check.py} (\cref{sec:graded,app:whose,app:mmlu,app:reason}), \texttt{mmlu\_root3.py} (\cref{tab:root,tab:frontier}), \texttt{plat\_build.py} and \texttt{plat\_root2.py} (\cref{tab:plat}), \texttt{rank\_flip.py} and \texttt{qa\_root\_r5.py} (\cref{tab:cellsqa,tab:readings,tab:ten}). The numbers of the main text are macros that a script writes from the analysis outputs, and the number-dense tables are written by scripts from the same outputs.

@@ -1,0 +1,34 @@
+\paragraph{MMLU: correcting the key removes more as models improve.} MMLU-Redux re-annotated MMLU \citep{gema2025mmlu} and found 85 wrong keys among the 5{,}406 questions we use ($\eta=\VetaRedux\%$); with the \VsrcWrong{} keys that published sources show wrong (\cref{app:sources}) there are \VknownWrong{} ($\eta=\VetaSrc\%$). We took the 79 HELM models' stored answers and ran twelve current models, four each from Anthropic, Google and OpenAI. By MMLU-Redux's corrections, the share of a pair's measured error covariance that disappears when the keys are fixed is 7\% for HELM models with at least 80\% accuracy and 26\% for the 66 frontier pairs (\cref{tab:root}, \cref{fig:root}a); correcting the \VsrcWrong{} source-settled keys as well removes \VcovSrc\% of the frontier pairs' covariance. \Cref{eq:kopt}, from each model's own rates, reproduces the change made by MMLU-Redux's corrections for all 4{,}095 pairs at $r=0.96$ ($0.73$ $[0.64,0.80]$ with rates and change from separate halves of the re-keyed questions). MMLU-Redux's key is itself a floor. On 35 questions that it left unchanged, all twelve frontier models choose the same other option, as do 86\% of the answers of the 27 most accurate HELM models. By MMLU-Redux's key all twelve miss 53 questions (1.0\% of the 5{,}406), these 35 among them, which carry 40\% $[32,47]$ of the frontier's error covariance; with the source-settled keys corrected as well, all twelve miss \VallMissN{} questions, which carry \VallMissShare\% \VallMissShareCi.
+
+\begin{table}[h]
+\caption{The share (\%) of the measured error covariance that correcting the reference removes, observed and by \cref{eq:kopt}; 95\% intervals over items. MMLU: wrong keys, with the source-settled keys for the frontier models only. Cleaned benchmarks: wrong labels and ill-posed questions.}
+\label{tab:root}
+\centering\small
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Pairs & Removed & \Cref{eq:kopt} \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{MMLU-Redux (85 of 5{,}406 keys wrong)}}\\
+HELM, both $\ge$80\% right (351) & 6.9 [4.4, 9.4] & 7.7 \\
+Frontier $\times$ HELM top (324) & 23.2 [16.9, 29.5] & 23.1 \\
+Frontier pairs, three labs (66) & 26.4 [18.5, 34.0] & 27.3 \\
+\quad + \mmOvN{} keys a crowd overturned & \mmOvRow & \\
+\quad the crowd's labels calibrated on its controls & \mmCalRow & \\
+\quad + \VsrcWrong{} keys wrong by published sources & \VcovSrcD{} \VcovSrcDCi & \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Cleaned benchmarks, 17 models, 8 labs (136 pairs)}}\\
+Arithmetic, 5 sets & 84.1 [70.3, 93.3] & 38.8 \\
+Logic and tables, 6 sets & 39.1 [25.6, 51.6] & 19.6 \\
+These 11 sets & 58.5 [46.9, 67.9] & 27.9 \\
+Reading, answer strings, 3 sets & 94.6 [91.6, 97.1] & 29.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[h]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig4_root.pdf}
+  \caption{\textbf{What the reference adds, by MMLU-Redux's corrections and the crowd check.} (a) MMLU: the share of a pair's measured error covariance that correcting the key removes, against the ratio of the pair's error rate to the key's, observed (filled) and by \cref{eq:kopt} (hollow), in eight bins; black: the groups of \cref{tab:root}; hollow stars: the frontier pairs after the blind crowd check of 35 disputed keys. (b) Cleaned benchmarks, 17 models: the share of flawed items, split by \cref{eq:root} into the part given by single-model rates and the part due to flawed items differing from one another; 95\% intervals over items. (c) Answer grading: answers on which the reference is wrong and both frontier graders are right (inflating) or wrong with it (hidden), if nothing is hidden and with the adjudicated verdicts, errors hiding only where other labs' judges dissent (jury cell) or in every cell.}
+  \label{fig:root}
+\end{figure*}

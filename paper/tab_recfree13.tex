@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & SmolLM2-1.7B & OLMo-2-1B & Llama-3.1-8B \\
+\midrule
+Judge groups found: API / open-weight & yes & yes & yes \\
+Models given their teacher's group & 12 of 12 & 12 of 12 & 6 of 6 \\
+One judge (mean over judges) & 0.18 & 0.20 & 0.20 \\
+All judges & 0.05 & 0.26 & $-$0.04 \\
+Recusal by known teacher & 0.62 & 0.65 & 0.79 \\
+Recusal found from agreement & 0.62 & 0.65 & 0.79 \\
+\quad mixed with all judges ($w$) & 0.64 (0.89) & 0.65 (0.90) & 0.79 (0.88) \\
+\quad cross-half (ceiling) & 0.47 (0.77) & 0.46 (0.69) & 0.82 (0.94) \\
+\quad any judge left out: min / mean & 0.62 / 0.62 & 0.56 / 0.62 & 0.68 / 0.77 \\
+\quad one judge of each group & 0.62 & 0.54 & 0.70 \\
+\quad 1 / 2 / 3 judges in the wrong group & 0.66 / 0.67 / 0.63 & 0.65 / 0.69 / 0.67 & 0.54 / 0.40 / 0.03 \\
+\quad three / four groups & 0.59 / 0.58 & 0.53 / 0.51 & 0.64 / 0.07 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,52 @@
+\section{More results}
+\label{app:more}
+
+This section gives results that support the main text without being needed to follow it: what a reference adds on MMLU (\cref{app:moreroot}), what a student inherits and why (\cref{app:moreinherit}), the base model as a second teacher (\cref{app:moretwo}), why the effect of an API judge looks smaller against another judge (\cref{app:moreapi}), what a pool of correlated evaluators is worth (\cref{app:morepool}), hand-cleaned benchmarks (\cref{app:moreplat}) and open-ended answer grading (\cref{app:moreqa}).
+
+\subsection{What a reference adds, on MMLU}
+\label{app:moreroot}
+
+\Cref{thm:root} splits what a reference adds to the covariance of two models' errors; the same law of total covariance, applied to the measured errors alone, gives \cref{prop:monotone}. On MMLU the first term of \cref{eq:root} is small: \VwithinFront{} for two frontier models, in units of their error correlation by MMLU's key, against \VkeyPartFront{} for the second.
+
+\paragraph{On MMLU.} Correcting the keys that MMLU-Redux's experts corrected removes \VcovRedux\% \VcovReduxCi{} of the frontier models' error covariance, against \VcovReduxHelm\% \VcovReduxHelmCi{} for earlier models above 80\% accuracy (intervals over questions). For the frontier models, correcting the keys that published sources show wrong as well removes \VcovSrc\% \VcovSrcCi, and the correlation of two frontier models falls to \VphiSrc{} \VphiSrcCi. From each model's own rates, \cref{cor:kopt} reproduces the effect of the experts' corrections on all \mPairs{} pairs of the 91 models at $r=\mFitR$ (\cref{app:mmlu}).
+
+\subsection{What a student inherits}
+\label{app:moreinherit}
+
+\Cref{thm:inherit} describes the Bayes classifier of the teacher's labels; a finite student approaches it without reaching it. A tilt becomes a rule: the placebos of the open-weight judges prefer the longer response on \VtiltLoT--\VtiltHiT\% of pairs, by construction and for no other reason, and their students on SmolLM2-1.7B prefer it on \VruleLoT--\VruleHiT\%. Two placebos, which share nothing but the human vote and that tilt, agree on \VplAgT\% of pairs, their students on \VplStAgT\%.
+
+\paragraph{Resemblance is passed on.} If noise is dropped, what two students owe to their teachers is how alike the teachers' tendencies are. Across the 66 pairs of judges, the error correlation of two students follows that of their two teachers at $r=\VpairRT$ with a slope of \VslopeT{} on SmolLM2-1.7B, at $r=\VpairRO$ with a slope of \VslopeO{} on OLMo-2-1B, and across the \VpairNL{} pairs of 8B students at $r=\VpairRL$ with a slope of \VslopeL{} (\cref{fig:taught}a). Much of this spread is the difference between the API judges and the open-weight judges; within each group the rate at which differences pass on is lower (\cref{app:swap2}).
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig3_teachers.pdf}
+  \caption{\textbf{More of the swap experiment.} (a) The error correlation of two judges against that of their students on one base model: the 66 pairs of judges on each of two bases, and \VpairNL{} pairs on Llama-3.1-8B. (b) Mean error correlation of two judges, and of two students by what they share: nothing, the base model, the labels, or both (95\% intervals over judges). (c) The six API judges: error correlation of a student with its own teacher minus with a judge of another series, on all test pairs and on the pairs where the teacher gives one verdict in both presentation orders; black: mean. (d) Thirteen groups of students on SmolLM2-1.7B ranked by accuracy, graded by human votes and by a judge (as in \cref{fig:teach}c).}
+  \label{fig:taught}
+\end{figure*}
+
+\subsection{Two teachers: the labels and the base}
+\label{app:moretwo}\label{sec:two}
+
+The regression of students' on teachers' correlations has an intercept. Students that share a base model share \VicptT{} on top of what their teachers share (\VicptO{} on OLMo-2-1B), so two students on one base are more alike than their teachers in \VaboveT{} of 66 pairs (\VaboveO{} on OLMo-2-1B). With students on two base families the two sources separate (\cref{fig:taught}b). Two students that share neither labels nor base have an error correlation of \VttNoneTO, as much as two judges (\VpairTeach). Shared labels raise it to \VttLabTO, a shared base to \VttBaseT, and both to \VttBoth: the labels add \VttLabelAcross{} \VttLabelAcrossCi, the base \VttBaseOther{} \VttBaseOtherCi, and the two together \VttInter{} more than their sum (intervals resample the twelve judges). A student has two teachers: the judge that wrote its labels and the model it was built on. All students also share the human vote as their reference, whose own errors enter every one of these correlations (\cref{thm:root}).
+
+One model with these parts (the judges' tendencies, passed on at a rate per judge and per base; a component per base; one per teacher and base) fits the \VvcN{} error correlations among the twelve judges and \VvcStud{} students, which range from \VvcMin{} to \VvcMax, with a mean absolute residual of \VvcJJ{} between judges, \VvcSJ{} between students and judges and \VvcSS{} between students (\VvcPar{} parameters, fitted to these correlations; \cref{app:wave}).
+
+\subsection{Why an API judge's effect looks smaller against another judge}
+\label{app:moreapi}
+
+Against its placebo's student a judge's own student stands out as much for the API judges (\VgapTApi) as for the open-weight judges (\VgapTOpen). Against another judge the margin is large for the open-weight judges (\VownTOpen{} against \VotherTOpen) and looks faint for the API judges (\VownTApi{} against \VotherTApi), and part of that is measurement. The open-weight judges were asked in both presentation orders and their labels average the two. The students of an API judge learned from its labels in the stored order; asked again with the order swapped (Claude and GPT models at the API's default sampling, Gemini at temperature 0; \cref{app:repro}), an API judge prefers the other response on \VflipLo--\VflipHi\% of pairs, depending on the judge. Such a change mixes a preference for a position with sampling noise, and a reward model scores each response on its own and can learn neither: a student sides with its teacher's label on \VfollowIncT\% of these test pairs and on \VfollowConsT\% of the others. On the test pairs where an API judge gives one verdict in both orders, the margin of its own student over another judge doubles, from \VapiAllT{} to \VapiConsT{} \VapiConsTCi{} (\cref{fig:taught}c), and from \VapiAllO{} to \VapiConsO{} on OLMo-2-1B. At 8B the margin is plain on all test pairs: the students of the API judges share \VownLApi{} with their teacher and \VotherLApi{} with another judge.
+
+\subsection{What a pool of correlated evaluators is worth}
+\label{app:morepool}\label{sec:families}
+
+Measured against the human vote, the twelve judges of our experiment count by \cref{eq:neff} as \VneffJ{} \VneffJCi{} independent judges, and one student of each on one base as \VneffST{} on SmolLM2-1.7B and \VneffSO{} on OLMo-2-1B: the students share a base, a second teacher. On the 14{,}954 pairs that carry all twelve labels, the majority vote of the twelve judges agrees with people on \pMaj\% of pairs, less than their best member there (Claude Sonnet~5.5, \pBest\%); on the \swTest{} test pairs the best judge is Gemini 3.6 Flash, at 75.4\%.
+
+\subsection{Hand-cleaned benchmarks}
+\label{app:moreplat}\label{sec:plat}
+
+Platinum benchmarks re-examined by hand every item of fifteen saturated benchmarks that some frontier model got wrong \citep{vendrow2025large}, and from their public cache we score 17 models, on the fourteen with stored outputs, of eight labs against the original and the cleaned targets. On the eleven sets with one answer per question, \cFlawed{} of \cItems{} items are flawed, \cWrongN{} with a wrong label and \cIllN{} ill-posed. With the ill-posed questions removed from the item set, correcting the wrong labels removes \cLabels\% \VplatLabelsCi{} of the models' error covariance, about as much as correcting the experts' keys removes on MMLU (\VcovRedux\%); with the ill-posed questions, the flawed items account for \cShare\%, \cArith\% on the five arithmetic sets and \cLogic\% on the six of logic and tables. Cleaning the targets, which corrects the wrong labels and removes the ill-posed questions, raises what the 17 models are worth from \cNeffElevenOrig{} independent models to \cNeffElevenClean{} on these eleven sets (\cref{app:plat}).
+
+\subsection{Open-ended answer grading}
+\label{app:moreqa}\label{sec:qa}
+
+Graders judge 6{,}513 answers to quiz questions against a reference that accepts an answer if a string key matches or a Claude model reading the key accepts it, and crowd workers looked sampled answers up (\cref{app:human}). Where Claude Opus~5.5 or Fable~5.2 disagrees with the reference, people side with the grader on \aSide{} of \aSideOf{} settled answers. The reference is wrong, with both graders right, on \aInfl\% of all answers, which inflates the graders' shared error as \cref{cor:sign} predicts.

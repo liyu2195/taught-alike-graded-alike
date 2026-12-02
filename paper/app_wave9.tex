@@ -1,0 +1,91 @@
+
+\subsection{All students: three seeds, three placebo draws, four bases}
+\label{app:wave}
+
+\paragraph{Students.} The numbers of the main text use every reward model of the experiment, \VnStud{} in all, on the \swTest{} test pairs that carry every judge's label. On SmolLM2-1.7B (\VnStudT{} models): three seeds for each of the twelve judges and for the human vote; one student for each of three independent draws of every judge's placebo; one student of the length rule; and, for the six API judges, two students trained on order-averaged labels and one on the placebo of those labels (see below). On OLMo-2-1B (\VnStudO{}): one student per judge, per placebo and for the human vote. On SmolLM2-360M (\VnStudS{}): one student per judge. On Llama-3.1-8B (\VnStudL{}): one student for each of six judges, one of each series (Claude Sonnet 5.5, Gemini 3.6 Flash, GPT-5.4 mini, Qwen2.5-7B, Phi-3.5-mini, Granite-3.1-8B), one for the placebo of each, and one for the human vote. OLMo-2-1B and Llama-3.1-8B are trained like SmolLM2-1.7B (LoRA adapters of rank 16, learning rate $10^{-4}$, two epochs, the same pairs in the same order). Intervals resample the test pairs (1{,}000 resamples); $t$-intervals are across the judges of a base.
+
+\begin{table}[h]
+\caption{The swap on four bases. Error correlations against the human vote on the \swTest{} test pairs, with 95\% intervals over test pairs; agreement is the share of test pairs with the same preference and needs no reference; the last block compares, for the pairs of judges with students on the base, the error correlation of the two judges with that of their students. Llama-3.1-8B has students for six of the twelve judges.}
+\label{tab:w3bases}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tab_w3bases}
+\end{table}
+
+\paragraph{Seeds and draws.} With seeds 1 and 2 and one draw of each placebo (the 39 students analysed in \cref{app:swap2}), a student correlates \tOwn{} with its teacher and \tOther{} with a judge of another series, and the placebo's student \tPlac{} with the teacher (gap \tGap). With three seeds and three draws the four numbers are \VownT, \VotherT, \VplacT{} and \VgapT{} (\cref{tab:w3bases}). Across the three draws of a placebo, the correlation of its student with the judge has a standard deviation of \VplacSdMean{} on average over the judges and at most \VplacSdMax.
+
+\paragraph{Other bases.} On OLMo-2-1B every contrast of the main text returns: a student is closer to its teacher than the placebo's student is, for twelve judges of twelve (\VgapO{} \VgapOJ{} across judges); a student agrees with its teacher more often than the length rule agrees with that teacher, for twelve of twelve (and for every judge on the other three bases); and two students follow their two teachers with a slope of \VslopeO{} ($r=\VpairRO$). The 360M students, which have no placebo students, correlate \VownS{} with their teacher (\VownT{} at 1.7B) and exceed a judge of another series by a similar margin (\VgapOtherS{} against \VgapOtherT).
+
+\paragraph{A larger student.} On Llama-3.1-8B, with six judges, a student correlates \VownL{} \VownLCi{} with its teacher, \VotherL{} with a judge of another series and the placebo's student \VplacL{} with the teacher; the gap to the placebo's student is \VgapL{} \VgapLCi{} (\VgapLJ{} across the six judges) and holds for six of six. These students are also better reward models: they agree with the human vote on \VaccLoL--\VaccHiL\% of test pairs (human-trained: \VaccHL\%) and choose the best of four completions on \VrbLJudgeLo--\VrbLJudgeHi\% of RewardBench~2 prompts. \Cref{tab:l8} sets the same six judges side by side on the four bases. In raw terms every one of the six 8B students shares more of its teacher's errors than its 1.7B counterpart (\VsizeGain{} \VsizeGainCi{} on average), but a more accurate student shares more errors with every accurate judge, its teacher or not; normalized for error rates, the margin over the controls does not shrink (below). The margin of the API judges over another judge, which is small on the small bases, is \VownLApi{} against \VotherLApi{} for a judge of another series at 8B (\VapiAllL{} \VapiAllLCi{} on all test pairs, \VapiConsL{} on the order-consistent ones). The \VpairNL{} pairs of 8B students follow their teachers with a slope of \VslopeL{} and an intercept of \VicptL{} ($r=\VpairRL$), and all \VaboveL{} lie above their teachers. With a judge as the reference, each of the six judges ranks its own 8B students first among the seven groups (\cref{tab:w3grader}).
+
+\begin{table}[h]
+\caption{The six judges that have students on all four bases. Error correlation of a student with its teacher by base; for the Llama-3.1-8B students, the error correlation of the placebo's student with the teacher and of the student with a judge of another series, the rank of the judge's students among the seven groups by the human vote and by the judge itself, the judge's grade of its own students minus people's, and the students' accuracy by the human vote. Columns of the 8B block: error correlation of the placebo's student with the teacher (plac.) and of the student with a judge of another series (other); rank by the human vote (H) and by the judge (J); gain in points; accuracy in \%.}
+\label{tab:l8}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\input{tab_l8}
+\end{table}
+
+\paragraph{The student side by base.} \Cref{tab:trend} orders the four bases by the accuracy of their students, for the six judges with students on all four. Besides the error correlation it gives a share that needs no correlation: of the test pairs a student gets wrong, the share its teacher gets wrong too. These six teachers err on \VtrTerr\% of test pairs; the student of a placebo, which was trained on labels with the teacher's accuracy and taste for length, shares \VtrZshareLo--\VtrZshareHi\% of its errors with the teacher on every base that has placebos; the teacher's own student shares \VtrShareS\%, \VtrShareT\%, \VtrShareO\% and \VtrShareL\%. A student trained on human votes is a second control, more accurate than any judge's student and taught by no judge: it shares \VtrHshareT\%, \VtrHshareO\% and \VtrHshareL\% of its errors with these judges. Every raw measure rises with the students' accuracy, for the controls as well as for the teacher's own student, as \cref{prop:monotone} leads one to expect of better models under one noisy reference, a single human vote. The teacher's own student exceeds both controls on every base. In raw terms the excess also grows from SmolLM2-1.7B to Llama-3.1-8B (lower block of \cref{tab:trend}), but raw correlations of error indicators are capped by the error rates, which change from base to base; \cref{tab:norm} divides by the cap.
+
+\begin{table}[h]
+\caption{The student side by base, for the six judges with students on all four bases; the bases are in the order of their students' accuracy. 95\% intervals over test pairs. Lower blocks: the number of the six judges for which a quantity is larger on a base than on the base to its left, and the differences between Llama-3.1-8B and SmolLM2-1.7B.}
+\label{tab:trend}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tab_trend}
+\end{table}
+
+\paragraph{Normalized for error rates.} For two error indicators with rates $\bar m_{\mathrm{lo}}\le\bar m_{\mathrm{hi}}$ the correlation is at most $\phi_{\max}=\sqrt{\bar m_{\mathrm{lo}}(1-\bar m_{\mathrm{hi}})/(\bar m_{\mathrm{hi}}(1-\bar m_{\mathrm{lo}}))}$. \Cref{tab:norm} divides each error correlation with a judge by this cap, pair by pair, for the six judges with students on the three LoRA bases (intervals resample test pairs). The margin of the teacher's own student over the student trained on human votes is the same on the three bases; over the placebo's student it is larger at 8B, where the student of Gemini 3.6 Flash's placebo correlates \VzMFplacL{} with its judge (the other placebo students 0.24--0.38; \cref{app:limits}). From 1B to 8B parameters the effect of the teacher does not shrink.
+
+\begin{table}[h]
+\caption{Error correlations with the judge divided by their largest value given the two error rates ($\phi/\phi_{\max}$), for the six judges with students on all three LoRA bases. 95\% intervals over test pairs; lower block, differences between Llama-3.1-8B and SmolLM2-1.7B and the number of the six judges for which the 8B value is larger.}
+\label{tab:norm}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tab_norm9}
+\end{table}
+
+\paragraph{Presentation order.} The open-weight judges were run in both presentation orders on every pair, and their labels average the two. The API judges label the training pairs in the stored order. Asked again in the swapped order, an API judge prefers a different response on \VflipLo--\VflipHi\% of the 15{,}000 pairs (\cref{tab:w3api}); on those pairs its stored-order label follows the position of a response and not its content. A reward model scores each response on its own and cannot represent a preference for a position, so by \cref{thm:inherit}(i) this part of the teacher's labels is noise to the student: on the test pairs where the two orders disagree, a student sides with its teacher's label half the time. The same labels enter the measurement, because the teacher's errors on the test pairs are counted from its stored-order labels. On the test pairs where the teacher gives one verdict in both orders, the margin of the own teacher's student over a judge of another series is about twice as large on each of the three small bases, and it grows most for the judges that flip most (from \VnanoAll{} to \VnanoCons{} for the students of GPT-5.4 nano). Training on order-averaged labels (the label where the two orders agree, a fair coin where they do not) leaves both margins where they were: \VapiB{} \VapiBCi{} on all test pairs and \VapiConsB{} \VapiConsBCi{} on the order-consistent ones, against \VapiAllT{} and \VapiConsT{} for students of the stored-order labels. A student already ignores the position; what changes between the two columns is how much position noise the teacher's own test labels carry.
+
+\begin{table}[h]
+\caption{The six API judges and presentation order. Order flips: share of the 15{,}000 pairs on which the judge prefers a different response when the two are shown in the other order. Error correlation of the judge's students on SmolLM2-1.7B with the judge and with a judge of another series, on all test pairs and on those where the judge gives one verdict in both orders; share of test pairs on which the students side with the judge's stored-order label. Margins: own minus another judge, mean of the six (of the three with students on Llama-3.1-8B), 95\% interval over test pairs.}
+\label{tab:w3api}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\input{tab_w3api}
+\end{table}
+
+\paragraph{Two teachers.} Take every pair of students trained on judges' labels and sort it by whether the two share their labels (the same judge) and their base (\cref{tab:w3two}). The label effect is the difference between pairs with the same and with different labels, across two bases or within one; the base effect is the difference between pairs on the same and on different bases, for students of different judges or of the same judge. Intervals resample the twelve judges (2{,}000 resamples), so that they describe judges like these twelve and not these twelve only. Students of different judges on different bases are as alike as two judges (\VttNoneTO{} against \VpairTeach): what makes same-base students more alike than their teachers is the base. SmolLM2-1.7B and SmolLM2-360M, two sizes of one family, behave as two different bases here (\VttNoneTS{} and \VttLabTS). With Llama-3.1-8B as the second base (six judges), shared labels add \VttLabelAcrossL{} \VttLabelAcrossLCi{} and a shared base \VttBaseOtherL{} \VttBaseOtherLCi.
+
+\begin{table}[h]
+\caption{Two teachers. Mean error correlation of two students by what they share, for each pair of bases, and the effects of shared labels and of a shared base. 95\% intervals resample the twelve judges.}
+\label{tab:w3two}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\input{tab_w3two}
+\end{table}
+
+\paragraph{One model for every correlation.} The units are the twelve judges and the \VvcStud{} students trained on a judge's labels (36 on SmolLM2-1.7B, 12 on OLMo-2-1B, 12 on SmolLM2-360M, 6 on Llama-3.1-8B), \VvcUnits{} in all, and the data are their \VvcN{} pairwise error correlations. The model writes every correlation as a sum of products of loadings. Each judge $j$ has a loading vector $\lambda_j\in\mathbb R^3$ on three factors of what judges tend to get wrong, a loading $p_j$ on a component that judges share with one another and do not pass on, and an own tendency of variance $\tau_j^2$; each base $b$ has a rate $h_b$, a component of variance $\beta_b^2$ shared by all students on it, and a constant $c_b$; each judge has a rate $g_j$; and $\omega$, $\gamma$ are two scalars. Then
+\begin{align*}
+\text{two judges } j,l:&\quad \lambda_j^\top\lambda_l+p_jp_l,\\
+\text{student of } j \text{ on } b \text{ and judge } l:&\quad h_bg_j\,\lambda_j^\top\lambda_l+\mathbb 1[l{=}j]\,h_bg_j\,\omega\tau_j^2+c_b,\\
+\text{students of } j \text{ on } a \text{ and of } l \text{ on } b:&\quad h_ah_bg_jg_l\big(\lambda_j^\top\lambda_l+\mathbb 1[l{=}j]\,\omega^2\tau_j^2\big)+\mathbb 1[a{=}b]\,\beta_b^2+\mathbb 1[a{=}b,\,l{=}j]\,\gamma^2 .
+\end{align*}
+The \VvcPar{} parameters are fitted by least squares, the three kinds of correlation weighted equally. \Cref{tab:vc} gives the residuals. The correlations range from \VvcMin{} to \VvcMax{} with a standard deviation of \VvcSdSJ--\VvcSdSS; one mean per cell of kinship (series, group of judge, same or different base) leaves a mean absolute residual of \VvcCellLo--\VvcCellHi, and the model \VvcJJ--\VvcSS. This is an in-sample fit of a descriptive model: it says that the ingredients of the main text (tendencies that are passed on at a rate, a component of the base, and noise that is not passed on) are enough to reproduce every correlation of the experiment to within two or three hundredths on average.
+
+\begin{table}[h]
+\caption{The variance-components model: the correlations to be reproduced, the residual of a model with one mean per cell of kinship, and the residuals of the model (in sample; \VvcPar{} parameters).}
+\label{tab:vc}
+\centering\small
+\input{tab_vc}
+\end{table}
+
+\paragraph{The grader swap on three bases.} \Cref{tab:w3grader} repeats \cref{sec:meet} for the three bases that have human-trained students. On each base the groups (thirteen, or seven on Llama-3.1-8B) are ranked by their accuracy against each of the labellings of their teachers and the human vote; the accuracy of a group is the mean over its students.
+
+\begin{table}[h]
+\caption{A judge as the reference, on three bases. 95\% intervals over test pairs.}
+\label{tab:w3grader}
+\centering\small
+\input{tab_w3grader}
+\end{table}

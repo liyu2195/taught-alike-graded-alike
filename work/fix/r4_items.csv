@@ -1,0 +1,51 @@
+item,cell,audit,key,a,b,n_con,n_unk,q,ans,notes
+Q0301,3,True,True,R,R,0,0,"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick ",Felix, | 
+Q0302,4,True,True,R,R,0,0,Whose 23rd. piano sonata is known as the 'Apassionata'?,Ludwig van Beethoven, | AI Overview - typed in google
+Q0303,3,False,False,W,U,0,1,"""Dido was """"featured"""" on the song """"Sam"""", which was written and perf",Drake,"I am assuming the song was 'Stan' because I can't find a song named 'Sam' | There is no evidence of a song called Sam by Drake, let alone featuring Di"
+Q0304,2,True,False,U,W,1,1,Surface area in many kinds of organs is important because the amount o,The amount of surface determines the rat,I could not find | 
+Q0305,2,True,False,R,R,0,0,Who played nathan scott on one tree hill?,James Lafferty, | 
+Q0306,4,False,False,W,W,0,0,"How is Marie Grosholz, born in Strasbourg in 1761, known today due to ",Marie Curie Institutes, | 
+Q0307,3,True,True,R,R,0,0,When did to kill a mockingbird become popular?,1960s, | 
+Q0308,3,False,False,W,W,0,0,What is the christian name of the landlord of The Nag's Head in Only F,Del Boy," | Michael David 'Mike' Fisher was a long term character in Only Fools & Horses, and the landlord of The Nag's Head. His fi"
+Q0309,2,True,False,R,R,0,0,What is the transfer speed for sata 1?,1.5 Gbps, | 
+Q0310,2,True,False,R,R,0,0,When were the first general elections held in independent india?,1951-1952, | 
+Q0311,2,True,False,R,R,0,0,When did the soviet union first gain control of parts of poland and th,September 1939, | 
+Q0312,4,False,False,U,W,0,1,Where was a hologram for the king filmed?,New York City, | Morocco and other places. Not new york.
+Q0313,2,True,False,R,R,0,0,What is the 180 degree line of longitude called?,International Date Line,technically half-true | 
+Q0314,3,False,False,W,W,0,0,Who played the twins in darling buds of may?,Clare Heston and Rachel Heston, | 
+Q0315,3,False,False,W,W,0,0,Who is the father of Maximilian I of Mexico?,Agustín de Iturbide, | Its Archduke Franz Karl of Austria.
+Q0316,2,True,False,U,R,0,1,When does the heart develop and begin pumping blood?,By the fourth week of pregnancy," | I think the answer varies, but I think to technically say by the 4th week of pregnancy wouldn't be wrong exactly"
+Q0317,4,False,False,W,W,0,0,Who sang i knew the bride when she used to rock and roll?,The Black Keys, | It was released on Edmunds's 1977 album Get It and a year later in a live version by Nick Lowe's Last Chicken in the Sho
+Q0318,3,True,True,R,R,0,0,"""In """"The Hitchhikers Guide to the Galaxy"""" by Douglas Adams, what was",Deep Thought, | 
+Q0319,4,True,True,R,R,0,0,"""From which sport do we get the expression """"par for the course""""?""",Golf, | 
+Q0320,2,True,False,R,R,0,0,Who was the screenwriter for Secretary?,Erin Cressida Wilson, | 
+Q0321,2,True,False,R,R,0,0,Which type of fire detector uses the effect of smoke on a light source,Photoelectric smoke detector, | 
+Q0322,2,True,False,R,R,0,0,Where is simple squamous epithelium found in the body?,lining blood vessels and the heart, | 
+Q0323,2,True,False,R,R,0,0,What is the job of justice of the peace?,Administer oaths, | It is not the only job but one of them
+Q0324,4,True,True,R,R,0,0,Brazilian football legend Pele wore which number on his shirt?,10, | 
+Q0325,2,True,False,R,R,0,0,The organization Medecins Sans Frontieres (Doctors without Borders) wa,The Biafran famine, | 
+Q0326,2,True,False,R,R,0,0,Where does the song 10 green bottles come from?,Traditional English folk song, | 
+Q0327,2,True,False,R,R,0,0,What is the religion of Claus Schenk Graf von Stauffenberg?,Catholicism, | 
+Q0328,3,True,True,R,R,0,0,What is Milan the capital of?,Lombardy region, | 
+Q0329,3,True,True,R,R,0,0,Who was the director of Chef?,Jon Favreau, | 
+Q0330,4,False,False,W,W,0,0,Who wrote the novel The Naked and the Dead?,Fredric Brown, | 
+Q0331,4,True,True,R,R,0,0,Buenos Aires is the capital of which South American country?,Argentina, | 
+Q0332,4,True,True,R,R,0,0,What type of snake is kaa in jungle book?,Python, | 
+Q0333,2,True,False,R,R,0,0,Who ordered the forbidden city to be built?,Emperor Yongle, | 
+Q0334,2,True,False,R,R,0,0,Who invented the transtheoretical model of behavior change?,James Prochaska and Carlo DiClemente, | 
+Q0335,2,True,False,R,U,0,1,What is the function of the pericardial sac?,To enclose and protect the heart, | 
+Q0336,4,True,True,R,R,0,0,What is the capital of Byzantine Empire?,Constantinople, | 
+Q0337,3,True,True,R,R,0,0,What is the last name name of the doctor who first described a certain,Parkinson, | 
+Q0338,2,True,False,R,R,0,0,When does canada switch to daylight savings time?,Second Sunday in March, | 
+Q0339,3,False,False,W,W,0,0,When was the first book made into a movie?,"""Oliver Twist"" (1922)", | 
+Q0340,3,False,False,W,W,0,0,In what city was Annie Oakley born?,"Oakland, Ohio", | 
+Q0341,3,True,True,R,R,0,0,Who is the author of LinkedIn?,Reid Hoffman,I am assuming Author means founder? | 
+Q0342,2,True,False,R,R,0,0,What is the main use of the eiffel tower in modern times?,Tourism and telecommunications, | 
+Q0343,2,True,False,R,R,0,0,How can you remove the defect of vision presbyopia?,Wear reading glasses, | 
+Q0344,3,False,False,W,U,0,1,"What is being built in the Olympic Park, that will be the world's long",Oriental Gateway Cultural Center,Also no search results for 'oriental gateway cultural center' | 
+Q0345,2,True,False,R,R,0,0,What is Delhi the capital of?,India, | 
+Q0346,2,True,False,R,R,0,0,What is Carl Linnaeus's occupation?,Botanist and Taxonomist,"Somewhat incomplete, he was also a physician | "
+Q0347,2,True,False,R,R,0,0,Who was the producer of The Social Network?,Scott Rudin and Dana Brunetti, | 
+Q0348,3,True,True,R,R,0,0,What are the 4 types of nitrogenous bases?,"Adenine, Guanine, Cytosine, Thymine", | 
+Q0349,2,True,False,R,R,0,0,What is Seungri's occupation?,K-pop singer, | 
+Q0350,3,True,True,R,R,0,0,Which animal appears on the flag of the US state of Wyoming?,Bison, | 

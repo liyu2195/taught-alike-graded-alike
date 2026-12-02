@@ -1,0 +1,31 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & SmolLM2-360M & SmolLM2-1.7B & OLMo-2-1B & Llama-3.1-8B \\
+\midrule
+Students' accuracy by the human vote (\%) & 61.3 [60.1, 62.5] & 63.4 [62.0, 64.6] & 64.1 [62.9, 65.4] & 67.8 [66.6, 69.0] \\
+Error correlation, student and its teacher & 0.36 [0.34, 0.38] & 0.42 [0.40, 0.43] & 0.43 [0.41, 0.45] & 0.54 [0.53, 0.56] \\
+\quad placebo's student and the teacher & -- & 0.25 [0.24, 0.27] & 0.22 [0.21, 0.24] & 0.28 [0.26, 0.30] \\
+\quad student minus placebo's student & -- & 0.16 [0.15, 0.18] & 0.20 [0.18, 0.22] & 0.26 [0.24, 0.28] \\
+Of the student's errors, share the teacher makes too (\%) & 51.9 [50.2, 53.6] & 56.1 [54.5, 57.9] & 57.3 [55.6, 59.0] & 67.1 [65.4, 68.7] \\
+\quad the same for the placebo's student & -- & 46.1 [44.4, 47.6] & 44.5 [42.8, 46.1] & 48.4 [46.6, 50.0] \\
+\quad the same for a student trained on human votes & -- & 47.1 [45.3, 49.0] & 47.9 [45.9, 49.8] & 54.9 [52.8, 57.2] \\
+Accuracy of the placebos' students (\%) & -- & 62.9 [61.7, 64.0] & 63.9 [62.7, 65.1] & 64.6 [63.4, 65.8] \\
+\quad of the students trained on human votes (\%) & -- & 66.7 [65.2, 68.1] & 68.7 [67.1, 70.2] & 73.9 [72.3, 75.5] \\
+Error correlation, human-trained student and the judge & -- & 0.25 [0.23, 0.27] & 0.25 [0.23, 0.27] & 0.31 [0.29, 0.34] \\
+Agreement with the teacher (\%) & 70.7 [69.8, 71.6] & 73.8 [73.0, 74.6] & 74.6 [73.7, 75.5] & 80.5 [79.7, 81.3] \\
+Teacher's grade of its students minus people's (points) & 9.4 [8.3, 10.6] & 10.5 [9.4, 11.6] & 10.4 [9.2, 11.6] & 12.7 [11.6, 14.0] \\
+\midrule
+Judges (of six) for which the base exceeds the one to its left: & & & & \\
+\quad error correlation with the teacher & & 6 & 5 & 6 \\
+\quad share of errors the teacher makes too & & 6 & 5 & 6 \\
+\quad the teacher's grade minus people's & & 6 & 3 & 6 \\
+\midrule
+Llama-3.1-8B minus SmolLM2-1.7B: error correlation & \multicolumn{4}{c}{0.13 [0.11, 0.14], larger for 6 of 6 judges} \\
+\quad share of errors the teacher makes too (points) & \multicolumn{4}{c}{10.9 [9.7, 12.3], 6 of 6} \\
+\quad error correlation, student minus placebo's student & \multicolumn{4}{c}{0.10 [0.08, 0.12], 4 of 6} \\
+\quad error correlation, student minus human-trained student & \multicolumn{4}{c}{0.06 [0.04, 0.08], 5 of 6} \\
+\quad share, student minus placebo's student (points) & \multicolumn{4}{c}{8.7 [7.3, 10.2], 6 of 6} \\
+\quad share, student minus human-trained student (points) & \multicolumn{4}{c}{3.1 [1.3, 4.7], 5 of 6} \\
+\quad the teacher's grade minus people's (points) & \multicolumn{4}{c}{2.2 [1.2, 3.4], 5 of 6} \\
+\bottomrule
+\end{tabular}

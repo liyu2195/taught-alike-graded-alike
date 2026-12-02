@@ -1,0 +1,58 @@
+{
+ "civil": {
+  "nn_same_paradigm": 0.9285714285714286,
+  "p_paradigm": 9.999000099990002e-05,
+  "nn_same_signal": 0.8823529411764706,
+  "p_signal": 9.999000099990002e-05,
+  "evaluators_with_a_same_signal_partner": 17
+ },
+ "civil corrected": {
+  "nn_same_paradigm": 0.9285714285714286,
+  "p_paradigm": 9.999000099990002e-05,
+  "nn_same_signal": 0.875,
+  "p_signal": 9.999000099990002e-05,
+  "evaluators_with_a_same_signal_partner": 16
+ },
+ "w12": {
+  "nn_same_paradigm": 0.9333333333333333,
+  "p_paradigm": 0.0020997900209979003,
+  "nn_same_signal": 0.8,
+  "p_signal": 0.0025997400259974,
+  "evaluators_with_a_same_signal_partner": 10
+ },
+ "w12 corrected": {
+  "nn_same_paradigm": 0.9333333333333333,
+  "p_paradigm": 0.0017998200179982,
+  "nn_same_signal": 0.8,
+  "p_signal": 0.0020997900209979003,
+  "evaluators_with_a_same_signal_partner": 10
+ },
+ "wk20": {
+  "nn_same_paradigm": 0.8666666666666667,
+  "p_paradigm": 9.999000099990002e-05,
+  "nn_same_signal": 0.7142857142857143,
+  "p_signal": 0.1640835916408359,
+  "evaluators_with_a_same_signal_partner": 7
+ },
+ "wk20 corrected": {
+  "nn_same_paradigm": 0.8666666666666667,
+  "p_paradigm": 9.999000099990002e-05,
+  "nn_same_signal": 0.6666666666666666,
+  "p_signal": 0.0542945705429457,
+  "evaluators_with_a_same_signal_partner": 6
+ },
+ "qa": {
+  "nn_same_paradigm": 1.0,
+  "p_paradigm": 0.10358964103589641,
+  "nn_same_signal": 1.0,
+  "p_signal": 0.04839516048395161,
+  "evaluators_with_a_same_signal_partner": 4
+ },
+ "qa corrected": {
+  "nn_same_paradigm": 1.0,
+  "p_paradigm": 0.10058994100589941,
+  "nn_same_signal": 1.0,
+  "p_signal": 0.049595040495950406,
+  "evaluators_with_a_same_signal_partner": 4
+ }
+}

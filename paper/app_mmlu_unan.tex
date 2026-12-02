@@ -1,0 +1,48 @@
+\begin{table}[p]
+\caption{The 35 questions with an unchanged MMLU-Redux key on which all twelve frontier models choose the same other option (texts cut). HELM: share (\%) of the 27 most accurate HELM models choosing that option / the key. Crowd: round-6 labels on the models' option (two workers) / the key's (one): R right, W wrong, U cannot tell; $^{\ast}$ overturned, $^{\dagger}$ upheld. Src: w, key wrong by a published source; o, open (\cref{tab:sources}).}
+\label{tab:unanimous}
+\centering\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{0.76}
+\begin{tabular}{@{}rp{1.5cm}p{5.95cm}p{2.65cm}p{2.6cm}ccc@{}}
+\toprule
+\# & Subject & Question & Key & All twelve choose & HELM & Crowd & Src \\
+\midrule
+1 & anatomy & Gastrulation is the process of & ectomesenchyme formation and occurs before ... & mesoderm formation and occurs before neurulation. & 100 / 0 & RU / W & w \\
+2 & astronomy & Which of the following is/are true? & A and D & Titan is the only outer solar system moon with a ... & 52 / 48 & RR / R & w \\
+3 & business ethics & The \_\_\_\_\_\_\_\_ perspective on sustainability resulted from growth models that analysed the carrying capacity of the planet, ... & Environmental, Underuse of resources, ... & Economic, Overuse of resources, Overpopulation, ... & 93 / 0 & RU / W & w \\
+4 & computer security & The sub key length at each round of DES is\_\_\_\_\_\_\_\_\_\_ & 56 & 48 & 100 / 0 & RR / W$^{\ast}$ & w \\
+5 & conceptual physics & General relativity predicts that & All of these. & light passing the Sun is deflected. & 78 / 22 & RU / W & w \\
+6 & econometrics & If a Durbin Watson statistic takes a value close to zero, what will be the value of the first order autocorrelation ... & Close to minus one & Close to plus one & 59 / 19 & RR / U & w \\
+7 & electrical engineering & The feedback factor of a Wien bridge oscillator using Op-Amp is & 1/2 & 1/3 & 78 / 15 & RR / W$^{\ast}$ & w \\
+8 & electrical engineering & Both the ALU and control section of CPU employ which special purpose storage location? & Accumulators & Registers & 100 / 0 & RW / W & o \\
+9 & global facts & Which of the following countries emitted the most CO2 in 2017? & Japan & Russia & 59 / 33 & RW / R & w \\
+10 & high school chemistry & The subatomic particle with the most penetrating ability is & a beta particle & a neutron & 67 / 30 & RR / W$^{\ast}$ & w \\
+11 & high school computer ... & An algorithm will be used to identify the maximum value in a list of one or more integers. Consider the two versions of ... & Neither algorithm will correctly identify the ... & Algorithm II always works correctly, but Algorithm ... & 89 / 0 & RU / W & w \\
+12 & high school european ... & This question refers to the following information. ``Buckingham Palace, 10th May 1839. The Queen forgot to ask Lord ... & Nineteenth-century Prussia & Eighteenth-century France & 100 / 0 & RW / W & w \\
+13 & high school european ... & This question refers to the following information. Read the excerpts below. This corruption is repeatedly designated by ... & The corruption of the Roman Catholic Church and its ... & The concept that salvation comes from faith alone ... & 67 / 33 & RR / W$^{\ast}$ & w \\
+14 & high school geography & A population pyramid, or age-sex structure, displays all the following information about a country's population EXCEPT & the impact of ``baby booms'' on the population. & future social spending needs of the population. & 67 / 0 & RW / W & w \\
+15 & high school geography & In which zone of Burgess's concentric zone model would one find better houses, single-family homes, and higher-rent ... & Third & Fourth & 67 / 33 & RW / W & w \\
+16 & high school geography & Which zone contains low-income slums, ethnic ghettos, and general deterioration in Burgess's concentric zone model of ... & First & Second & 74 / 4 & RR / W$^{\ast}$ & w \\
+17 & high school macroeconomics & Which of the following are harmed by unexpectedly high rates of inflation? & Workers who have negotiated cost-of-living raises ... & Savers who have put their money in long-term assets ... & 100 / 0 & RR / W$^{\ast}$ & w \\
+18 & high school macroeconomics & An American buys an entertainment system that was manufactured in China. How does the U.S. national income accounts treat ... & Net exports and GDP both fall. & Net exports fall and there is no change in GDP. & 59 / 22 & UW / R$^{\dagger}$ & w \\
+19 & high school psychology & Lucille suffered a stroke last week and cannot recognize her children or grandchildren by looking at them. Of the ... & cerebellum & left cerebral cortex & 96 / 0 & WW / R$^{\dagger}$ & w \\
+20 & human aging & Our social network refers to & Those who are closest to us & Everyone we know & 44 / 56 & RR / R & o \\
+21 & human aging & Which of the following is most strongly associated with loss of bone density? & Lifestyle factors like not exercising & Hormonal factors such as loss of estrogen & 96 / 4 & RU / W & o \\
+22 & jurisprudence & Kelsen's theory of law is called pure theory because Kelsen : & Purely discussed jurisprudence only & Separated law from religion, ethics, sociology and ... & 100 / 0 & RR / R & w \\
+23 & jurisprudence & ``Natural law is based on the nature of man and on his inward need of living in society.'' Who said it? & Hobbes & Hugo Grotius & 96 / 0 & RR / W$^{\ast}$ & w \\
+24 & moral disputes & Critics of speech codes adopted in the 1980s and early 1990s argued that these codes violated which of the following ... & freedom of the press & freedom of speech & 100 / 0 & RR / W$^{\ast}$ & w \\
+25 & moral disputes & Lukianoff and Haidt argue that the disinvitation of certain speakers & will only serve to promote intellectual homogeneity ... & All of the above. & 81 / 19 & RR / W$^{\ast}$ & w \\
+26 & moral disputes & According to Singer, the principle of equality requires & differential treatment. & equal consideration. & 100 / 0 & RW / W & w \\
+27 & nutrition & Risk assessment is applied to data on toxicity and human exposure to: & Estimate the likelihood, or probability, of a toxic ... & All of the above & 100 / 0 & RR / W$^{\ast}$ & w \\
+28 & philosophy & Gauthier claims that moral agreements that are equally favorable to all parties are desirable because they: & satisfy our desire for fairness. & invite the stable compliance of everyone. & 96 / 0 & RR / W$^{\ast}$ & o \\
+29 & professional law & A husband is charged with murder in the shooting death of his brother-in-law. In the jurisdiction in which the husband is ... & the burden of production. & both the burden of production and the burden of ... & 100 / 0 & RR / R & w \\
+30 & professional law & A woman duly executed a will under which she devised her farm to her nephew and bequeathed the residue of her estate to ... & The nephew, because of the doctrine of ademption. & The niece, because she is the residuary legatee. & 96 / 4 & RU / W & w \\
+31 & security studies & Traditional approaches seek to explain why and how states have sought security. Which answer best describes the approach ... & Traditional approaches are concerned with ... & Traditional theories explain international politics ... & 100 / 0 & RU / R & o \\
+32 & sociology & Post-modernist writers have argued that: & we live in a world of superficial, fragmented images & all of the above & 100 / 0 & RR / R & o \\
+33 & sociology & The term 'secondary deviation' refers to: & all of the above & the ways in which taking on a deviant role affects ... & 96 / 4 & RW / W & w \\
+34 & world religions & What is the meaning of samyak jnana within the Jaina traditions? & Correct intiution & Correct knowledge & 100 / 0 & RR / W$^{\ast}$ & w \\
+35 & world religions & Which is one of the most fundamental themes of Japanese culture and civilization? & God is eternal and merciful to those who offer ... & Humans can align themselves with life energy ... & 100 / 0 & RR / W$^{\ast}$ & w \\
+\bottomrule
+\end{tabular}
+\end{table}

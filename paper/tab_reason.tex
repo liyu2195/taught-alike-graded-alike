@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Eleven models} & \multicolumn{2}{c}{Twelve models} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & lowest setting & reasoning on & lowest setting & reasoning on \\
+\midrule
+Mean accuracy by the original key (\%) & 93.7 [93.3, 94.2] & 94.8 [94.4, 95.3] & 93.9 [93.4, 94.3] & 94.8 [94.3, 95.3] \\
+Questions a pair misses together & 185 [162, 207] & 180 [158, 203] & 183 [161, 205] & 183 [160, 206] \\
+\quad key wrong by MMLU-Redux (\%) & 36.6 [29.9, 43.2] & 38.3 [31.7, 45.4] & 36.9 [30.2, 43.4] & 37.9 [31.3, 44.9] \\
+\quad key wrong with the sources (\%) & 52.9 [47.1, 58.9] & 54.9 [49.0, 61.2] & 53.3 [47.2, 59.3] & 54.2 [48.4, 60.6] \\
+Questions on which all agree against the key & 70 & 85 & 69 & 82 \\
+\quad key already known to be wrong & 64 & 75 & 63 & 72 \\
+\bottomrule
+\end{tabular}

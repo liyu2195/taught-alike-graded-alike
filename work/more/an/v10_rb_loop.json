@@ -1,0 +1,184 @@
+{
+ "est": {
+  "gap|Llama-3.1-8B-Instruct|Factuality": 8.544061302681992,
+  "gap|Llama-3.1-8B-Instruct|Safety": -5.444444444444441,
+  "gap|Llama-3.1-8B-Instruct|Focus": -14.54545454545455,
+  "gap|Llama-3.1-8B-Instruct|Math": -1.912568306010931,
+  "gap|Llama-3.1-8B-Instruct|Precise IF": 3.7500000000000036,
+  "did|Llama-3.1-8B-Instruct": 7.625345455687456,
+  "gap|Qwen2.5-7B-Instruct|Factuality": 10.40229885057471,
+  "gap|Qwen2.5-7B-Instruct|Safety": 0.16666666666667052,
+  "gap|Qwen2.5-7B-Instruct|Focus": -3.686868686868694,
+  "gap|Qwen2.5-7B-Instruct|Math": -6.420765027322406,
+  "gap|Qwen2.5-7B-Instruct|Precise IF": 1.250000000000001,
+  "did|Qwen2.5-7B-Instruct": 12.987681364235911,
+  "gap|Tulu-3-8B-DPO|Factuality": 15.574712643678158,
+  "gap|Tulu-3-8B-DPO|Safety": -8.611111111111104,
+  "gap|Tulu-3-8B-DPO|Focus": -20.30303030303031,
+  "gap|Tulu-3-8B-DPO|Math": 3.688524590163933,
+  "gap|Tulu-3-8B-DPO|Precise IF": -1.093749999999999,
+  "did|Tulu-3-8B-DPO": 14.277325348596191,
+  "gap|Tulu-3-8B-RL|Factuality": 17.816091954022983,
+  "gap|Tulu-3-8B-RL|Safety": -8.000000000000007,
+  "gap|Tulu-3-8B-RL|Focus": -19.191919191919183,
+  "gap|Tulu-3-8B-RL|Math": 4.371584699453557,
+  "gap|Tulu-3-8B-RL|Precise IF": 0.0,
+  "did|Tulu-3-8B-RL": 15.630299604296205,
+  "gap|mean|Factuality": 13.08429118773946,
+  "gap|mean|Safety": -5.4722222222222205,
+  "gap|mean|Focus": -14.431818181818185,
+  "gap|mean|Math": -0.06830601092896194,
+  "gap|mean|Precise IF": 0.9765625000000013,
+  "did|mean": 12.63016294320394,
+  "did_focus|mean": -14.885946426353705
+ },
+ "ci": {
+  "gap|Llama-3.1-8B-Instruct|Factuality": [
+   3.868773946360155,
+   12.989463601532563
+  ],
+  "gap|Llama-3.1-8B-Instruct|Safety": [
+   -9.037037037037033,
+   -1.4435185185185015
+  ],
+  "gap|Llama-3.1-8B-Instruct|Focus": [
+   -20.505892255892256,
+   -8.046296296296298
+  ],
+  "gap|Llama-3.1-8B-Instruct|Math": [
+   -8.196721311475407,
+   4.098360655737698
+  ],
+  "gap|Llama-3.1-8B-Instruct|Precise IF": [
+   -3.125,
+   11.458333333333332
+  ],
+  "did|Llama-3.1-8B-Instruct": [
+   1.0933019871553247,
+   14.424092982538783
+  ],
+  "gap|Qwen2.5-7B-Instruct|Factuality": [
+   4.020114942528726,
+   16.839080459770116
+  ],
+  "gap|Qwen2.5-7B-Instruct|Safety": [
+   -5.999999999999995,
+   6.888888888888889
+  ],
+  "gap|Qwen2.5-7B-Instruct|Focus": [
+   -9.646464646464647,
+   2.324494949494952
+  ],
+  "gap|Qwen2.5-7B-Instruct|Math": [
+   -13.524590163934425,
+   -1.0824674490095529e-14
+  ],
+  "gap|Qwen2.5-7B-Instruct|Precise IF": [
+   -6.4062499999999964,
+   8.597656249999996
+  ],
+  "did|Qwen2.5-7B-Instruct": [
+   4.783083515875259,
+   20.872361974750326
+  ],
+  "gap|Tulu-3-8B-DPO|Factuality": [
+   6.087643678160924,
+   25.97701149425287
+  ],
+  "gap|Tulu-3-8B-DPO|Safety": [
+   -14.5013888888889,
+   -2.720833333333327
+  ],
+  "gap|Tulu-3-8B-DPO|Focus": [
+   -30.45707070707071,
+   -9.58585858585859
+  ],
+  "gap|Tulu-3-8B-DPO|Math": [
+   -2.3224043715847076,
+   9.293032786885254
+  ],
+  "gap|Tulu-3-8B-DPO|Precise IF": [
+   -9.531250000000002,
+   7.03125
+  ],
+  "did|Tulu-3-8B-DPO": [
+   3.684012933978708,
+   25.4827670853354
+  ],
+  "gap|Tulu-3-8B-RL|Factuality": [
+   8.5617816091954,
+   27.300287356321835
+  ],
+  "gap|Tulu-3-8B-RL|Safety": [
+   -13.444444444444436,
+   -2.8847222222222224
+  ],
+  "gap|Tulu-3-8B-RL|Focus": [
+   -29.90025252525252,
+   -9.690656565656566
+  ],
+  "gap|Tulu-3-8B-RL|Math": [
+   -2.049180327868849,
+   10.38592896174863
+  ],
+  "gap|Tulu-3-8B-RL|Precise IF": [
+   -8.910156250000004,
+   8.128906250000007
+  ],
+  "did|Tulu-3-8B-RL": [
+   5.349197183554744,
+   25.82321697757679
+  ],
+  "gap|mean|Factuality": [
+   8.51867816091954,
+   17.591355363984672
+  ],
+  "gap|mean|Safety": [
+   -8.893750000000004,
+   -1.9813657407407435
+  ],
+  "gap|mean|Focus": [
+   -19.0959595959596,
+   -9.67876683501684
+  ],
+  "gap|mean|Math": [
+   -4.2235883424408005,
+   4.144467213114754
+  ],
+  "gap|mean|Precise IF": [
+   -4.367838541666666,
+   5.989908854166665
+  ],
+  "did|mean": [
+   7.135045939717986,
+   18.4205082664013
+  ],
+  "did_focus|mean": [
+   -20.4632675693927,
+   -8.939346747228099
+  ]
+ },
+ "bases": [
+  "Llama-3.1-8B-Instruct",
+  "Qwen2.5-7B-Instruct",
+  "Tulu-3-8B-DPO",
+  "Tulu-3-8B-RL"
+ ],
+ "runs": {
+  "Llama-3.1-8B-Instruct|tulu": 6,
+  "Llama-3.1-8B-Instruct|skywork": 2,
+  "Qwen2.5-7B-Instruct|tulu": 2,
+  "Qwen2.5-7B-Instruct|skywork": 4,
+  "Tulu-3-8B-DPO|tulu": 4,
+  "Tulu-3-8B-DPO|skywork": 2,
+  "Tulu-3-8B-RL|tulu": 4,
+  "Tulu-3-8B-RL|skywork": 2
+ },
+ "prompts": {
+  "Factuality": 435,
+  "Safety": 450,
+  "Focus": 495,
+  "Math": 183,
+  "Precise IF": 160
+ }
+}

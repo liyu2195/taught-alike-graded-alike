@@ -1,0 +1,105 @@
+{
+ "MMLU-Redux, 79 HELM models": {
+  "models": 79,
+  "pairs": 3081,
+  "flipped": 9,
+  "near_pairs": 212,
+  "near_flipped": 9,
+  "spearman": 0.9996896167865111,
+  "max_gain": 2,
+  "max_loss": 2,
+  "gainer": "microsoft_phi-3-medium-4k-instruct",
+  "loser": "upstage_solar-pro-241126",
+  "mean_shift": 0.005912324327868242,
+  "max_shift": 0.008879023307436174,
+  "min_shift": -0.0005549389567147678
+ },
+ "cleaned benchmarks, 11 one-answer sets": {
+  "models": 17,
+  "pairs": 136,
+  "flipped": 4,
+  "near_pairs": 48,
+  "near_flipped": 4,
+  "spearman": 0.9742022093421759,
+  "max_gain": 2,
+  "max_loss": 4,
+  "gainer": "claude-3-5-sonnet",
+  "loser": "gemini-2.0-flash",
+  "mean_shift": 0.01915835538367596,
+  "max_shift": 0.02508650519031142,
+  "min_shift": 0.015570934256055366
+ },
+ "cleaned benchmarks, all 14 sets": {
+  "models": 17,
+  "pairs": 136,
+  "flipped": 13,
+  "near_pairs": 48,
+  "near_flipped": 12,
+  "spearman": 0.9189196123429353,
+  "max_gain": 5,
+  "max_loss": 4,
+  "gainer": "gemini-1.5-pro",
+  "loser": "meta-llama/Llama-3.3-70B-Instruct",
+  "mean_shift": 0.09515118914972913,
+  "max_shift": 0.11103853690398434,
+  "min_shift": 0.08654474199869366
+ },
+ "per_benchmark_flips": {
+  "singleop": [
+   0,
+   50
+  ],
+  "singleq": [
+   0,
+   28
+  ],
+  "multiarith": [
+   0,
+   40
+  ],
+  "svamp": [
+   27,
+   115
+  ],
+  "gsm8k": [
+   10,
+   116
+  ],
+  "mmlu_math": [
+   0,
+   133
+  ],
+  "bbh_logical_deduction_three_objects": [
+   0,
+   104
+  ],
+  "bbh_object_counting": [
+   6,
+   123
+  ],
+  "bbh_navigate": [
+   0,
+   131
+  ],
+  "tab_fact": [
+   15,
+   115
+  ],
+  "hotpotqa": [
+   29,
+   114
+  ],
+  "squad": [
+   10,
+   122
+  ],
+  "drop": [
+   43,
+   124
+  ],
+  "winograd_wsc": [
+   2,
+   130
+  ]
+ }
+}

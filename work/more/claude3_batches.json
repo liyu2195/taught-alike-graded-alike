@@ -1,0 +1,26 @@
+{
+ "haiku_w_train": {
+  "main": {
+   "id": "msgbatch_01Kwmh3RpaxRChEsmwQauy46",
+   "n": 12000,
+   "created": "2026-11-24T00:47:36Z"
+  },
+  "rescue": {
+   "id": "msgbatch_013DjwAofjSbedJfdfLxzB8Y",
+   "n": 144,
+   "created": "2026-11-24T01:04:27Z"
+  }
+ },
+ "sonnet_w_train": {
+  "main": {
+   "id": "msgbatch_01DC1qN2HbuLRbhtDa7o1Bbk",
+   "n": 12000,
+   "created": "2026-11-24T00:47:40Z"
+  },
+  "rescue": {
+   "id": "msgbatch_01QEY6gvKdKuQFSqYXxScV9a",
+   "n": 31,
+   "created": "2026-11-24T01:04:31Z"
+  }
+ }
+}

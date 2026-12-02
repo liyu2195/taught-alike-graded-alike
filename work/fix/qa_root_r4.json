@@ -1,0 +1,471 @@
+{
+ "pool": 6513,
+ "circular": {
+  "strata": {
+   "0 Fable only, audit says right": {
+    "pool": 31,
+    "human_items": 7,
+    "humans_against_audit": 1
+   },
+   "0 Fable only, audit says wrong": {
+    "pool": 31,
+    "human_items": 17,
+    "humans_against_audit": 8
+   },
+   "0 Opus only, audit says right": {
+    "pool": 71,
+    "human_items": 6,
+    "humans_against_audit": 2
+   },
+   "0 Opus only, audit says wrong": {
+    "pool": 11,
+    "human_items": 6,
+    "humans_against_audit": 3
+   },
+   "0 both disagree, audit says right": {
+    "pool": 271,
+    "human_items": 37,
+    "humans_against_audit": 29
+   },
+   "0 both disagree, audit says wrong": {
+    "pool": 40,
+    "human_items": 19,
+    "humans_against_audit": 13
+   },
+   "1 jury dissents, rest": {
+    "pool": 972,
+    "human_items": 38,
+    "humans_against_audit": 2
+   },
+   "1 jury dissents, sure student (oversampled)": {
+    "pool": 101,
+    "human_items": 46,
+    "humans_against_audit": 5
+   },
+   "2 string key dissents": {
+    "pool": 602,
+    "human_items": 9,
+    "humans_against_audit": 2
+   },
+   "3 other graders dissent": {
+    "pool": 2169,
+    "human_items": 48,
+    "humans_against_audit": 1
+   },
+   "4 unanimous": {
+    "pool": 2214,
+    "human_items": 50,
+    "humans_against_audit": 0
+   }
+  },
+  "audit_wrong_given_disagree": [
+   0.6356472527472526,
+   0.5428571428571428,
+   0.7208791208791209
+  ],
+  "hidden_rate_jury_cell": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "eta": [
+   0.044406494702901894,
+   0.03792415169660679,
+   0.050360816827882696
+  ],
+  "p_opus": [
+   0.022087440503608172,
+   0.016117764471057883,
+   0.028408567480423745
+  ],
+  "p_fable": [
+   0.022296100107477356,
+   0.016428681099339783,
+   0.028865346230615693
+  ],
+  "q_opus": [
+   0.06939455484343858,
+   0.04487179487179487,
+   0.10265195141742793
+  ],
+  "q_fable": [
+   0.10510282226424726,
+   0.04195075757575758,
+   0.18077218430034128
+  ],
+  "inflating": [
+   0.03661369568555197,
+   0.031168432366037155,
+   0.04099493321050207
+  ],
+  "hidden": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "co_measured": [
+   0.04775065254107169,
+   0.047750652541071706,
+   0.047750652541071706
+  ],
+  "co_true": [
+   0.011136956855519731,
+   0.00675571933056963,
+   0.016582220175034548
+  ],
+  "cov_measured": [
+   0.04429492713541842,
+   0.044294927135418424,
+   0.044294927135418424
+  ],
+  "cov_true": [
+   0.010641553715962704,
+   0.006438877315111949,
+   0.015819970447794488
+  ],
+  "share": [
+   0.7597568298638498,
+   0.6428491596920414,
+   0.854636236437933
+  ],
+  "phi_measured": [
+   0.8005815186283658,
+   0.8005815186283655,
+   0.8005815186283655
+  ],
+  "phi_true": [
+   0.48598983473133106,
+   0.36829309729234777,
+   0.5900710892571754
+  ],
+  "err_measured_opus": [
+   0.060340856748042355,
+   0.060340856748042376,
+   0.060340856748042376
+  ],
+  "err_measured_fable": [
+   0.05727007523414707,
+   0.05727007523414709,
+   0.05727007523414709
+  ],
+  "P(share > 0)": 1.0,
+  "P(share > 0.5)": 1.0
+ },
+ "face value": {
+  "strata": {
+   "0 Fable only, audit says right": {
+    "pool": 31,
+    "human_items": 7,
+    "humans_against_audit": 1
+   },
+   "0 Fable only, audit says wrong": {
+    "pool": 31,
+    "human_items": 17,
+    "humans_against_audit": 8
+   },
+   "0 Opus only, audit says right": {
+    "pool": 71,
+    "human_items": 6,
+    "humans_against_audit": 2
+   },
+   "0 Opus only, audit says wrong": {
+    "pool": 11,
+    "human_items": 6,
+    "humans_against_audit": 3
+   },
+   "0 both disagree, audit says right": {
+    "pool": 271,
+    "human_items": 37,
+    "humans_against_audit": 29
+   },
+   "0 both disagree, audit says wrong": {
+    "pool": 40,
+    "human_items": 19,
+    "humans_against_audit": 13
+   },
+   "1 jury dissents, rest": {
+    "pool": 972,
+    "human_items": 38,
+    "humans_against_audit": 2
+   },
+   "1 jury dissents, sure student (oversampled)": {
+    "pool": 101,
+    "human_items": 46,
+    "humans_against_audit": 5
+   },
+   "2 string key dissents": {
+    "pool": 602,
+    "human_items": 30,
+    "humans_against_audit": 2
+   },
+   "3 other graders dissent": {
+    "pool": 2169,
+    "human_items": 62,
+    "humans_against_audit": 1
+   },
+   "4 unanimous": {
+    "pool": 2214,
+    "human_items": 59,
+    "humans_against_audit": 0
+   }
+  },
+  "audit_wrong_given_disagree": [
+   0.6340736263736262,
+   0.5428571428571428,
+   0.7186813186813187
+  ],
+  "hidden_rate_jury_cell": [
+   0.068143522833178,
+   0.021435228331780055,
+   0.15100186393289827
+  ],
+  "eta": [
+   0.07360862889605406,
+   0.0563488407799785,
+   0.09842238599723628
+  ],
+  "p_opus": [
+   0.051538768616612926,
+   0.03408183632734531,
+   0.07631275909719022
+  ],
+  "p_fable": [
+   0.051708582834331336,
+   0.034239213879932444,
+   0.07585214187010593
+  ],
+  "q_opus": [
+   0.4306116473529393,
+   0.282473019125683,
+   0.5838777534189372
+  ],
+  "q_fable": [
+   0.45266590591017075,
+   0.304227934245749,
+   0.5978859447751709
+  ],
+  "inflating": [
+   0.036493858436972205,
+   0.03101489329034239,
+   0.04099493321050207
+  ],
+  "hidden": [
+   0.029312068171349608,
+   0.013050821434054966,
+   0.05327805926608322
+  ],
+  "co_measured": [
+   0.04775065254107169,
+   0.047750652541071706,
+   0.047750652541071706
+  ],
+  "co_true": [
+   0.040568862275449105,
+   0.023645017656993703,
+   0.06418317211730383
+  ],
+  "cov_measured": [
+   0.04429492713541842,
+   0.044294927135418424,
+   0.044294927135418424
+  ],
+  "cov_true": [
+   0.03779467938186153,
+   0.02244280351178025,
+   0.05853262471973458
+  ],
+  "share": [
+   0.1467492594283841,
+   -0.32142952940838343,
+   0.49333242059145677
+  ],
+  "phi_measured": [
+   0.8005815186283658,
+   0.8005815186283655,
+   0.8005815186283655
+  ],
+  "phi_true": [
+   0.7661479245599373,
+   0.670539324125168,
+   0.8420287029766215
+  ],
+  "err_measured_opus": [
+   0.060340856748042355,
+   0.060340856748042376,
+   0.060340856748042376
+  ],
+  "err_measured_fable": [
+   0.05727007523414707,
+   0.05727007523414709,
+   0.05727007523414709
+  ],
+  "P(share > 0)": 0.7795,
+  "P(share > 0.5)": 0.024
+ },
+ "hidden only where the jury dissents": {
+  "strata": {
+   "0 Fable only, audit says right": {
+    "pool": 31,
+    "human_items": 7,
+    "humans_against_audit": 1
+   },
+   "0 Fable only, audit says wrong": {
+    "pool": 31,
+    "human_items": 17,
+    "humans_against_audit": 8
+   },
+   "0 Opus only, audit says right": {
+    "pool": 71,
+    "human_items": 6,
+    "humans_against_audit": 2
+   },
+   "0 Opus only, audit says wrong": {
+    "pool": 11,
+    "human_items": 6,
+    "humans_against_audit": 3
+   },
+   "0 both disagree, audit says right": {
+    "pool": 271,
+    "human_items": 37,
+    "humans_against_audit": 29
+   },
+   "0 both disagree, audit says wrong": {
+    "pool": 40,
+    "human_items": 19,
+    "humans_against_audit": 13
+   },
+   "1 jury dissents, rest": {
+    "pool": 972,
+    "human_items": 38,
+    "humans_against_audit": 2
+   },
+   "1 jury dissents, sure student (oversampled)": {
+    "pool": 101,
+    "human_items": 46,
+    "humans_against_audit": 5
+   },
+   "2 string key dissents": {
+    "pool": 602,
+    "human_items": 30,
+    "humans_against_audit": 2
+   },
+   "3 other graders dissent": {
+    "pool": 2169,
+    "human_items": 62,
+    "humans_against_audit": 1
+   },
+   "4 unanimous": {
+    "pool": 2214,
+    "human_items": 59,
+    "humans_against_audit": 0
+   }
+  },
+  "audit_wrong_given_disagree": [
+   0.6353802197802197,
+   0.5406593406593406,
+   0.7209340659340656
+  ],
+  "hidden_rate_jury_cell": [
+   0.06868452935694316,
+   0.02050326188257223,
+   0.1509785647716682
+  ],
+  "eta": [
+   0.055703439275295565,
+   0.04483341010287118,
+   0.06986027944111776
+  ],
+  "p_opus": [
+   0.033487716873944424,
+   0.023030861354214647,
+   0.04775449101796406
+  ],
+  "p_fable": [
+   0.03368716413327192,
+   0.02318440042990941,
+   0.048057730692461234
+  ],
+  "q_opus": [
+   0.25240683836369093,
+   0.13353451119449142,
+   0.4072460481990153
+  ],
+  "q_fable": [
+   0.28126274635692794,
+   0.15188675478177535,
+   0.43030576382380503
+  ],
+  "inflating": [
+   0.03653362505757716,
+   0.030861354214647627,
+   0.04099493321050207
+  ],
+  "hidden": [
+   0.011315599570090587,
+   0.003377859665284815,
+   0.02487333026255182
+  ],
+  "co_measured": [
+   0.04775065254107169,
+   0.047750652541071706,
+   0.047750652541071706
+  ],
+  "co_true": [
+   0.02253262705358514,
+   0.012893443881467834,
+   0.03639259941655149
+  ],
+  "cov_measured": [
+   0.04429492713541842,
+   0.044294927135418424,
+   0.044294927135418424
+  ],
+  "cov_true": [
+   0.021369280371805494,
+   0.012320131731010571,
+   0.03414964470426092
+  ],
+  "share": [
+   0.5175682238628514,
+   0.2290393750991244,
+   0.7218613388087198
+  ],
+  "phi_measured": [
+   0.8005815186283658,
+   0.8005815186283655,
+   0.8005815186283655
+  ],
+  "phi_true": [
+   0.6498362070813377,
+   0.5271828279728088,
+   0.7561899103144913
+  ],
+  "err_measured_opus": [
+   0.060340856748042355,
+   0.060340856748042376,
+   0.060340856748042376
+  ],
+  "err_measured_fable": [
+   0.05727007523414707,
+   0.05727007523414709,
+   0.05727007523414709
+  ],
+  "P(share > 0)": 0.998,
+  "P(share > 0.5)": 0.601
+ },
+ "jury_dissent_contrast": {
+  "jury_dissents": [
+   7,
+   84
+  ],
+  "others": [
+   3,
+   151
+  ],
+  "fisher_p": 0.03733377612594417
+ },
+ "frontier_disagreements": [
+  56,
+  92
+ ]
+}

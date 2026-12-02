@@ -1,0 +1,21 @@
+\begin{tabular}{@{}lcc@{}}
+\toprule
+What differs between two reward models of the sweep & Error correlation & 95\% interval \\
+\midrule
+Only the seed & 0.81 & [0.76, 0.84] \\
+The learning rate or the number of epochs & 0.64 & [0.59, 0.69] \\
+The preference data & 0.62 & [0.53, 0.68] \\
+The base, from another pretrained model & 0.49 & [0.44, 0.53] \\
+The base and the data & 0.46 & [0.42, 0.51] \\
+The developer (a sweep model and another developer's) & 0.30 & [0.26, 0.33] \\
+\addlinespace[2pt]
+\multicolumn{3}{@{}l}{\emph{Effective number of independent reward models}}\\
+142 public reward models of 17 developers, equal votes & 2.6 & [2.4, 2.9] \\
+\quad one vote per developer & 3.7 & [3.5, 3.9] \\
+\quad with the difficulty common to all developers removed & 7.8 & [6.4, 9.4] \\
+\addlinespace[2pt]
+\multicolumn{3}{@{}l}{\emph{Accuracy of held-out ensembles: mean absolute error of the prediction (points)}}\\
+3{,}000 random ensembles: from recipes; one shared correlation; independent errors & \multicolumn{2}{c}{1.2; 1.4; 9.3} \\
+1{,}000 ensembles inside one branch: the same three & \multicolumn{2}{c}{1.4; 2.2; 7.4} \\
+\bottomrule
+\end{tabular}

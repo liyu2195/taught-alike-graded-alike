@@ -1,0 +1,107 @@
+\pdfoutput=1
+\documentclass{article}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage[preprint]{icml2026}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{xcolor}
+\usepackage{placeins}
+\usepackage{enumitem}
+\usepackage{longtable}
+\usepackage[capitalize,noabbrev]{cleveref}
+\hypersetup{pdfauthor={Liang Yue, Eric A. Vance}, pdfsubject={}}
+\makeatletter
+\renewcommand{\ICML@preprint}{\textit{Preprint.} Code and data:\newline{\urlstyle{same}\url{https://github.com/liyu2195/taught-alike-graded-alike}}}
+\makeatother
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newsavebox{\fitboxbox}
+\newcommand{\fitbox}[1]{\sbox{\fitboxbox}{#1}\ifdim\wd\fitboxbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\fitboxbox}}\else\usebox{\fitboxbox}\fi}
+\newcommand{\neff}{n_{\mathrm{eff}}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\corr}{\operatorname{corr}}
+\newcommand{\Var}{\operatorname{Var}}
+\input{nums}
+\input{nums_m}
+\input{nums_r}
+\input{nums_v6}
+\input{nums_v8}
+\input{nums_v9}
+\input{nums_v10}
+\input{nums_v10a}
+\input{nums_v11}
+\input{nums_v11b}
+\input{nums_v12}
+\input{nums_v13}
+\input{nums_v13b}
+\input{nums_v132}
+\input{nums_v133}
+\makeatletter
+\def\@mag$+#1\@nil{\@magx#1\@nil}\def\@magx#1$#2\@nil{#1#2}
+\newcommand{\nosign}[1]{\expandafter\@mag#1\@nil}
+\makeatother
+
+\icmltitlerunning{Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes}
+
+\begin{document}
+
+\twocolumn[
+  \icmltitle{Taught Alike, Graded Alike: \\ Why Better Models Make the Same Mistakes}
+  \hypersetup{pdftitle={Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes}}
+
+  \icmlsetsymbol{equal}{*}
+  \begin{icmlauthorlist}
+    \icmlauthor{Liang Yue}{cu}
+    \icmlauthor{Eric A. Vance}{cu}
+  \end{icmlauthorlist}
+  \icmlaffiliation{cu}{University of Colorado Boulder, Boulder, Colorado, USA}
+  \icmlcorrespondingauthor{Liang Yue}{liyu2195@colorado.edu}
+  \icmlcorrespondingauthor{Eric A. Vance}{Eric.Vance@colorado.edu}
+  \icmlkeywords{evaluation, benchmarks, answer keys, LLM-as-a-judge, reward models, correlated errors, label noise}
+  \vskip 0.3in
+]
+
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+\input{abstract14}
+\end{abstract}
+
+\input{sec_main14}
+
+\clearpage
+\section*{Impact Statement}
+This paper shows that two common practices in evaluating AI systems, scoring models against fixed answer keys and validating models against the judges that taught them, credit the errors of the key and of the teacher to the models, that the key matters more as models improve, and that graders crown their own students. The results argue for auditing answer keys as models improve, for grading a model with judges unrelated to its teacher, and for naming the grader of every ranking. We release no new capable models; the reward models we train serve as measuring instruments. Human labels were collected on a crowdsourcing platform at \$0.27 per task, and every worker whose work we accepted was paid at least the US federal minimum wage of \$7.25 an hour for the time the platform recorded: where a worker's pay fell short of it, we paid the difference as a bonus. Over the 384 accepted workers the median rate is \$10.11 an hour. No personal data were retained beyond salted worker identifiers. The authors' institutional review board raised no concerns about this crowd work. We see no specific negative societal consequence beyond those common to research on evaluation methodology.
+
+\section*{AI Disclosure Statement}
+The authors directed this research, made its design decisions, and checked every result, proof, source and passage of the text. We used generative AI tools to assist with designing experiments, writing and running experiment and analysis code, searching the literature and the sources for the disputed MMLU keys, and drafting proofs, text, tables and figures. All AI-assisted outputs were reviewed and verified by the authors, who take full responsibility for the content of the paper.
+
+\bibliography{refs}
+\bibliographystyle{icml2026}
+
+\newpage
+\appendix
+\onecolumn
+\input{sec_appendix132}
+
+\end{document}

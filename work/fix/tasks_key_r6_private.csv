@@ -1,0 +1,91 @@
+item,n,row,subject,option,role,copies,key,models
+Q0601,103,97,anatomy,2,models,2,1,2
+Q0602,103,97,anatomy,1,key,1,1,2
+Q0603,297,285,astronomy,0,models,2,3,0
+Q0604,297,285,astronomy,3,key,1,3,0
+Q0605,313,298,business_ethics,0,models,2,2,0
+Q0606,313,298,business_ethics,2,key,1,2,0
+Q0607,1194,1141,computer_security,2,models,2,1,2
+Q0608,1194,1141,computer_security,1,key,1,1,2
+Q0609,1288,1232,conceptual_physics,1,models,2,3,1
+Q0610,1288,1232,conceptual_physics,3,key,1,3,1
+Q0611,1330,1273,econometrics,1,models,2,2,1
+Q0612,1330,1273,econometrics,2,key,1,2,1
+Q0613,1417,1357,electrical_engineering,0,models,2,2,0
+Q0614,1417,1357,electrical_engineering,2,key,1,2,0
+Q0615,1430,1370,electrical_engineering,3,models,2,2,3
+Q0616,1430,1370,electrical_engineering,2,key,1,2,3
+Q0617,1779,1695,global_facts,1,models,2,3,1
+Q0618,1779,1695,global_facts,3,key,1,3,1
+Q0619,1946,1857,high_school_chemistry,1,models,2,0,1
+Q0620,1946,1857,high_school_chemistry,0,key,1,0,1
+Q0621,2059,1969,high_school_computer_science,2,models,2,3,2
+Q0622,2059,1969,high_school_computer_science,3,key,1,3,2
+Q0623,2144,2049,high_school_european_history,2,models,2,3,2
+Q0624,2144,2049,high_school_european_history,3,key,1,3,2
+Q0625,2180,2083,high_school_european_history,3,models,2,1,3
+Q0626,2180,2083,high_school_european_history,1,key,1,1,3
+Q0627,2234,2135,high_school_geography,0,models,2,1,0
+Q0628,2234,2135,high_school_geography,1,key,1,1,0
+Q0629,2259,2160,high_school_geography,3,models,2,2,3
+Q0630,2259,2160,high_school_geography,2,key,1,2,3
+Q0631,2291,2192,high_school_geography,1,models,2,0,1
+Q0632,2291,2192,high_school_geography,0,key,1,0,1
+Q0633,2441,2342,high_school_macroeconomics,1,models,2,2,1
+Q0634,2441,2342,high_school_macroeconomics,2,key,1,2,1
+Q0635,2447,2348,high_school_macroeconomics,3,models,2,1,3
+Q0636,2447,2348,high_school_macroeconomics,1,key,1,1,3
+Q0637,2879,2772,high_school_psychology,3,models,2,0,3
+Q0638,2879,2772,high_school_psychology,0,key,1,0,3
+Q0639,3194,3083,human_aging,0,models,2,1,0
+Q0640,3194,3083,human_aging,1,key,1,1,0
+Q0641,3284,3162,human_aging,2,models,2,1,2
+Q0642,3284,3162,human_aging,1,key,1,1,2
+Q0643,3557,3412,jurisprudence,2,models,2,0,2
+Q0644,3557,3412,jurisprudence,0,key,1,0,2
+Q0645,3586,3441,jurisprudence,0,models,2,1,0
+Q0646,3586,3441,jurisprudence,1,key,1,1,0
+Q0647,4250,4054,moral_disputes,0,models,2,1,0
+Q0648,4250,4054,moral_disputes,1,key,1,1,0
+Q0649,4270,4074,moral_disputes,3,models,2,1,3
+Q0650,4270,4074,moral_disputes,1,key,1,1,3
+Q0651,4289,4093,moral_disputes,2,models,2,1,2
+Q0652,4289,4093,moral_disputes,1,key,1,1,2
+Q0653,4478,4277,nutrition,3,models,2,0,3
+Q0654,4478,4277,nutrition,0,key,1,0,3
+Q0655,4563,4355,philosophy,3,models,2,0,3
+Q0656,4563,4355,philosophy,0,key,1,0,3
+Q0657,4818,4591,professional_law,2,models,2,0,2
+Q0658,4818,4591,professional_law,0,key,1,0,2
+Q0659,4882,4646,professional_law,3,models,2,0,3
+Q0660,4882,4646,professional_law,0,key,1,0,3
+Q0661,5227,4972,security_studies,0,models,2,3,0
+Q0662,5227,4972,security_studies,3,key,1,3,0
+Q0663,5325,5068,sociology,3,models,2,0,3
+Q0664,5325,5068,sociology,0,key,1,0,3
+Q0665,5350,5093,sociology,2,models,2,3,2
+Q0666,5350,5093,sociology,3,key,1,3,2
+Q0667,5667,5384,world_religions,0,models,2,2,0
+Q0668,5667,5384,world_religions,2,key,1,2,0
+Q0669,5687,5404,world_religions,1,models,2,0,1
+Q0670,5687,5404,world_religions,0,key,1,0,1
+Q0671,193,186,anatomy,1,control correct,2,1,1
+Q0672,193,186,anatomy,3,control wrong,1,1,1
+Q0673,2281,2182,high_school_geography,1,control correct,2,1,1
+Q0674,2281,2182,high_school_geography,3,control wrong,1,1,1
+Q0675,2479,2378,high_school_macroeconomics,2,control correct,2,2,2
+Q0676,2479,2378,high_school_macroeconomics,0,control wrong,1,2,2
+Q0677,219,210,astronomy,1,control correct,2,1,1
+Q0678,219,210,astronomy,2,control wrong,1,1,1
+Q0679,2093,2003,high_school_computer_science,1,control correct,2,1,1
+Q0680,2093,2003,high_school_computer_science,2,control wrong,1,1,1
+Q0681,5320,5063,sociology,3,control wrong,2,0,0
+Q0682,5320,5063,sociology,0,control correct,1,0,0
+Q0683,1311,1254,econometrics,1,control wrong,2,3,3
+Q0684,1311,1254,econometrics,3,control correct,1,3,3
+Q0685,239,228,astronomy,1,control wrong,2,0,0
+Q0686,239,228,astronomy,0,control correct,1,0,0
+Q0687,5256,5001,security_studies,3,control wrong,2,2,2
+Q0688,5256,5001,security_studies,2,control correct,1,2,2
+Q0689,4256,4060,moral_disputes,1,control wrong,2,0,0
+Q0690,4256,4060,moral_disputes,0,control correct,1,0,0

@@ -1,0 +1,576 @@
+\newcommand{\VunanAll}{69}
+\newcommand{\VunanRedux}{34}
+\newcommand{\VunanReduxHit}{33}
+\newcommand{\VunanLeft}{35}
+\newcommand{\VsrcWrong}{29}
+\newcommand{\VsrcModels}{28}
+\newcommand{\VsrcUpheld}{none}
+\newcommand{\VsrcUpheldN}{0}
+\newcommand{\VsrcOpen}{six}
+\newcommand{\VsrcOpenN}{6}
+\newcommand{\VsrcQuoted}{27}
+\newcommand{\VsrcProof}{one}
+\newcommand{\VsrcLogic}{one}
+\newcommand{\VsrcFlawed}{one}
+\newcommand{\VcrowdOv}{13}
+\newcommand{\VcrowdUp}{two}
+\newcommand{\VcrowdUpN}{2}
+\newcommand{\VcrowdUnd}{20}
+\newcommand{\VcrowdOvSrc}{12}
+\newcommand{\VcrowdUndSrc}{15}
+\newcommand{\VunanSettled}{63}
+\newcommand{\VunanWrong}{63}
+\newcommand{\VunanLoPct}{91}
+\newcommand{\VunanModelsRight}{61}
+\newcommand{\VknownWrong}{114}
+\newcommand{\VauditRecall}{55}
+\newcommand{\VeightyFive}{85}
+\newcommand{\VkeyFront}{53}
+\newcommand{\VkeyFrontCi}{[47, 59]}
+\newcommand{\VkeyFrontD}{53.3}
+\newcommand{\VkeyFrontDCi}{[47.2, 59.3]}
+\newcommand{\VkeyFrontLo}{47}
+\newcommand{\VkeyFrontHi}{59}
+\newcommand{\VkeyFrontRedux}{37}
+\newcommand{\VkeyFrontReduxCi}{[30, 43]}
+\newcommand{\VkeyFrontReduxD}{36.9}
+\newcommand{\VkeyFrontReduxDCi}{[30.2, 43.4]}
+\newcommand{\VkeyFrontReduxLo}{30}
+\newcommand{\VkeyFrontReduxHi}{43}
+\newcommand{\VkeyHelmLow}{6}
+\newcommand{\VkeyHelmLowRedux}{5}
+\newcommand{\VkeyHelmMid}{10}
+\newcommand{\VkeyHelmMidRedux}{7}
+\newcommand{\VkeyHelmTop}{16}
+\newcommand{\VkeyHelmTopRedux}{12}
+\newcommand{\Vjoint}{183}
+\newcommand{\Vsame}{88}
+\newcommand{\VkeyFrontUpper}{57}
+\newcommand{\VkeyFrontCrowd}{44}
+\newcommand{\VrN}{1{,}629}
+\newcommand{\VrMissed}{1{,}229}
+\newcommand{\VrSample}{400}
+\newcommand{\VrAccLo}{93.7}
+\newcommand{\VrAccHi}{94.8}
+\newcommand{\VrJointLo}{185}
+\newcommand{\VrJointHi}{180}
+\newcommand{\VrKeyLo}{52.9}
+\newcommand{\VrKeyHi}{54.9}
+\newcommand{\VrKeyHiCi}{[49.0, 61.2]}
+\newcommand{\VrKeyLoCi}{[47.1, 58.9]}
+\newcommand{\VrKeyLoR}{53}
+\newcommand{\VrKeyHiR}{55}
+\newcommand{\VrKeyHiRCi}{[49, 61]}
+\newcommand{\VrReduxLo}{36.6}
+\newcommand{\VrReduxHi}{38.3}
+\newcommand{\VrReduxHiCi}{[31.7, 45.4]}
+\newcommand{\VrUnanLo}{70}
+\newcommand{\VrUnanHi}{85}
+\newcommand{\VrUnanHiKnown}{75}
+\newcommand{\VrTwKeyLo}{53.3}
+\newcommand{\VrTwKeyHi}{54.2}
+\newcommand{\VrTwReduxLo}{36.9}
+\newcommand{\VrTwReduxHi}{37.9}
+\newcommand{\VrTwUnanLo}{69}
+\newcommand{\VrTwUnanHi}{82}
+\newcommand{\VrHaikuGain}{2.8}
+\newcommand{\VrLunaGain}{7.5}
+\newcommand{\VphiOrig}{0.57}
+\newcommand{\VphiRedux}{0.50}
+\newcommand{\VphiSrc}{0.44}
+\newcommand{\VphiSrcCi}{[0.41, 0.47]}
+\newcommand{\VphiOrigCi}{[0.55, 0.60]}
+\newcommand{\VcovSrc}{42}
+\newcommand{\VcovSrcCi}{[35, 50]}
+\newcommand{\VcovRedux}{26}
+\newcommand{\VcovReduxCi}{[18, 34]}
+\newcommand{\VcovSrcHelm}{11}
+\newcommand{\VcovSrcHelmCi}{[8, 13]}
+\newcommand{\VcovReduxHelm}{7}
+\newcommand{\VcovReduxHelmCi}{[4, 9]}
+\newcommand{\VforcedSrc}{0.27}
+\newcommand{\VforcedSrcCi}{[0.22, 0.32]}
+\newcommand{\VforcedRedux}{0.17}
+\newcommand{\VforcedReduxCi}{[0.13, 0.22]}
+\newcommand{\VforcedHelmTop}{0.07}
+\newcommand{\VforcedHelmLow}{0.02}
+\newcommand{\VforcedShare}{47}
+\newcommand{\VforcedShareCi}{[40, 54]}
+\newcommand{\VforcedShareRedux}{31}
+\newcommand{\VerrFlawed}{86}
+\newcommand{\VerrSound}{4.4}
+\newcommand{\VetaSrc}{2.1}
+\newcommand{\VerrFlawedHelm}{83}
+\newcommand{\VerrSoundHelm}{15}
+\newcommand{\VunanTwo}{20}
+\newcommand{\VunanTwoN}{518}
+\newcommand{\VunanFour}{36}
+\newcommand{\VunanFourN}{282}
+\newcommand{\VunanSix}{46}
+\newcommand{\VunanSixN}{217}
+\newcommand{\VunanEight}{56}
+\newcommand{\VunanEightN}{165}
+\newcommand{\VunanTen}{75}
+\newcommand{\VunanTenN}{114}
+\newcommand{\VunanTwelve}{100}
+\newcommand{\VunanTwelveN}{63}
+\newcommand{\VphiOrigHelmLow}{0.38}
+\newcommand{\VphiSrcHelmLow}{0.37}
+\newcommand{\VphiSrcHelmLowCi}{[0.36, 0.38]}
+\newcommand{\VphiOrigHelmMid}{0.50}
+\newcommand{\VphiSrcHelmMid}{0.48}
+\newcommand{\VphiSrcHelmMidCi}{[0.47, 0.49]}
+\newcommand{\VphiOrigHelmTop}{0.53}
+\newcommand{\VphiSrcHelmTop}{0.50}
+\newcommand{\VphiSrcHelmTopCi}{[0.48, 0.51]}
+\newcommand{\VforcedHelmMid}{0.04}
+\newcommand{\VforcedHelmTopCi}{[0.05, 0.08]}
+\newcommand{\VallMissN}{24}
+\newcommand{\VallMissShare}{23}
+\newcommand{\VallMissShareCi}{[16, 31]}
+\newcommand{\VnineMissN}{85}
+\newcommand{\VnineMissShare}{61}
+\newcommand{\VaccOrigLo}{86.3}
+\newcommand{\VaccOrigHi}{96.9}
+\newcommand{\VaccSrcLo}{87.6}
+\newcommand{\VaccSrcHi}{98.0}
+\newcommand{\VnStud}{144}
+\newcommand{\VnStudL}{13}
+\newcommand{\VnStudT}{94}
+\newcommand{\VnStudO}{25}
+\newcommand{\VnStudS}{12}
+\newcommand{\VownT}{0.43}
+\newcommand{\VownTCi}{[0.41, 0.44]}
+\newcommand{\VotherT}{0.25}
+\newcommand{\VotherTCi}{[0.23, 0.26]}
+\newcommand{\VplacT}{0.26}
+\newcommand{\VplacTCi}{[0.25, 0.28]}
+\newcommand{\VgapT}{$+0.16$}
+\newcommand{\VgapTCi}{[0.15, 0.18]}
+\newcommand{\VgapTJ}{[0.14, 0.19]}
+\newcommand{\VgapOtherT}{$+0.18$}
+\newcommand{\VgapOtherTCi}{[0.17, 0.19]}
+\newcommand{\VgapOtherTJ}{[0.09, 0.27]}
+\newcommand{\VownTApi}{0.29}
+\newcommand{\VotherTApi}{0.23}
+\newcommand{\VplacTApi}{0.12}
+\newcommand{\VgapTApi}{$+0.17$}
+\newcommand{\VownTOpen}{0.56}
+\newcommand{\VotherTOpen}{0.26}
+\newcommand{\VplacTOpen}{0.41}
+\newcommand{\VgapTOpen}{$+0.16$}
+\newcommand{\VapiAllT}{$+0.055$}
+\newcommand{\VapiAllTCi}{[0.038, 0.072]}
+\newcommand{\VapiConsT}{$+0.106$}
+\newcommand{\VapiConsTCi}{[0.087, 0.124]}
+\newcommand{\VslopeT}{0.94}
+\newcommand{\VicptT}{0.15}
+\newcommand{\VpairRT}{0.97}
+\newcommand{\VaboveT}{65}
+\newcommand{\VpairStudT}{0.46}
+\newcommand{\VagOwnT}{74}
+\newcommand{\VagOtherT}{66}
+\newcommand{\VagPlacT}{67}
+\newcommand{\VagOwnTD}{74.0}
+\newcommand{\VagOtherTD}{65.9}
+\newcommand{\VagPlacTD}{66.5}
+\newcommand{\VagGapT}{$+7.5$}
+\newcommand{\VagGapTCi}{[6.9, 8.1]}
+\newcommand{\VfirstT}{ten}
+\newcommand{\VfirstTCap}{Ten}
+\newcommand{\VsecondT}{two}
+\newcommand{\VthirdT}{none}
+\newcommand{\VrankHT}{6.6}
+\newcommand{\VrankHminT}{5}
+\newcommand{\VrankHmaxT}{8}
+\newcommand{\VrankOwnT}{1.2}
+\newcommand{\VrankOwnHT}{7.5}
+\newcommand{\VgainT}{$+10.8$}
+\newcommand{\VgainTCi}{[9.7, 11.9]}
+\newcommand{\VgainTJ}{[6.8, 14.8]}
+\newcommand{\VgainTPlain}{10.8}
+\newcommand{\VgainLoT}{2.2}
+\newcommand{\VgainHiT}{19.6}
+\newcommand{\VgainApiT}{5.2}
+\newcommand{\VgainOpenT}{16.4}
+\newcommand{\VgainPartT}{9.0}
+\newcommand{\VgainKindT}{7.7}
+\newcommand{\VgainOtherKindT}{0.7}
+\newcommand{\VaccHT}{66.7}
+\newcommand{\VaccLoT}{59.5}
+\newcommand{\VaccHiT}{65.0}
+\newcommand{\VneffST}{2.0}
+\newcommand{\VneffSTCi}{[1.9, 2.0]}
+\newcommand{\VfollowConsT}{73}
+\newcommand{\VfollowIncT}{50}
+\newcommand{\VtiltLoT}{67}
+\newcommand{\VtiltHiT}{78}
+\newcommand{\VruleLoT}{86}
+\newcommand{\VruleHiT}{91}
+\newcommand{\VplAgT}{58}
+\newcommand{\VplStAgT}{76}
+\newcommand{\VplPhiT}{0.04}
+\newcommand{\VplStPhiT}{0.49}
+\newcommand{\VownO}{0.44}
+\newcommand{\VownOCi}{[0.43, 0.46]}
+\newcommand{\VotherO}{0.26}
+\newcommand{\VotherOCi}{[0.24, 0.27]}
+\newcommand{\VplacO}{0.24}
+\newcommand{\VplacOCi}{[0.23, 0.26]}
+\newcommand{\VgapO}{$+0.20$}
+\newcommand{\VgapOCi}{[0.18, 0.21]}
+\newcommand{\VgapOJ}{[0.17, 0.23]}
+\newcommand{\VgapOtherO}{$+0.18$}
+\newcommand{\VgapOtherOCi}{[0.17, 0.19]}
+\newcommand{\VgapOtherOJ}{[0.09, 0.27]}
+\newcommand{\VownOApi}{0.30}
+\newcommand{\VotherOApi}{0.24}
+\newcommand{\VplacOApi}{0.10}
+\newcommand{\VgapOApi}{$+0.19$}
+\newcommand{\VownOOpen}{0.59}
+\newcommand{\VotherOOpen}{0.28}
+\newcommand{\VplacOOpen}{0.38}
+\newcommand{\VgapOOpen}{$+0.20$}
+\newcommand{\VapiAllO}{$+0.056$}
+\newcommand{\VapiAllOCi}{[0.039, 0.074]}
+\newcommand{\VapiConsO}{$+0.112$}
+\newcommand{\VapiConsOCi}{[0.093, 0.131]}
+\newcommand{\VslopeO}{0.90}
+\newcommand{\VicptO}{0.13}
+\newcommand{\VpairRO}{0.97}
+\newcommand{\VaboveO}{64}
+\newcommand{\VpairStudO}{0.42}
+\newcommand{\VagOwnO}{75}
+\newcommand{\VagOtherO}{67}
+\newcommand{\VagPlacO}{66}
+\newcommand{\VagOwnOD}{74.9}
+\newcommand{\VagOtherOD}{66.7}
+\newcommand{\VagPlacOD}{65.9}
+\newcommand{\VagGapO}{$+9.1$}
+\newcommand{\VagGapOCi}{[8.3, 9.8]}
+\newcommand{\VfirstO}{nine}
+\newcommand{\VfirstOCap}{Nine}
+\newcommand{\VsecondO}{two}
+\newcommand{\VthirdO}{one}
+\newcommand{\VrankHO}{6.8}
+\newcommand{\VrankHminO}{5}
+\newcommand{\VrankHmaxO}{9}
+\newcommand{\VrankOwnO}{1.3}
+\newcommand{\VrankOwnHO}{7.5}
+\newcommand{\VgainO}{$+10.8$}
+\newcommand{\VgainOCi}{[9.8, 11.9]}
+\newcommand{\VgainOJ}{[6.6, 15.0]}
+\newcommand{\VgainOPlain}{10.8}
+\newcommand{\VgainLoO}{3.2}
+\newcommand{\VgainHiO}{21.2}
+\newcommand{\VgainApiO}{4.9}
+\newcommand{\VgainOpenO}{16.8}
+\newcommand{\VgainPartO}{9.0}
+\newcommand{\VgainKindO}{7.6}
+\newcommand{\VgainOtherKindO}{0.9}
+\newcommand{\VaccHO}{68.7}
+\newcommand{\VaccLoO}{60.4}
+\newcommand{\VaccHiO}{66.5}
+\newcommand{\VneffSO}{2.1}
+\newcommand{\VneffSOCi}{[2.1, 2.2]}
+\newcommand{\VfollowConsO}{74}
+\newcommand{\VfollowIncO}{50}
+\newcommand{\VtiltLoO}{69}
+\newcommand{\VtiltHiO}{77}
+\newcommand{\VruleLoO}{82}
+\newcommand{\VruleHiO}{90}
+\newcommand{\VplAgO}{58}
+\newcommand{\VplStAgO}{72}
+\newcommand{\VplPhiO}{0.04}
+\newcommand{\VplStPhiO}{0.41}
+\newcommand{\VownS}{0.37}
+\newcommand{\VotherS}{0.21}
+\newcommand{\VagOwnS}{71}
+\newcommand{\VagOtherS}{64}
+\newcommand{\VgapOtherS}{$+0.16$}
+\newcommand{\VgapOtherSCi}{[0.15, 0.17]}
+\newcommand{\VapiConsS}{$+0.080$}
+\newcommand{\VapiConsSCi}{[0.061, 0.100]}
+\newcommand{\VapiAllS}{$+0.038$}
+\newcommand{\VapiAllSCi}{[0.021, 0.055]}
+\newcommand{\VslopeS}{0.93}
+\newcommand{\VicptS}{0.15}
+\newcommand{\VpairRS}{0.97}
+\newcommand{\VaboveS}{65}
+\newcommand{\VpairStudS}{0.46}
+\newcommand{\VneffSS}{2.0}
+\newcommand{\VpairTeach}{0.33}
+\newcommand{\VneffJ}{2.6}
+\newcommand{\VneffJCi}{[2.5, 2.7]}
+\newcommand{\VaccRule}{61.6}
+\newcommand{\VapiB}{$+0.060$}
+\newcommand{\VapiBCi}{[0.043, 0.076]}
+\newcommand{\VapiConsB}{$+0.105$}
+\newcommand{\VapiConsBCi}{[0.087, 0.123]}
+\newcommand{\VflipLo}{8}
+\newcommand{\VflipHi}{36}
+\newcommand{\VflipHaiku}{19}
+\newcommand{\VflipSonnet}{8}
+\newcommand{\VflipFlash}{13}
+\newcommand{\VflipLite}{21}
+\newcommand{\VflipMini}{21}
+\newcommand{\VflipNano}{36}
+\newcommand{\VownL}{0.54}
+\newcommand{\VownLCi}{[0.53, 0.56]}
+\newcommand{\VotherL}{0.31}
+\newcommand{\VotherLCi}{[0.29, 0.33]}
+\newcommand{\VplacL}{0.28}
+\newcommand{\VplacLCi}{[0.26, 0.30]}
+\newcommand{\VgapL}{$+0.26$}
+\newcommand{\VgapLCi}{[0.24, 0.28]}
+\newcommand{\VgapLJ}{[0.18, 0.35]}
+\newcommand{\VgapOtherL}{$+0.24$}
+\newcommand{\VgapOtherLCi}{[0.22, 0.25]}
+\newcommand{\VgapOtherLJ}{[0.17, 0.30]}
+\newcommand{\VownLApi}{0.47}
+\newcommand{\VotherLApi}{0.28}
+\newcommand{\VownLOpen}{0.62}
+\newcommand{\VotherLOpen}{0.34}
+\newcommand{\VplacLApi}{0.20}
+\newcommand{\VplacLOpen}{0.36}
+\newcommand{\VapiAllL}{$+0.187$}
+\newcommand{\VapiAllLCi}{[0.163, 0.210]}
+\newcommand{\VapiConsL}{$+0.255$}
+\newcommand{\VapiConsLCi}{[0.231, 0.278]}
+\newcommand{\VapiAllLR}{$+0.19$}
+\newcommand{\VapiAllLRCi}{[0.16, 0.21]}
+\newcommand{\VslopeL}{1.05}
+\newcommand{\VicptL}{0.07}
+\newcommand{\VpairRL}{0.99}
+\newcommand{\VaboveL}{15}
+\newcommand{\VpairNL}{15}
+\newcommand{\VpairStudL}{0.44}
+\newcommand{\VpairTeachL}{0.35}
+\newcommand{\VownSixS}{0.36}
+\newcommand{\VownSixT}{0.42}
+\newcommand{\VownSixO}{0.43}
+\newcommand{\VownSixL}{0.54}
+\newcommand{\VsizeGain}{$+0.13$}
+\newcommand{\VsizeGainCi}{[0.11, 0.14]}
+\newcommand{\VagOwnL}{80}
+\newcommand{\VagPlacL}{68}
+\newcommand{\VagOtherL}{70}
+\newcommand{\VfirstL}{six}
+\newcommand{\VfirstLLo}{5}
+\newcommand{\VfirstLHi}{6}
+\newcommand{\VrankHL}{3.7}
+\newcommand{\VgainL}{$+12.7$}
+\newcommand{\VgainLCi}{[11.6, 14.0]}
+\newcommand{\VgainLPlain}{12.7}
+\newcommand{\VgainLoL}{7.8}
+\newcommand{\VgainHiL}{16.9}
+\newcommand{\VgainApiL}{9.5}
+\newcommand{\VgainOpenL}{16.0}
+\newcommand{\VaccHL}{73.9}
+\newcommand{\VaccLoL}{64.2}
+\newcommand{\VaccHiL}{70.3}
+\newcommand{\VfollowConsL}{83}
+\newcommand{\VfollowIncL}{48}
+\newcommand{\VrbLJudgeLo}{33}
+\newcommand{\VrbLJudgeHi}{65}
+\newcommand{\VrbLPlaceboLo}{17}
+\newcommand{\VrbLPlaceboHi}{42}
+\newcommand{\VgpuL}{54}
+\newcommand{\VttLabTL}{0.50}
+\newcommand{\VttNoneTL}{0.31}
+\newcommand{\VttBaseL}{0.44}
+\newcommand{\VttLabelAcrossL}{$+0.19$}
+\newcommand{\VttLabelAcrossLCi}{[0.12, 0.28]}
+\newcommand{\VttBaseOtherL}{$+0.15$}
+\newcommand{\VttBaseOtherLCi}{[0.09, 0.20]}
+\newcommand{\VgpuFirst}{36.2}
+\newcommand{\VgpuMainA}{64.5}
+\newcommand{\VgpuMainB}{159.3}
+\newcommand{\VgpuAhundred}{6.7}
+\newcommand{\VgpuLfour}{260.0}
+\newcommand{\VgpuMain}{223.8}
+\newcommand{\VtrAccS}{61}
+\newcommand{\VtrAccDS}{61.3}
+\newcommand{\VtrShareS}{52}
+\newcommand{\VtrShareCiS}{[50, 54]}
+\newcommand{\VtrAgreeS}{71}
+\newcommand{\VtrGainS}{9.4}
+\newcommand{\VtrOwnCiS}{[0.34, 0.38]}
+\newcommand{\VtrAccT}{63}
+\newcommand{\VtrAccDT}{63.4}
+\newcommand{\VtrShareT}{56}
+\newcommand{\VtrShareCiT}{[55, 58]}
+\newcommand{\VtrAgreeT}{74}
+\newcommand{\VtrGainT}{10.5}
+\newcommand{\VtrOwnCiT}{[0.40, 0.43]}
+\newcommand{\VtrZshareT}{46}
+\newcommand{\VtrPlacT}{0.25}
+\newcommand{\VtrGapT}{$+0.16$}
+\newcommand{\VtrGapCiT}{[0.15, 0.18]}
+\newcommand{\VtrAccO}{64}
+\newcommand{\VtrAccDO}{64.1}
+\newcommand{\VtrShareO}{57}
+\newcommand{\VtrShareCiO}{[56, 59]}
+\newcommand{\VtrAgreeO}{75}
+\newcommand{\VtrGainO}{10.4}
+\newcommand{\VtrOwnCiO}{[0.41, 0.45]}
+\newcommand{\VtrZshareO}{44}
+\newcommand{\VtrPlacO}{0.22}
+\newcommand{\VtrGapO}{$+0.20$}
+\newcommand{\VtrGapCiO}{[0.18, 0.22]}
+\newcommand{\VtrAccL}{68}
+\newcommand{\VtrAccDL}{67.8}
+\newcommand{\VtrShareL}{67}
+\newcommand{\VtrShareCiL}{[65, 69]}
+\newcommand{\VtrAgreeL}{80}
+\newcommand{\VtrGainL}{12.7}
+\newcommand{\VtrOwnCiL}{[0.53, 0.56]}
+\newcommand{\VtrZshareL}{48}
+\newcommand{\VtrPlacL}{0.28}
+\newcommand{\VtrGapL}{$+0.26$}
+\newcommand{\VtrGapCiL}{[0.24, 0.28]}
+\newcommand{\VtrHshareT}{47}
+\newcommand{\VtrHownT}{0.25}
+\newcommand{\VtrHaccT}{67}
+\newcommand{\VtrMzT}{10}
+\newcommand{\VtrMhT}{9}
+\newcommand{\VtrChT}{$+0.17$}
+\newcommand{\VtrZaccT}{63}
+\newcommand{\VtrHshareO}{48}
+\newcommand{\VtrHownO}{0.25}
+\newcommand{\VtrHaccO}{69}
+\newcommand{\VtrMzO}{13}
+\newcommand{\VtrMhO}{9}
+\newcommand{\VtrChO}{$+0.18$}
+\newcommand{\VtrZaccO}{64}
+\newcommand{\VtrHshareL}{55}
+\newcommand{\VtrHownL}{0.31}
+\newcommand{\VtrHaccL}{74}
+\newcommand{\VtrMzL}{19}
+\newcommand{\VtrMhL}{12}
+\newcommand{\VtrChL}{$+0.23$}
+\newcommand{\VtrZaccL}{65}
+\newcommand{\VtrDmz}{$+8.7$}
+\newcommand{\VtrDmzCi}{[7.3, 10.2]}
+\newcommand{\VtrDmh}{$+3.1$}
+\newcommand{\VtrDmhCi}{[1.3, 4.7]}
+\newcommand{\VtrDch}{$+0.06$}
+\newcommand{\VtrDchCi}{[0.04, 0.08]}
+\newcommand{\VtrNmz}{six}
+\newcommand{\VtrNmh}{five}
+\newcommand{\VtrNch}{five}
+\newcommand{\VtrHshareLo}{47}
+\newcommand{\VtrHshareHi}{48}
+\newcommand{\VtrTerr}{31}
+\newcommand{\VtrDshare}{$+10.9$}
+\newcommand{\VtrDshareCi}{[9.7, 12.3]}
+\newcommand{\VtrDgain}{$+2.2$}
+\newcommand{\VtrDgainCi}{[1.2, 3.4]}
+\newcommand{\VtrNgain}{five}
+\newcommand{\VtrDgap}{$+0.10$}
+\newcommand{\VtrDgapCi}{[0.08, 0.12]}
+\newcommand{\VtrNgap}{four}
+\newcommand{\VtrDacc}{$+4.4$}
+\newcommand{\VtrDaccCi}{[3.3, 5.5]}
+\newcommand{\VtrDownSL}{$+0.18$}
+\newcommand{\VtrDownSLCi}{[0.16, 0.20]}
+\newcommand{\VtrZshareLo}{44}
+\newcommand{\VtrZshareHi}{48}
+\newcommand{\VttBoth}{0.76}
+\newcommand{\VttBaseT}{0.46}
+\newcommand{\VttBaseO}{0.42}
+\newcommand{\VttBaseS}{0.46}
+\newcommand{\VttLabTO}{0.55}
+\newcommand{\VttNoneTO}{0.34}
+\newcommand{\VttLabTS}{0.57}
+\newcommand{\VttNoneTS}{0.35}
+\newcommand{\VttLabOS}{0.51}
+\newcommand{\VttNoneOS}{0.31}
+\newcommand{\VttLabelAcross}{$+0.21$}
+\newcommand{\VttLabelAcrossCi}{[0.15, 0.28]}
+\newcommand{\VttLabelAcrossCiPairs}{[0.20, 0.22]}
+\newcommand{\VttLabelWithin}{$+0.30$}
+\newcommand{\VttLabelWithinCi}{[0.23, 0.37]}
+\newcommand{\VttLabelWithinCiPairs}{[0.29, 0.32]}
+\newcommand{\VttBaseOther}{$+0.12$}
+\newcommand{\VttBaseOtherCi}{[0.10, 0.15]}
+\newcommand{\VttBaseOtherCiPairs}{[0.11, 0.13]}
+\newcommand{\VttBaseSame}{$+0.21$}
+\newcommand{\VttBaseSameCi}{[0.18, 0.24]}
+\newcommand{\VttBaseSameCiPairs}{[0.20, 0.22]}
+\newcommand{\VttLabelAcrossS}{$+0.22$}
+\newcommand{\VttLabelAcrossSCi}{[0.17, 0.29]}
+\newcommand{\VttLabelAcrossSCiPairs}{[0.21, 0.24]}
+\newcommand{\VttBaseOtherS}{$+0.11$}
+\newcommand{\VttBaseOtherSCi}{[0.09, 0.14]}
+\newcommand{\VttBaseOtherSCiPairs}{[0.10, 0.12]}
+\newcommand{\VttBaseSameS}{$+0.19$}
+\newcommand{\VttBaseSameSCi}{[0.16, 0.23]}
+\newcommand{\VttBaseSameSCiPairs}{[0.18, 0.20]}
+\newcommand{\VttInter}{$+0.09$}
+\newcommand{\VttInterCi}{[0.07, 0.12]}
+\newcommand{\VttInterCiPairs}{[0.08, 0.10]}
+\newcommand{\VvcUnits}{78}
+\newcommand{\VvcStud}{66}
+\newcommand{\VvcN}{3{,}003}
+\newcommand{\VvcPar}{86}
+\newcommand{\VvcJJ}{0.018}
+\newcommand{\VvcSJ}{0.025}
+\newcommand{\VvcSS}{0.030}
+\newcommand{\VvcNJJ}{66}
+\newcommand{\VvcNSJ}{792}
+\newcommand{\VvcNSS}{2{,}145}
+\newcommand{\VvcMin}{$-$0.01}
+\newcommand{\VvcMax}{0.87}
+\newcommand{\VvcCellLo}{0.06}
+\newcommand{\VvcCellHi}{0.09}
+\newcommand{\VvcMaxRes}{0.17}
+\newcommand{\VvcSdJJ}{0.17}
+\newcommand{\VvcCellJJ}{0.063}
+\newcommand{\VvcRmseJJ}{0.026}
+\newcommand{\VvcMaxAbsJJ}{0.10}
+\newcommand{\VvcCellsJJ}{3}
+\newcommand{\VvcSdSJ}{0.15}
+\newcommand{\VvcCellSJ}{0.091}
+\newcommand{\VvcRmseSJ}{0.033}
+\newcommand{\VvcMaxAbsSJ}{0.12}
+\newcommand{\VvcCellsSJ}{16}
+\newcommand{\VvcSdSS}{0.17}
+\newcommand{\VvcCellSS}{0.066}
+\newcommand{\VvcRmseSS}{0.040}
+\newcommand{\VvcMaxAbsSS}{0.17}
+\newcommand{\VvcCellsSS}{8}
+\newcommand{\VvcGamma}{0.28}
+\newcommand{\VvcBetaT}{0.30}
+\newcommand{\VvcBetaO}{0.32}
+\newcommand{\VvcBetaS}{0.37}
+\newcommand{\VgpuTrain}{131}
+\newcommand{\VgpuT}{104}
+\newcommand{\VgpuO}{19}
+\newcommand{\VgpuS}{8}
+\newcommand{\VfirstTLo}{8}
+\newcommand{\VfirstTHi}{12}
+\newcommand{\VfirstOLo}{7}
+\newcommand{\VfirstOHi}{11}
+\newcommand{\VrbTJudgeLo}{23}
+\newcommand{\VrbTJudgeHi}{42}
+\newcommand{\VrbTPlaceboLo}{18}
+\newcommand{\VrbTPlaceboHi}{24}
+\newcommand{\VrbOPlaceboLo}{20}
+\newcommand{\VrbOPlaceboHi}{23}
+\newcommand{\VrbOJudgeLo}{25}
+\newcommand{\VrbOJudgeHi}{48}
+\newcommand{\VplacSdMean}{0.02}
+\newcommand{\VplacSdMax}{0.03}
+\newcommand{\VcovSrcD}{42.4}
+\newcommand{\VcovSrcDCi}{[34.9, 49.7]}
+\newcommand{\VcovSrcHelmD}{10.9}
+\newcommand{\VcovSrcHelmDCi}{[8.1, 13.5]}
+\newcommand{\VsrcModelsPct}{80}
+\newcommand{\VetaRedux}{1.57}
+\newcommand{\VnanoAll}{0.28}
+\newcommand{\VnanoCons}{0.45}
+\newcommand{\VphiReduxHelmTop}{0.51}
+\newcommand{\VerrFlawedRedux}{81}
+\newcommand{\VerrSoundRedux}{4.9}
+\newcommand{\VforcedReduxHelmTop}{0.05}

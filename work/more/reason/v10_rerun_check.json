@@ -1,0 +1,8 @@
+{
+ "sample": 400,
+ "kept": 3777,
+ "new_misses_per_model": 2.3636363636363638,
+ "new_joint_per_pair": 0.10909090909090909,
+ "new_joint_per_pair_scaled": 1.0300909090909092,
+ "joint_per_pair_all": 180.3272727272727
+}

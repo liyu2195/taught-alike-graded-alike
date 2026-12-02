@@ -1,0 +1,22 @@
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Model & Lab & Error (key) & Error (corrected) & $k$ & $q$ & $k/q$ \\
+\midrule
+Claude Haiku 5.5 & Anthropic & 10.2\% & 9.3\% & 0.153 & 0.259 & 0.59 \\
+Claude Sonnet 5.5 & Anthropic & 6.8\% & 5.9\% & 0.165 & 0.259 & 0.64 \\
+Claude Opus 5.5 & Anthropic & 4.3\% & 3.4\% & 0.188 & 0.247 & 0.76 \\
+Claude Fable 5.2 & Anthropic & 3.1\% & 2.5\% & 0.271 & 0.353 & 0.77 \\
+\addlinespace[2pt]
+Gemini 4 Carbon & Google & 4.9\% & 4.1\% & 0.188 & 0.259 & 0.73 \\
+Gemini 4 Argon & Google & 5.0\% & 4.0\% & 0.188 & 0.224 & 0.84 \\
+Gemini 4 Hydrogen & Google & 4.7\% & 3.8\% & 0.176 & 0.224 & 0.79 \\
+Gemini 3.8 Flash & Google & 5.1\% & 4.3\% & 0.188 & 0.294 & 0.64 \\
+\addlinespace[2pt]
+GPT-6.2 Astra & OpenAI & 4.8\% & 3.8\% & 0.176 & 0.247 & 0.71 \\
+GPT-6.2 Sol & OpenAI & 5.0\% & 4.1\% & 0.176 & 0.271 & 0.65 \\
+GPT-6.1 Terra & OpenAI & 6.1\% & 5.4\% & 0.212 & 0.318 & 0.67 \\
+GPT-6 Luna & OpenAI & 13.7\% & 12.9\% & 0.153 & 0.376 & 0.41 \\
+\midrule
+HELM models (median of 79) & & -- & -- & -- & -- & 0.46 \\
+\bottomrule
+\end{tabular}

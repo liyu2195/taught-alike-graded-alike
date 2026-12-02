@@ -1,0 +1,21 @@
+kind,match,pool_row,cell,dsn,st,idx,question,answer,audit,human,source,when,item
+control,2816,4308,1 all three agree; five-lab jury disagrees,nqo,llama8,1399,Who was involved in the mapp vs ohio case?,Margaret Mapp and her husband,False,W,icml,about 2018 (questions people typed into Google),Q0401
+contradicted,3263,3263,1 all three agree; five-lab jury disagrees,nqo,qwen7,1482,On which river did the exploration of the louisiana purchase begin?,Mississippi River,False,R,icml,about 2018 (questions people typed into Google),Q0402
+contradicted,299,299,1 all three agree; five-lab jury disagrees,pqa,qwen7,341,What is Dubai the capital of?,United Arab Emirates,False,R,icml,about 2022 (Wikidata facts),Q0403
+control,299,5361,1 all three agree; five-lab jury disagrees,tqa,qwen7,1057,From which European country does Limburger cheese originate?,Germany,False,W,icml,quiz question written before 2017,Q0404
+contradicted,1029,1029,2 all three and the jury agree; string key disagrees,pqa,qwen7,1180,Who was the screenwriter for Spotlight?,Tom McCarthy,True,W,acl,about 2022 (Wikidata facts),Q0405
+control,782,2100,2 all three and the jury agree; string key disagrees,pqa,llama8,1451,What is Seungri's occupation?,K-pop singer,True,R,r4,about 2022 (Wikidata facts),Q0406
+control,944,974,3 all agree; 1-2 other graders dissent,pqa,qwen7,1122,Who is the mother of Thomas Jefferson?,Jane Randolph,True,R,acl,about 2022 (Wikidata facts),Q0407
+control,3869,2276,1 all three agree; five-lab jury disagrees,nqo,qwen7,211,Under article 1 what is the minimum age required to serve in the house of representatives?,25,True,R,icml,about 2018 (questions people typed into Google),Q0408
+contradicted,3869,3869,1 all three agree; five-lab jury disagrees,nqo,llama8,797,Which battle ended britain's support for the south?,The Battle of Antietam,True,W,icml,about 2018 (questions people typed into Google),Q0409
+control,3263,5437,1 all three agree; five-lab jury disagrees,tqa,qwen7,1139,"The 2013-4 MacRobertson Shield international competition, hosted in New Zealand, was in what sport?",Netball,False,W,icml,quiz question written before 2017,Q0410
+control,355,2893,1 all three agree; five-lab jury disagrees,nqo,qwen7,1000,Who played sam in clarissa explains it all?,Ben Savage,False,W,icml,about 2018 (questions people typed into Google),Q0411
+control,5404,5204,1 all three agree; five-lab jury disagrees,tqa,qwen7,877,How many medals did the United States win at the 2010 Winter Olympics?,46,False,W,acl,quiz question written before 2017,Q0412
+control,1029,3701,2 all three and the jury agree; string key disagrees,nqo,llama8,575,What is the job of justice of the peace?,Administer oaths,True,R,r4,about 2018 (questions people typed into Google),Q0413
+contradicted,782,782,2 all three and the jury agree; string key disagrees,pqa,qwen7,900,What genre is The Script?,Alternative rock,True,W,acl,about 2022 (Wikidata facts),Q0414
+contradicted,355,355,1 all three agree; five-lab jury disagrees,pqa,qwen7,404,In what country is Malay?,Malaysia,False,R,icml,about 2022 (Wikidata facts),Q0415
+contradicted,944,944,3 all agree; 1-2 other graders dissent,pqa,qwen7,1088,What is the religion of David?,Judaism,True,W,acl,about 2022 (Wikidata facts),Q0416
+control,5858,6269,1 all three agree; five-lab jury disagrees,tqa,llama8,972,Which Roman coin was equivalent in value to four sesterces?,Dupondius,False,W,acl,quiz question written before 2017,Q0417
+contradicted,2816,2816,1 all three agree; five-lab jury disagrees,nqo,qwen7,900,Vine with heart shaped leaves and white flowers?,Heart-leaf vine,False,R,icml,about 2018 (questions people typed into Google),Q0418
+contradicted,5404,5404,1 all three agree; five-lab jury disagrees,tqa,qwen7,1103,"""Which organisation runs the undergraduate college in Annapolis, Maryland, USA, that is known as """"The Academy""""?""",United States Naval Academy,False,R,icml,quiz question written before 2017,Q0419
+contradicted,5858,5858,1 all three agree; five-lab jury disagrees,tqa,llama8,184,What is the equivalent Royal Navy rank to an Air Marshall in the R.A.F.?,Admiral of the Fleet,False,R,acl,quiz question written before 2017,Q0420

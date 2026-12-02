@@ -1,0 +1,41 @@
+{
+ "T": {
+  "cluster_matches_api_open": 1.0,
+  "kin_correct": "12 of 12",
+  "H_assigned_to": 2,
+  "rho_free_raw": 0.616231669626417,
+  "rho_free_centred": 0.24209101306752098,
+  "rho_v12_recusal": 0.616231669626417,
+  "rho_one_judge": 0.18140180300984532,
+  "rho_best_judge": 0.5743801652892563,
+  "rho_all_judges": 0.049518616309265656,
+  "rank_H_free_raw": 1,
+  "rank_H_free_centred": 2
+ },
+ "O": {
+  "cluster_matches_api_open": 1.0,
+  "kin_correct": "12 of 12",
+  "H_assigned_to": 2,
+  "rho_free_raw": 0.654746148978068,
+  "rho_free_centred": 0.4181572043893544,
+  "rho_v12_recusal": 0.654746148978068,
+  "rho_one_judge": 0.19670557483752285,
+  "rho_best_judge": 0.4511696152621982,
+  "rho_all_judges": 0.2613482527433465,
+  "rank_H_free_raw": 1,
+  "rank_H_free_centred": 2
+ },
+ "L8": {
+  "cluster_matches_api_open": 1.0,
+  "kin_correct": "6 of 6",
+  "H_assigned_to": 2,
+  "rho_free_raw": 0.7857142857142859,
+  "rho_free_centred": 0.6785714285714287,
+  "rho_v12_recusal": 0.7857142857142859,
+  "rho_one_judge": 0.2023809523809524,
+  "rho_best_judge": 0.642857142857143,
+  "rho_all_judges": -0.03571428571428572,
+  "rank_H_free_raw": 1,
+  "rank_H_free_centred": 1
+ }
+}

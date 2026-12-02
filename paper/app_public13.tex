@@ -1,0 +1,25 @@
+
+\subsection{Public reward models, HELM generations and the price of a pool}
+\label{app:public}
+
+\paragraph{The sweep.} For RewardBench~2 \citep{malik2026rewardbench2}, AllenAI trained reward models while varying the base model (Tulu~3 8B SFT, DPO or RL; Llama~3.1 8B Instruct or Base; Qwen~2.5 7B Instruct or Base), the preference data (the Tulu~3 mix \citep{lambert2024tulu3}, Skywork's mix \citep{liu2024skywork}, or both), the learning rate, the number of epochs and the seed. Per-prompt results are public for 188 evaluators: 131 sweep runs, 43 reward models released by 17 developers and 14 LLM judges. We use the 1{,}743 prompts outside Ties that every evaluator was scored on (a prompt whose id a result file repeats is left out), and an evaluator errs on a prompt when the correct completion is not ranked strictly first.
+
+\paragraph{The recipe ladder.} Two sweep runs are classed by what differs between their recipes: only the seed; the learning rate or the number of epochs; the preference data; the base, within one pretrained model or from another; or the base and the data. Each sweep run is also paired with each released model of another developer (\cref{tab:public}). Intervals resample recipes, with all seeds of a recipe together, and prompts; permuting recipes within the sweep gives $p=0.0002$ for the trend, the floor of 5{,}000 permutations.
+
+\paragraph{The pool.} The pool is the 142 public reward models that are neither trained on flipped labels nor safety cost models: 102 sweep runs and 40 models of 16 other developers. Its effective number is \cref{eq:neff} with the mean pairwise error correlation, with equal votes or one vote per developer, and with the difficulty common to all developers removed (partial correlation given the subset and the decile of the error rate of all other developers): \VpoolEq{} \VpoolEqCi, \VpoolDev{} \VpoolDevCi{} and \VpoolRoot{} \VpoolRootCi. The 102 sweep runs alone are worth \VpoolAllen, the 40 models of other developers \VpoolOther.
+
+
+\paragraph{Proof of \cref{prop:price}.} The pool's margin $\sum_j\delta_j$ has mean $\sum_j\mu_j$ and variance $\sum_{j,l}\sigma_j\sigma_lR_{jl}$. With $\mu_j=\mu$, $\sigma_j=\sigma$ and $R_{jl}=\rho$ for $j\ne l$, the ratio is $k\mu/(\sigma\sqrt{k+k(k-1)\rho})=D_1\sqrt{k/(1+(k-1)\rho)}$, which is $D_1\sqrt{\neff}$ by \cref{eq:neff}. \Cref{eq:price} is the signal-to-noise ratio of a composite in test theory \citep{hogarth1978note}; what is new is that $R$ can be read off the members' recipes and $(\mu_j,\sigma_j)$ off each member's own leaderboard entry. \qed
+
+\paragraph{Pricing held-out pools.} Ten splits: the prompts are halved (A and B) and a third of the 142 models is held out. On the other models and half A we fit one margin correlation for each cell of the ladder, one shared correlation, and the link from signal-to-noise to accuracy; a held-out model contributes only what a leaderboard gives, the mean and spread of its own margin on half A. The test is \VpriceN{} random ensembles of two to eight held-out models and \VpriceBranchN{} ensembles inside one branch of the sweep, scored on half B. The prediction from recipes misses their accuracy by \VpriceMae{} points on average (inside a branch \VpriceBranchMae), one shared correlation by \VpriceShared{} (\VpriceBranchShared), and independent errors by \VpriceIndep{} (\VpriceBranchIndep); recipes beat one shared correlation in \VpriceWins{} of ten splits for random ensembles and \VpriceBranchWins{} of ten inside a branch.
+
+\paragraph{Panels of the twelve judges.} On the \VjuryPairs{} Arena pairs that carry all twelve labels, the majority of the twelve judges agrees with the human vote on \pMaj\% of pairs (a tie counts one half), below the best single judge (\pBest\%). Over the 792 panels of five judges, with the members' mean accuracy held fixed, panel accuracy falls by \VjuryCorr{} points for every 0.1 of the members' mean pairwise error correlation, and panels with judges of both groups beat panels of one group by \VjuryMix{} \VjuryMixCi{} points (least squares over panels; intervals resample pairs).
+
+\paragraph{HELM generations.} Among the 79 HELM models, from 18 organisations, we remove the difficulty on which the models of other labs agree (partial error correlation given the error rate of the other labs' models) and compare pairs. Two models of one series, one lab and generation, keep \VgenSeries{} \VgenSeriesCi; two of one lab and different generations \VgenLab; two of different labs \VgenOther. Same series minus other lab is \VgenGap{} \VgenGapCi{} with whole labs and items resampled, and \VgenEqCap{} for pairs at equal capability.
+
+\begin{table}[h]
+\caption{Public reward models (RewardBench~2): error correlation of two reward models of AllenAI's sweep by what differs between their recipes, the effective number of the public pool, and the accuracy of held-out ensembles predicted from recipes (\cref{prop:price}). 95\% intervals resample recipes and prompts.}
+\label{tab:public}
+\centering\small
+\input{tab_public11}
+\end{table}

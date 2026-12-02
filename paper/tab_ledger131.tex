@@ -1,0 +1,28 @@
+\begin{tabular}{@{}l@{\hskip 4pt}r@{\hskip 4pt}l@{}}
+\toprule
+ & Estimate & 95\% interval \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Keys} (MMLU; intervals resample questions)}\\
+Keys wrong where all twelve agree, of those settled & \VunanSettled{} of \VunanSettled & \\
+Their questions' share of the error covariance (\%) & \VcovUnan & \VcovUnanCi \\
+Best model's misses on keys known wrong (\%) & \VbestShareKnown & \VbestShareKnownCi \\
+Covariance removed, frontier minus earlier (points) & \VremdD & \VremdDCi$^{\ast}$ \\
+Key's part of the frontier's extra correlation & \VparKey & \VparKeyCi$^{\ast}$ \\
+Correlation added by wrong keys (\cref{thm:root}) & \VkeyPartFront & \VkeyPartFrontCi \\
+Covariance removed by cleaning 11 benchmarks (\%) & \cShare & \VplatShareCi \\
+\addlinespace[2pt]
+\multicolumn{3}{@{}l}{\emph{Teachers} (SmolLM2-1.7B; intervals resample test pairs)}\\
+Own student minus placebo's (error correlation) & \VgapT & \VgapTJ$^{\ddagger}$ \\
+Own student minus most-like judge's & \VmcGapT & \VmcGapTCi$^{\ddagger}$ \\
+Students' agreement on judges', slope & \VinhSlopeT & \VinhSlopeTCi \\
+Teacher's share of errors, gain 1.7B$\to$8B (points) & \VtrDmh & \VtrDmhCi \\
+142 public reward models count as (\cref{eq:neff}) & \VpoolEq & \VpoolEqCi$^{\S}$ \\
+\addlinespace[2pt]
+\multicolumn{3}{@{}l}{\emph{Graders}}\\
+A judge's credit to its own students (points) & \VgainT & \VgainTJ$^{\ddagger}$ \\
+Rank correlation of the two groups' orders & \VgrRhoCrossT & \VgrRhoCrossTCi \\
+Public: own maker's minus others' chatbots (places) & \VcrDiff & \VcrDiffCiTwo$^{\P}$ \\
+Recusal from agreement, mean of three bases & \VadSwap & \VadSwapCi \\
+\quad one judge & \VrecOneMean & \VrecOneCi \\
+\bottomrule
+\end{tabular}

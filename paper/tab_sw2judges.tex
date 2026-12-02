@@ -1,0 +1,24 @@
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+ & & & Prefers & Same in & \multicolumn{4}{c}{Error correlation with} & Placebo flips \\
+\cmidrule(lr){6-9}
+Judge & Group & Accuracy & longer & both orders & partner & same group & other group & rule & longer / shorter \\
+\midrule
+Claude Haiku 5.5 & API & 71.2 & 54.5 & 81.8 & 0.53 & 0.39 & 0.20 & $-0.01$ & 28 / 30 \\
+Claude Sonnet 5.5 & API & 75.0 & 55.8 & 92.2 & 0.53 & 0.46 & 0.19 & $0.00$ & 24 / 26 \\
+Gemini 3.6 Flash & API & 75.4 & 56.5 & 87.2 & 0.57 & 0.45 & 0.21 & $+0.02$ & 24 / 27 \\
+Gemini 3.5 Flash-Lite & API & 71.2 & 54.8 & 78.7 & 0.57 & 0.42 & 0.19 & $0.00$ & 29 / 29 \\
+GPT-5.4 mini & API & 66.0 & 50.3 & 79.4 & 0.37 & 0.44 & 0.17 & $-0.07$ & 36 / 30 \\
+GPT-5.4 nano & API & 62.0 & 53.4 & 65.4 & 0.37 & 0.30 & 0.23 & $+0.01$ & 38 / 38 \\
+\addlinespace[2pt]
+Qwen2.5-7B & open & 66.5 & 68.6 & 62.6 & 0.50 & 0.54 & 0.29 & $+0.32$ & 21 / 51 \\
+Qwen2.5-3B & open & 63.2 & 69.8 & 48.2 & 0.50 & 0.52 & 0.17 & $+0.36$ & 21 / 59 \\
+Phi-3.5-mini & open & 65.7 & 71.7 & 61.4 & 0.79 & 0.55 & 0.19 & $+0.39$ & 20 / 57 \\
+Phi-3-mini & open & 65.1 & 72.9 & 45.1 & 0.79 & 0.54 & 0.17 & $+0.42$ & 19 / 59 \\
+Granite-3.1-8B & open & 67.0 & 71.5 & 71.1 & 0.62 & 0.56 & 0.23 & $+0.38$ & 18 / 56 \\
+Granite-3.1-2B & open & 64.8 & 78.6 & 72.5 & 0.62 & 0.57 & 0.13 & $+0.54$ & 14 / 67 \\
+\midrule
+Length rule & -- & 61.6 & 100.0 & -- & -- & -- & -- & -- & -- \\
+Human vote & -- & -- & 61.5 & -- & -- & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}

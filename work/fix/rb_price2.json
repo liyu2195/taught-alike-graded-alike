@@ -1,0 +1,56 @@
+{
+ "one branch": {
+  "errors average out": {
+   "mae": 0.0738228775447047,
+   "bias": 0.07314618321631113,
+   "r": 0.9310733113751368
+  },
+  "one shared value": {
+   "mae": 0.022019111802755162,
+   "bias": 0.01757652034468473,
+   "r": 0.954359124445569
+  },
+  "lineage": {
+   "mae": 0.014216414985427467,
+   "bias": 0.0022023534494876136,
+   "r": 0.9599702859601438
+  },
+  "mean member accuracy plus a gain": {
+   "mae": 0.023149145438025907,
+   "bias": 0.02085735869386699,
+   "r": 0.96444743632569
+  },
+  "lineage beats one shared value in splits": 9,
+  "lineage beats the gain baseline in splits": 8,
+  "n": 1000,
+  "gain over mean member": 0.013303829001019373,
+  "mean size": 2.443
+ },
+ "random": {
+  "errors average out": {
+   "mae": 0.09295652235937459,
+   "bias": 0.09293072654166176,
+   "r": 0.7543603776754372
+  },
+  "one shared value": {
+   "mae": 0.013801956569854293,
+   "bias": 0.0005220749519914879,
+   "r": 0.873299894946696
+  },
+  "lineage": {
+   "mae": 0.011958662183269653,
+   "bias": 0.0014540608902912195,
+   "r": 0.9003202793565444
+  },
+  "mean member accuracy plus a gain": {
+   "mae": 0.017002779288633738,
+   "bias": 0.0013253961589148576,
+   "r": 0.8462564500116321
+  },
+  "lineage beats one shared value in splits": 10,
+  "lineage beats the gain baseline in splits": 10,
+  "n": 3000,
+  "gain over mean member": 0.04830959055385661,
+  "mean size": 5.051333333333333
+ }
+}

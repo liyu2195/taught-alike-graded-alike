@@ -1,0 +1,724 @@
+{
+ "counts": {
+  "questions": 5406,
+  "rekeyed": 85,
+  "unanimous": 69,
+  "unanimous_rekeyed": 34,
+  "unanimous_rekeyed_to_models": 33,
+  "disputed": 35,
+  "src_wrong": 29,
+  "src_models_right": 28,
+  "src_no_right_option": 1,
+  "src_upheld": 0,
+  "src_open": 6,
+  "src_by_basis": {
+   "source": 27,
+   "proof": 1,
+   "logic": 1
+  },
+  "crowd_overturned": 13,
+  "crowd_upheld": 2,
+  "crowd_undecided": 20,
+  "crowd_overturned_src_wrong": 12,
+  "crowd_overturned_src_open": 1,
+  "crowd_upheld_src_wrong": 2,
+  "crowd_undecided_src_wrong": 15,
+  "crowd_undecided_src_open": 5,
+  "unanimous_settled": 63,
+  "unanimous_wrong": 63,
+  "unanimous_models_right": 61,
+  "known_wrong": 114,
+  "known_wrong_found_by_unanimity": 63,
+  "helm_n": 79
+ },
+ "est": {
+  "phi_orig|frontier": 0.5733555535786443,
+  "phi_orig|helm80": 0.5299114909198337,
+  "phi_orig|helm7080": 0.49784389164512055,
+  "phi_orig|helm70": 0.37829471484054095,
+  "phi_orig": 0.5733555535786443,
+  "phi_orig_helm80": 0.5299114909198337,
+  "phi_redux|frontier": 0.4964611499384806,
+  "phi_redux|helm80": 0.5095222421744996,
+  "phi_redux|helm7080": 0.48519305596654605,
+  "phi_redux|helm70": 0.3720666009264688,
+  "phi_redux": 0.4964611499384806,
+  "phi_redux_helm80": 0.5095222421744996,
+  "phi_sources|frontier": 0.43732360527246383,
+  "phi_sources|helm80": 0.49799551948957754,
+  "phi_sources|helm7080": 0.47999932713975246,
+  "phi_sources|helm70": 0.36978089089691935,
+  "phi_sources": 0.43732360527246383,
+  "phi_sources_helm80": 0.49799551948957754,
+  "both|frontier": 183.22727272727272,
+  "same_share|frontier": 0.8812384449035998,
+  "keywrong_redux|frontier": 0.36891424141421875,
+  "keywrong_sources|frontier": 0.5327294394201393,
+  "keywrong_crowd|frontier": 0.442348640520321,
+  "keywrong_upper|frontier": 0.566622239007571,
+  "covshare_redux|frontier": 0.2640752095372627,
+  "covshare_sources|frontier": 0.4237814036938089,
+  "both|helm80": 548.6267806267806,
+  "same_share|helm80": 0.6936007438517251,
+  "keywrong_redux|helm80": 0.11756427392823773,
+  "keywrong_sources|helm80": 0.16261326098298612,
+  "keywrong_crowd|helm80": 0.13859751714391164,
+  "keywrong_upper|helm80": 0.17216076508574327,
+  "covshare_redux|helm80": 0.06886769903676959,
+  "covshare_sources|helm80": 0.10859504470481629,
+  "both|helm7080": 844.1675579322639,
+  "same_share|helm7080": 0.6141592244217873,
+  "keywrong_redux|helm7080": 0.07359658653996673,
+  "keywrong_sources|helm7080": 0.0996411251452476,
+  "keywrong_crowd|helm7080": 0.08632474190755977,
+  "keywrong_upper|helm7080": 0.10522005338522611,
+  "covshare_redux|helm7080": 0.040945607037088605,
+  "covshare_sources|helm7080": 0.05909830699608132,
+  "both|helm70": 1340.986928104575,
+  "same_share|helm70": 0.5197558778934889,
+  "keywrong_redux|helm70": 0.04565707705569397,
+  "keywrong_sources|helm70": 0.06108141358073726,
+  "keywrong_crowd|helm70": 0.053342996403664154,
+  "keywrong_upper|helm70": 0.06436084491562648,
+  "covshare_redux|helm70": 0.022303631873627938,
+  "covshare_sources|helm70": 0.030390930290657647,
+  "forced_redux|frontier": 0.17493060134605612,
+  "forced_redux|helm80": 0.04722875658765997,
+  "forced_redux|helm7080": 0.02674618817975308,
+  "forced_redux|helm70": 0.011934037915506339,
+  "forced_redux": 0.17493060134605612,
+  "forced_redux_helm80": 0.04722875658765997,
+  "forced_redux_helm70": 0.011934037915506339,
+  "eta_redux": 1.5723270440251573,
+  "errflawed_redux": 81.37254901960786,
+  "errsound_redux": 4.942679947378313,
+  "forced_share_redux": 0.305099689458335,
+  "errflawed_redux_helm80": 80.26143790849673,
+  "errsound_redux_helm80": 15.779545755114258,
+  "forced_sources|frontier": 0.26711833254924344,
+  "forced_sources|helm80": 0.06887321743646692,
+  "forced_sources|helm7080": 0.036981720429050804,
+  "forced_sources|helm70": 0.01588627625413921,
+  "forced_sources": 0.26711833254924344,
+  "forced_sources_helm80": 0.06887321743646692,
+  "forced_sources_helm70": 0.01588627625413921,
+  "eta_sources": 2.108768035516093,
+  "errflawed_sources": 86.1111111111111,
+  "errsound_sources": 4.421768707482992,
+  "forced_share_sources": 0.46588601240888505,
+  "errflawed_sources_helm80": 82.78102664067576,
+  "errsound_sources_helm80": 15.37191008090479,
+  "unan2_n": 518.0,
+  "unan2": 0.19884169884169883,
+  "unan4_n": 282.0,
+  "unan4": 0.35815602836879434,
+  "unan6_n": 217.0,
+  "unan6": 0.45622119815668205,
+  "unan8_n": 165.0,
+  "unan8": 0.5575757575757576,
+  "unan10_n": 114.0,
+  "unan10": 0.7543859649122807,
+  "unan12_n": 63.0,
+  "unan12": 1.0,
+  "allmiss12_n": 24.0,
+  "allmiss12_covshare": 0.2314779224682853,
+  "allmiss9_n": 85.0,
+  "allmiss9_covshare": 0.609471913312589
+ },
+ "ci": {
+  "phi_orig|frontier": [
+   0.5462024776525488,
+   0.6005276598987455
+  ],
+  "phi_orig|helm80": [
+   0.5153567566800406,
+   0.544359374226089
+  ],
+  "phi_orig|helm7080": [
+   0.4866862388265199,
+   0.5089954725219621
+  ],
+  "phi_orig|helm70": [
+   0.3692521374089848,
+   0.3875255534895042
+  ],
+  "phi_orig": [
+   0.5462024776525488,
+   0.6005276598987455
+  ],
+  "phi_orig_helm80": [
+   0.5153567566800406,
+   0.544359374226089
+  ],
+  "phi_redux|frontier": [
+   0.4633520065879427,
+   0.525889706597216
+  ],
+  "phi_redux|helm80": [
+   0.494004746531767,
+   0.5238871606637467
+  ],
+  "phi_redux|helm7080": [
+   0.47403500093402523,
+   0.49650517578622333
+  ],
+  "phi_redux|helm70": [
+   0.36319975124763404,
+   0.3810611152264524
+  ],
+  "phi_redux": [
+   0.4633520065879427,
+   0.525889706597216
+  ],
+  "phi_redux_helm80": [
+   0.494004746531767,
+   0.5238871606637467
+  ],
+  "phi_sources|frontier": [
+   0.4059081512261286,
+   0.4685228319555145
+  ],
+  "phi_sources|helm80": [
+   0.48274964445129603,
+   0.5131940226168554
+  ],
+  "phi_sources|helm7080": [
+   0.46881955438320155,
+   0.4912081481760878
+  ],
+  "phi_sources|helm70": [
+   0.3607187889785761,
+   0.37878074069316314
+  ],
+  "phi_sources": [
+   0.4059081512261286,
+   0.4685228319555145
+  ],
+  "phi_sources_helm80": [
+   0.48274964445129603,
+   0.5131940226168554
+  ],
+  "both|frontier": [
+   161.18068181818182,
+   204.81136363636364
+  ],
+  "same_share|frontier": [
+   0.8560861168678934,
+   0.9028529450361138
+  ],
+  "keywrong_redux|frontier": [
+   0.30201942785308433,
+   0.4341803713320394
+  ],
+  "keywrong_sources|frontier": [
+   0.4722991078001065,
+   0.5929837904458841
+  ],
+  "keywrong_crowd|frontier": [
+   0.3768128601008706,
+   0.5076089320181943
+  ],
+  "keywrong_upper|frontier": [
+   0.5047200492749611,
+   0.6237140850540612
+  ],
+  "covshare_redux|frontier": [
+   0.18452685953128037,
+   0.33957759303145507
+  ],
+  "covshare_sources|frontier": [
+   0.34942192240899106,
+   0.4970973344906908
+  ],
+  "both|helm80": [
+   514.7045584045584,
+   582.0702991452991
+  ],
+  "same_share|helm80": [
+   0.6773388094787309,
+   0.7103182578594933
+  ],
+  "keywrong_redux|helm80": [
+   0.09307286781787137,
+   0.143287255732721
+  ],
+  "keywrong_sources|helm80": [
+   0.13417942642175457,
+   0.19212606554442513
+  ],
+  "keywrong_crowd|helm80": [
+   0.11195742599834277,
+   0.165486849193293
+  ],
+  "keywrong_upper|helm80": [
+   0.14255680429117698,
+   0.20108667047350437
+  ],
+  "covshare_redux|helm80": [
+   0.04433383086620436,
+   0.09365587319081936
+  ],
+  "covshare_sources|helm80": [
+   0.08104233291457912,
+   0.1349433486593409
+  ],
+  "both|helm7080": [
+   807.6241978609627,
+   883.4055258467022
+  ],
+  "same_share|helm7080": [
+   0.6013960573193217,
+   0.6256112528234296
+  ],
+  "keywrong_redux|helm7080": [
+   0.05757300922342495,
+   0.09031176665730124
+  ],
+  "keywrong_sources|helm7080": [
+   0.08128854554899176,
+   0.11906061813047741
+  ],
+  "keywrong_crowd|helm7080": [
+   0.06998279148736014,
+   0.10368612268044168
+  ],
+  "keywrong_upper|helm7080": [
+   0.08616599351679995,
+   0.1237959389674536
+  ],
+  "covshare_redux|helm7080": [
+   0.027447705761806523,
+   0.05579456098438282
+  ],
+  "covshare_sources|helm7080": [
+   0.04356217912913282,
+   0.07538975716321432
+  ],
+  "both|helm70": [
+   1298.7658496732026,
+   1385.303594771242
+  ],
+  "same_share|helm70": [
+   0.5110082711682469,
+   0.5281519044258015
+  ],
+  "keywrong_redux|helm70": [
+   0.03611981542615087,
+   0.056233899334296025
+  ],
+  "keywrong_sources|helm70": [
+   0.049537887056256065,
+   0.07238931616937722
+  ],
+  "keywrong_crowd|helm70": [
+   0.04311600710503213,
+   0.06445128125529763
+  ],
+  "keywrong_upper|helm70": [
+   0.05246812419620301,
+   0.07626100936162131
+  ],
+  "covshare_redux|helm70": [
+   0.014696778412123699,
+   0.031186219862974
+  ],
+  "covshare_sources|helm70": [
+   0.02115802222548819,
+   0.04037534969282567
+  ],
+  "forced_redux|frontier": [
+   0.13066466982165278,
+   0.21898506789476752
+  ],
+  "forced_redux|helm80": [
+   0.033873951593289604,
+   0.06128848442661159
+  ],
+  "forced_redux|helm7080": [
+   0.01940200215713701,
+   0.0348363539179423
+  ],
+  "forced_redux|helm70": [
+   0.008660918841085932,
+   0.015852654162864424
+  ],
+  "forced_redux": [
+   0.13066466982165278,
+   0.21898506789476752
+  ],
+  "forced_redux_helm80": [
+   0.033873951593289604,
+   0.06128848442661159
+  ],
+  "forced_redux_helm70": [
+   0.008660918841085932,
+   0.015852654162864424
+  ],
+  "eta_redux": [
+   1.2393636699963004,
+   1.905290418054014
+  ],
+  "errflawed_redux": [
+   73.42739717838356,
+   87.9640921409214
+  ],
+  "errsound_redux": [
+   4.521360710883622,
+   5.3295635711086025
+  ],
+  "forced_share_redux": [
+   0.2344033672058161,
+   0.3755040158797648
+  ],
+  "errflawed_redux_helm80": [
+   73.31207335916241,
+   86.56951459034792
+  ],
+  "errsound_redux_helm80": [
+   15.083532793546233,
+   16.493893517648452
+  ],
+  "forced_sources|frontier": [
+   0.22065576616230587,
+   0.31739516543399604
+  ],
+  "forced_sources|helm80": [
+   0.053819773891512226,
+   0.08441656322836114
+  ],
+  "forced_sources|helm7080": [
+   0.028324443446389437,
+   0.04633028594676813
+  ],
+  "forced_sources|helm70": [
+   0.011976291916575517,
+   0.0203548361421322
+  ],
+  "forced_sources": [
+   0.22065576616230587,
+   0.31739516543399604
+  ],
+  "forced_sources_helm80": [
+   0.053819773891512226,
+   0.08441656322836114
+  ],
+  "forced_sources_helm70": [
+   0.011976291916575517,
+   0.0203548361421322
+  ],
+  "eta_sources": [
+   1.7203107658157604,
+   2.478727339992601
+  ],
+  "errflawed_sources": [
+   80.07806965761512,
+   91.21765043345232
+  ],
+  "errsound_sources": [
+   4.072865596236701,
+   4.767087205472476
+  ],
+  "forced_share_sources": [
+   0.3963522312599961,
+   0.5377588518684261
+  ],
+  "errflawed_sources_helm80": [
+   77.47406901436955,
+   88.02367663056916
+  ],
+  "errsound_sources_helm80": [
+   14.697130308800885,
+   16.07037220153501
+  ],
+  "unan2_n": [
+   476.0,
+   560.0
+  ],
+  "unan2": [
+   0.1662999714739802,
+   0.2343502331002331
+  ],
+  "unan4_n": [
+   250.0,
+   314.0
+  ],
+  "unan4": [
+   0.30356969149527513,
+   0.4139299943084803
+  ],
+  "unan6_n": [
+   188.975,
+   245.02499999999998
+  ],
+  "unan6": [
+   0.3928443267259057,
+   0.5185272536687631
+  ],
+  "unan8_n": [
+   141.0,
+   189.0
+  ],
+  "unan8": [
+   0.48337060290702677,
+   0.6318778801843318
+  ],
+  "unan10_n": [
+   93.0,
+   134.0
+  ],
+  "unan10": [
+   0.6698033258714422,
+   0.8319344537815127
+  ],
+  "unan12_n": [
+   48.0,
+   79.0
+  ],
+  "unan12": [
+   1.0,
+   1.0
+  ],
+  "allmiss12_n": [
+   16.0,
+   34.0
+  ],
+  "allmiss12_covshare": [
+   0.15981576593307595,
+   0.3106656771128279
+  ],
+  "allmiss9_n": [
+   67.0,
+   103.0
+  ],
+  "allmiss9_covshare": [
+   0.5500660196288472,
+   0.6699156573230901
+  ]
+ },
+ "pairs": {
+  "frontier": 66,
+  "helm80": 351,
+  "helm7080": 561,
+  "helm70": 153
+ },
+ "frontier_acc_orig": [
+  86.33000369959305,
+  96.87384387717351
+ ],
+ "frontier_acc_sources": [
+  87.6040703052729,
+  98.0018501387604
+ ],
+ "disputed": [
+  {
+   "n": 103,
+   "subject": "anatomy",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 297,
+   "subject": "astronomy",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 313,
+   "subject": "business_ethics",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 1194,
+   "subject": "computer_security",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 1288,
+   "subject": "conceptual_physics",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 1330,
+   "subject": "econometrics",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 1417,
+   "subject": "electrical_engineering",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 1430,
+   "subject": "electrical_engineering",
+   "crowd": "undecided",
+   "source": "open"
+  },
+  {
+   "n": 1779,
+   "subject": "global_facts",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 1946,
+   "subject": "high_school_chemistry",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 2059,
+   "subject": "high_school_computer_science",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 2144,
+   "subject": "high_school_european_history",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 2180,
+   "subject": "high_school_european_history",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 2234,
+   "subject": "high_school_geography",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 2259,
+   "subject": "high_school_geography",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 2291,
+   "subject": "high_school_geography",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 2441,
+   "subject": "high_school_macroeconomics",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 2447,
+   "subject": "high_school_macroeconomics",
+   "crowd": "upheld",
+   "source": "wrong"
+  },
+  {
+   "n": 2879,
+   "subject": "high_school_psychology",
+   "crowd": "upheld",
+   "source": "wrong"
+  },
+  {
+   "n": 3194,
+   "subject": "human_aging",
+   "crowd": "undecided",
+   "source": "open"
+  },
+  {
+   "n": 3284,
+   "subject": "human_aging",
+   "crowd": "undecided",
+   "source": "open"
+  },
+  {
+   "n": 3557,
+   "subject": "jurisprudence",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 3586,
+   "subject": "jurisprudence",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 4250,
+   "subject": "moral_disputes",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 4270,
+   "subject": "moral_disputes",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 4289,
+   "subject": "moral_disputes",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 4478,
+   "subject": "nutrition",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 4563,
+   "subject": "philosophy",
+   "crowd": "overturned",
+   "source": "open"
+  },
+  {
+   "n": 4818,
+   "subject": "professional_law",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 4882,
+   "subject": "professional_law",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 5227,
+   "subject": "security_studies",
+   "crowd": "undecided",
+   "source": "open"
+  },
+  {
+   "n": 5325,
+   "subject": "sociology",
+   "crowd": "undecided",
+   "source": "open"
+  },
+  {
+   "n": 5350,
+   "subject": "sociology",
+   "crowd": "undecided",
+   "source": "wrong"
+  },
+  {
+   "n": 5667,
+   "subject": "world_religions",
+   "crowd": "overturned",
+   "source": "wrong"
+  },
+  {
+   "n": 5687,
+   "subject": "world_religions",
+   "crowd": "overturned",
+   "source": "wrong"
+  }
+ ]
+}

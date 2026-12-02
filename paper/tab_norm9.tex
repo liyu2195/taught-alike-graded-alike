@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & SmolLM2-1.7B & OLMo-2-1B & Llama-3.1-8B \\
+\midrule
+$\phi/\phi_{\max}$ with the judge: the judge's own student & 0.47 [0.45, 0.49] & 0.47 [0.45, 0.49] & 0.57 [0.56, 0.59] \\
+\quad a student trained on human votes & 0.27 [0.25, 0.29] & 0.27 [0.25, 0.30] & 0.36 [0.33, 0.39] \\
+\quad the placebo's student & 0.28 [0.26, 0.30] & 0.25 [0.23, 0.27] & 0.31 [0.29, 0.33] \\
+Own minus human-vote student & 0.20 [0.18, 0.22] & 0.20 [0.17, 0.23] & 0.22 [0.19, 0.24] \\
+Own minus placebo's student & 0.18 [0.16, 0.21] & 0.22 [0.20, 0.25] & 0.26 [0.24, 0.29] \\
+\midrule
+Llama-3.1-8B minus SmolLM2-1.7B: the judge's own student & \multicolumn{3}{c}{$+0.11$ [0.08, 0.13], larger for 6 of 6 judges} \\
+Llama-3.1-8B minus SmolLM2-1.7B: a student trained on human votes & \multicolumn{3}{c}{$+0.09$ [0.06, 0.11], larger for 5 of 6 judges} \\
+Llama-3.1-8B minus SmolLM2-1.7B: the placebo's student & \multicolumn{3}{c}{$+0.03$ [0.01, 0.04], larger for 2 of 6 judges} \\
+Llama-3.1-8B minus SmolLM2-1.7B: own minus human-vote student & \multicolumn{3}{c}{$+0.02$ [$-$0.01, 0.05], larger for 4 of 6 judges} \\
+Llama-3.1-8B minus SmolLM2-1.7B: own minus placebo's student & \multicolumn{3}{c}{$+0.08$ [0.05, 0.11], larger for 4 of 6 judges} \\
+\bottomrule
+\end{tabular}

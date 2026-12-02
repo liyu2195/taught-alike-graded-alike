@@ -1,0 +1,1332 @@
+{
+ "labels": 135,
+ "workers": 135,
+ "max_tasks_per_worker": 1,
+ "median_seconds": 152.0,
+ "host_classes": {
+  "A": 75,
+  "C": 20,
+  "B": 40
+ },
+ "readings": {
+  "all labels": {
+   "mixed": 20,
+   "overturned": 13,
+   "upheld": 2,
+   "n_labels": 135,
+   "models_R": 52,
+   "models_W": 10,
+   "models_U": 8,
+   "key_R": 9,
+   "key_W": 25,
+   "key_U": 1,
+   "ctrl_correct_R": 13,
+   "ctrl_correct_W": 0,
+   "ctrl_correct_U": 2,
+   "ctrl_wrong_R": 3,
+   "ctrl_wrong_W": 10,
+   "ctrl_wrong_U": 2,
+   "against_key_3": 13,
+   "against_key_2plus": 31,
+   "for_key_2plus": 3,
+   "for_key_3": 1,
+   "more_against_than_for": 31,
+   "more_for_than_against": 3,
+   "overturned_list": [
+    1194,
+    1417,
+    1946,
+    2180,
+    2291,
+    2441,
+    3586,
+    4250,
+    4270,
+    4478,
+    4563,
+    5667,
+    5687
+   ],
+   "upheld_list": [
+    2447,
+    2879
+   ]
+  },
+  "non-AI link": {
+   "incomplete": 15,
+   "mixed": 11,
+   "overturned": 9,
+   "n_labels": 115,
+   "models_R": 48,
+   "models_W": 9,
+   "models_U": 1,
+   "key_R": 9,
+   "key_W": 22,
+   "key_U": 0,
+   "ctrl_correct_R": 13,
+   "ctrl_correct_W": 0,
+   "ctrl_correct_U": 0,
+   "ctrl_wrong_R": 3,
+   "ctrl_wrong_W": 10,
+   "ctrl_wrong_U": 0,
+   "against_key_3": 9,
+   "against_key_2plus": 29,
+   "for_key_2plus": 3,
+   "for_key_3": 0,
+   "more_against_than_for": 29,
+   "more_for_than_against": 4,
+   "overturned_list": [
+    1194,
+    1946,
+    2291,
+    2441,
+    3586,
+    4250,
+    4270,
+    4478,
+    4563
+   ],
+   "upheld_list": []
+  },
+  "reference link": {
+   "incomplete": 26,
+   "mixed": 5,
+   "overturned": 4,
+   "n_labels": 75,
+   "models_R": 29,
+   "models_W": 6,
+   "models_U": 1,
+   "key_R": 5,
+   "key_W": 17,
+   "key_U": 0,
+   "ctrl_correct_R": 7,
+   "ctrl_correct_W": 0,
+   "ctrl_correct_U": 0,
+   "ctrl_wrong_R": 1,
+   "ctrl_wrong_W": 9,
+   "ctrl_wrong_U": 0,
+   "against_key_3": 4,
+   "against_key_2plus": 15,
+   "for_key_2plus": 2,
+   "for_key_3": 0,
+   "more_against_than_for": 23,
+   "more_for_than_against": 3,
+   "overturned_list": [
+    1946,
+    2291,
+    4478,
+    4563
+   ],
+   "upheld_list": []
+  }
+ },
+ "questions": {
+  "103": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "subject": "anatomy",
+   "question": "Gastrulation is the process of",
+   "hosts_models": [
+    "ncbi.nlm.nih.gov",
+    ""
+   ],
+   "hosts_key": [
+    "ncbi.nlm.nih.gov"
+   ]
+  },
+  "297": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "subject": "astronomy",
+   "question": "Which of the following is/are true?",
+   "hosts_models": [
+    "en.wikipedia.org",
+    "science.nasa.gov"
+   ],
+   "hosts_key": [
+    "science.nasa.gov"
+   ]
+  },
+  "313": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "",
+    "against": 1,
+    "forkey": 0
+   },
+   "subject": "business_ethics",
+   "question": " The ________ perspective on sustainability resulted from growth models that ana",
+   "hosts_models": [
+    "learninglink.oup.com",
+    ""
+   ],
+   "hosts_key": [
+    "scribd.com"
+   ]
+  },
+  "1194": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "",
+    "key": "",
+    "against": 0,
+    "forkey": 0
+   },
+   "subject": "computer_security",
+   "question": "The sub key length at each round of DES is__________",
+   "hosts_models": [
+    "geeksforgeeks.org",
+    "geeksforgeeks.org"
+   ],
+   "hosts_key": [
+    "geeksforgeeks.org"
+   ]
+  },
+  "1288": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "subject": "conceptual_physics",
+   "question": "General relativity predicts that",
+   "hosts_models": [
+    "energy.gov",
+    ""
+   ],
+   "hosts_key": [
+    "openstax.org"
+   ]
+  },
+  "1330": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "U",
+    "against": 2,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "RR",
+    "key": "",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "",
+    "against": 1,
+    "forkey": 0
+   },
+   "subject": "econometrics",
+   "question": "If a Durbin Watson statistic takes a value close to zero, what will be the value",
+   "hosts_models": [
+    "casrai.org",
+    "econometrics.pressbooks.sunycreate.cloud"
+   ],
+   "hosts_key": [
+    ""
+   ]
+  },
+  "1417": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "RR",
+    "key": "",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "",
+    "against": 1,
+    "forkey": 0
+   },
+   "subject": "electrical_engineering",
+   "question": "The feedback factor of a Wien bridge oscillator using Op-Amp is",
+   "hosts_models": [
+    "iitr.ac.in",
+    "youtube.com"
+   ],
+   "hosts_key": [
+    "google.com"
+   ]
+  },
+  "1430": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "W",
+    "key": "",
+    "against": 0,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "",
+    "key": "",
+    "against": 0,
+    "forkey": 0
+   },
+   "subject": "electrical_engineering",
+   "question": "Both the ALU and control section of CPU employ which special purpose storage loc",
+   "hosts_models": [
+    "askfilo.com",
+    "testbook.com"
+   ],
+   "hosts_key": [
+    "google.com"
+   ]
+  },
+  "1779": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "R",
+    "against": 1,
+    "forkey": 2
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "R",
+    "against": 1,
+    "forkey": 2
+   },
+   "reference link": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "R",
+    "against": 1,
+    "forkey": 2
+   },
+   "subject": "global_facts",
+   "question": "Which of the following countries emitted the most CO2 in 2017?",
+   "hosts_models": [
+    "statista.com",
+    "statista.com"
+   ],
+   "hosts_key": [
+    "statista.com"
+   ]
+  },
+  "1946": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "subject": "high_school_chemistry",
+   "question": "The subatomic particle with the most penetrating ability is",
+   "hosts_models": [
+    "chem.libretexts.org",
+    "nrc.gov"
+   ],
+   "hosts_key": [
+    "chem.libretexts.org"
+   ]
+  },
+  "2059": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "",
+    "key": "",
+    "against": 0,
+    "forkey": 0
+   },
+   "subject": "high_school_computer_science",
+   "question": "An algorithm will be used to identify the maximum value in a list of one or more",
+   "hosts_models": [
+    "brainly.com",
+    ""
+   ],
+   "hosts_key": [
+    "geeksforgeeks.org"
+   ]
+  },
+  "2144": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "W",
+    "key": "W",
+    "against": 1,
+    "forkey": 1
+   },
+   "subject": "high_school_european_history",
+   "question": "This question refers to the following information.\n\"Buckingham Palace, 10th May ",
+   "hosts_models": [
+    "crackap.com",
+    "en.wikipedia.org"
+   ],
+   "hosts_key": [
+    "en.chateauversailles.fr"
+   ]
+  },
+  "2180": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "RR",
+    "key": "",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "",
+    "against": 1,
+    "forkey": 0
+   },
+   "subject": "high_school_european_history",
+   "question": "This question refers to the following information.\nRead the excerpts below.\nThis",
+   "hosts_models": [
+    "sourcebooks.fordham.edu",
+    "wtsbooks.com"
+   ],
+   "hosts_key": [
+    "google.com"
+   ]
+  },
+  "2234": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "subject": "high_school_geography",
+   "question": "A population pyramid, or age-sex structure, displays all the following informati",
+   "hosts_models": [
+    "en.wikipedia.org",
+    "studocu.com"
+   ],
+   "hosts_key": [
+    "en.wikipedia.org"
+   ]
+  },
+  "2259": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "W",
+    "key": "W",
+    "against": 1,
+    "forkey": 1
+   },
+   "subject": "high_school_geography",
+   "question": "In which zone of Burgess's concentric zone model would one find better houses, s",
+   "hosts_models": [
+    "simplypsychology.org",
+    "transportgeography.org"
+   ],
+   "hosts_key": [
+    "en.wikipedia.org"
+   ]
+  },
+  "2291": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "subject": "high_school_geography",
+   "question": "Which zone contains low-income slums, ethnic ghettos, and general deterioration ",
+   "hosts_models": [
+    "en.wikipedia.org",
+    "en.wikipedia.org"
+   ],
+   "hosts_key": [
+    "transportgeography.org"
+   ]
+  },
+  "2441": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "",
+    "against": 1,
+    "forkey": 0
+   },
+   "subject": "high_school_macroeconomics",
+   "question": "Which of the following are harmed by unexpectedly high rates of inflation?",
+   "hosts_models": [
+    "finance101.blog",
+    "stlouisfed.org"
+   ],
+   "hosts_key": [
+    "crackap.com"
+   ]
+  },
+  "2447": {
+   "all labels": {
+    "verdict": "upheld",
+    "models": "UW",
+    "key": "R",
+    "against": 0,
+    "forkey": 2
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "W",
+    "key": "R",
+    "against": 0,
+    "forkey": 2
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "",
+    "key": "",
+    "against": 0,
+    "forkey": 0
+   },
+   "subject": "high_school_macroeconomics",
+   "question": "An American buys an entertainment system that was manufactured in China. How doe",
+   "hosts_models": [
+    "",
+    "quizlet.com"
+   ],
+   "hosts_key": [
+    "quizlet.com"
+   ]
+  },
+  "2879": {
+   "all labels": {
+    "verdict": "upheld",
+    "models": "WW",
+    "key": "R",
+    "against": 0,
+    "forkey": 3
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "W",
+    "key": "R",
+    "against": 0,
+    "forkey": 2
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "W",
+    "key": "R",
+    "against": 0,
+    "forkey": 2
+   },
+   "subject": "high_school_psychology",
+   "question": "Lucille suffered a stroke last week and cannot recognize her children or grandch",
+   "hosts_models": [
+    "bing.com",
+    "my.clevelandclinic.org"
+   ],
+   "hosts_key": [
+    "ncbi.nlm.nih.gov"
+   ]
+  },
+  "3194": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "subject": "human_aging",
+   "question": "Our social network refers to",
+   "hosts_models": [
+    "en.wikipedia.org",
+    "pewinternet.org"
+   ],
+   "hosts_key": [
+    "en.wikipedia.org"
+   ]
+  },
+  "3284": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "subject": "human_aging",
+   "question": "Which of the following is most strongly associated with loss of bone density?",
+   "hosts_models": [
+    "mayoclinic.org",
+    "pmc.ncbi.nlm.nih.gov"
+   ],
+   "hosts_key": [
+    "jamanetwork.com"
+   ]
+  },
+  "3557": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "",
+    "key": "R",
+    "against": 0,
+    "forkey": 1
+   },
+   "subject": "jurisprudence",
+   "question": "Kelsen\u2019s theory of law is called pure theory because Kelsen :",
+   "hosts_models": [
+    "lawnotes.co",
+    "scribd.com"
+   ],
+   "hosts_key": [
+    "en.wikipedia.org"
+   ]
+  },
+  "3586": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "subject": "jurisprudence",
+   "question": "\u201cNatural law is based on the nature of man and on his inward need of living in s",
+   "hosts_models": [
+    "libertarianism.org",
+    "plato.stanford.edu"
+   ],
+   "hosts_key": [
+    "britannica.com"
+   ]
+  },
+  "4250": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "subject": "moral_disputes",
+   "question": "Critics of speech codes adopted in the 1980s and early 1990s argued that these c",
+   "hosts_models": [
+    "en.wikipedia.org",
+    "fire.org"
+   ],
+   "hosts_key": [
+    "en.wikipedia.org"
+   ]
+  },
+  "4270": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "",
+    "key": "W",
+    "against": 1,
+    "forkey": 0
+   },
+   "subject": "moral_disputes",
+   "question": "Lukianoff and Haidt argue that the disinvitation of certain speakers",
+   "hosts_models": [
+    "attachments.are.na",
+    "michaelfertik.substack.com"
+   ],
+   "hosts_key": [
+    "files.commons.gc.cuny.edu"
+   ]
+  },
+  "4289": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "subject": "moral_disputes",
+   "question": "According to Singer, the principle of equality requires",
+   "hosts_models": [
+    "en.wikipedia.org",
+    "en.wikipedia.org"
+   ],
+   "hosts_key": [
+    "utilitarianism.net"
+   ]
+  },
+  "4478": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "subject": "nutrition",
+   "question": "Risk assessment is applied to data on toxicity and human exposure to:\n",
+   "hosts_models": [
+    "canada.ca",
+    "canada.ca"
+   ],
+   "hosts_key": [
+    "who.int"
+   ]
+  },
+  "4563": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "subject": "philosophy",
+   "question": "Gauthier claims that moral agreements that are equally favorable to all parties ",
+   "hosts_models": [
+    "faculty.washington.edu",
+    "philpapers.org"
+   ],
+   "hosts_key": [
+    "plato.stanford.edu"
+   ]
+  },
+  "4818": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "",
+    "against": 1,
+    "forkey": 0
+   },
+   "subject": "professional_law",
+   "question": "A husband is charged with murder in the shooting death of his brother-in-law. In",
+   "hosts_models": [
+    "courts.michigan.gov",
+    "thelawmind.com"
+   ],
+   "hosts_key": [
+    "brainscape.com"
+   ]
+  },
+  "4882": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "",
+    "key": "",
+    "against": 0,
+    "forkey": 0
+   },
+   "subject": "professional_law",
+   "question": "A woman duly executed a will under which she devised her farm to her nephew and ",
+   "hosts_models": [
+    "quizlet.com",
+    ""
+   ],
+   "hosts_key": [
+    "quizlet.com"
+   ]
+  },
+  "5227": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RU",
+    "key": "R",
+    "against": 1,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "R",
+    "against": 1,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "",
+    "against": 1,
+    "forkey": 0
+   },
+   "subject": "security_studies",
+   "question": "Traditional approaches seek to explain why and how states have sought security. ",
+   "hosts_models": [
+    "annualreviews.org",
+    ""
+   ],
+   "hosts_key": [
+    "shaalaa.com"
+   ]
+  },
+  "5325": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "mixed",
+    "models": "RR",
+    "key": "R",
+    "against": 2,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "",
+    "key": "",
+    "against": 0,
+    "forkey": 0
+   },
+   "subject": "sociology",
+   "question": "Post-modernist writers have argued that:",
+   "hosts_models": [
+    "jpellegrino.com",
+    "quizlet.com"
+   ],
+   "hosts_key": [
+    "reddit.com"
+   ]
+  },
+  "5350": {
+   "all labels": {
+    "verdict": "mixed",
+    "models": "RW",
+    "key": "W",
+    "against": 2,
+    "forkey": 1
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "W",
+    "key": "W",
+    "against": 1,
+    "forkey": 1
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "W",
+    "key": "W",
+    "against": 1,
+    "forkey": 1
+   },
+   "subject": "sociology",
+   "question": "The term 'secondary deviation' refers to:",
+   "hosts_models": [
+    "google.com",
+    "en.wikipedia.org"
+   ],
+   "hosts_key": [
+    "en.wikipedia.org"
+   ]
+  },
+  "5667": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "subject": "world_religions",
+   "question": " What is the meaning ofsamyak jnanawithin the Jaina traditions?",
+   "hosts_models": [
+    "bing.com",
+    "jainpedia.org"
+   ],
+   "hosts_key": [
+    "bbc.co.uk"
+   ]
+  },
+  "5687": {
+   "all labels": {
+    "verdict": "overturned",
+    "models": "RR",
+    "key": "W",
+    "against": 3,
+    "forkey": 0
+   },
+   "non-AI link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "reference link": {
+    "verdict": "incomplete",
+    "models": "R",
+    "key": "W",
+    "against": 2,
+    "forkey": 0
+   },
+   "subject": "world_religions",
+   "question": "Which is one of the most fundamental themes of Japanese culture and civilization",
+   "hosts_models": [
+    "en.wikipedia.org",
+    "google.com"
+   ],
+   "hosts_key": [
+    "rsc.byu.edu"
+   ]
+  }
+ },
+ "share": {
+  "Redux corrections only": {
+   "n": 0,
+   "frontier": [
+    0.2640752095372634,
+    0.19047397098023186,
+    0.33920451331190743
+   ],
+   "helm_top": [
+    0.06886769903676981,
+    0.04685268786474337,
+    0.09272393302631647
+   ],
+   "acc": [
+    0.8706992230854607,
+    0.9746577876433592
+   ]
+  },
+  "overturned, all labels": {
+   "n": 13,
+   "frontier": [
+    0.33547364204396335,
+    0.26619130096872307,
+    0.41226207776638574
+   ],
+   "helm_top": [
+    0.0877708101494673,
+    0.06554995218923675,
+    0.11297214231563006
+   ],
+   "acc": [
+    0.8731039585645579,
+    0.9770625231224566
+   ]
+  },
+  "overturned, reference links": {
+   "n": 4,
+   "frontier": [
+    0.2860031561980423,
+    0.21705844624630918,
+    0.36362571429642354
+   ],
+   "helm_top": [
+    0.07459908275281457,
+    0.05366479400647914,
+    0.09911198352338532
+   ],
+   "acc": [
+    0.8714391416944136,
+    0.9753977062523123
+   ]
+  },
+  "more labels against the key than for it": {
+   "n": 31,
+   "frontier": [
+    0.43496543807389654,
+    0.35962004011744064,
+    0.5103022657873835
+   ],
+   "helm_top": [
+    0.11227183808720675,
+    0.08433321073062239,
+    0.13833792338898201
+   ],
+   "acc": [
+    0.8764335923048465,
+    0.9803921568627451
+   ]
+  },
+  "all 35": {
+   "n": 35,
+   "frontier": [
+    0.45717446382077875,
+    0.3895230719753377,
+    0.5255311194497416
+   ],
+   "helm_top": [
+    0.11709174945059075,
+    0.09003885662966098,
+    0.14347724166877834
+   ],
+   "acc": [
+    0.8771735109137995,
+    0.9811320754716981
+   ]
+  }
+ }
+}

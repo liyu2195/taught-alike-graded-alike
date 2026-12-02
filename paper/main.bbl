@@ -1,0 +1,546 @@
+\begin{thebibliography}{80}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bach et~al.(2017)Bach, He, Ratner, and R{\'e}]{bach2017learning}
+Bach, S.~H., He, B., Ratner, A., and R{\'e}, C.
+\newblock Learning the structure of generative models without labeled data.
+\newblock In \emph{International Conference on Machine Learning}, 2017.
+
+\bibitem[Bai et~al.(2022)Bai, Kadavath, Kundu, Askell, Kernion, Jones, Chen,
+  Goldie, Mirhoseini, McKinnon, et~al.]{bai2022constitutional}
+Bai, Y., Kadavath, S., Kundu, S., Askell, A., Kernion, J., Jones, A., Chen, A.,
+  Goldie, A., Mirhoseini, A., McKinnon, C., et~al.
+\newblock Constitutional {AI}: Harmlessness from {AI} feedback.
+\newblock \emph{arXiv preprint arXiv:2212.08073}, 2022.
+
+\bibitem[Bartlett et~al.(2006)Bartlett, Jordan, and
+  McAuliffe]{bartlett2006convexity}
+Bartlett, P.~L., Jordan, M.~I., and McAuliffe, J.~D.
+\newblock Convexity, classification, and risk bounds.
+\newblock \emph{Journal of the American Statistical Association}, 101\penalty0
+  (473):\penalty0 138--156, 2006.
+
+\bibitem[Begg \& Greenes(1983)Begg and Greenes]{begg1983assessment}
+Begg, C.~B. and Greenes, R.~A.
+\newblock Assessment of diagnostic tests when disease verification is subject
+  to selection bias.
+\newblock \emph{Biometrics}, 39\penalty0 (1):\penalty0 207--215, 1983.
+
+\bibitem[Bommasani et~al.(2022)Bommasani, Creel, Kumar, Jurafsky, and
+  Liang]{bommasani2022picking}
+Bommasani, R., Creel, K.~A., Kumar, A., Jurafsky, D., and Liang, P.
+\newblock Picking on the same person: Does algorithmic monoculture lead to
+  outcome homogenization?
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2022.
+
+\bibitem[Borkan et~al.(2019)Borkan, Dixon, Sorensen, Thain, and
+  Vasserman]{borkan2019nuanced}
+Borkan, D., Dixon, L., Sorensen, J., Thain, N., and Vasserman, L.
+\newblock Nuanced metrics for measuring unintended bias with real data for text
+  classification.
+\newblock In \emph{Companion Proceedings of the World Wide Web Conference},
+  2019.
+
+\bibitem[Breiman(2001)]{breiman2001random}
+Breiman, L.
+\newblock Random forests.
+\newblock \emph{Machine Learning}, 45\penalty0 (1):\penalty0 5--32, 2001.
+
+\bibitem[Brodley \& Friedl(1999)Brodley and Friedl]{brodley1999identifying}
+Brodley, C.~E. and Friedl, M.~A.
+\newblock Identifying mislabeled training data.
+\newblock \emph{Journal of Artificial Intelligence Research}, 11:\penalty0
+  131--167, 1999.
+
+\bibitem[Burns et~al.(2024)Burns, Izmailov, Kirchner, Baker, Gao,
+  Aschenbrenner, Chen, Ecoffet, Joglekar, Leike, Sutskever, and
+  Wu]{burns2024weak}
+Burns, C., Izmailov, P., Kirchner, J.~H., Baker, B., Gao, L., Aschenbrenner,
+  L., Chen, Y., Ecoffet, A., Joglekar, M., Leike, J., Sutskever, I., and Wu, J.
+\newblock Weak-to-strong generalization: Eliciting strong capabilities with
+  weak supervision.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine
+  Learning}, volume 235 of \emph{Proceedings of Machine Learning Research},
+  pp.\  4971--5012, 2024.
+
+\bibitem[Chiang et~al.(2024)Chiang, Zheng, Sheng, Angelopoulos, Li, Li, Zhu,
+  Zhang, Jordan, Gonzalez, and Stoica]{chiang2024chatbot}
+Chiang, W.-L., Zheng, L., Sheng, Y., Angelopoulos, A.~N., Li, T., Li, D., Zhu,
+  B., Zhang, H., Jordan, M.~I., Gonzalez, J.~E., and Stoica, I.
+\newblock Chatbot arena: An open platform for evaluating {LLM}s by human
+  preference.
+\newblock In \emph{International Conference on Machine Learning}, 2024.
+
+\bibitem[Clemen \& Winkler(1985)Clemen and Winkler]{clemen1985limits}
+Clemen, R.~T. and Winkler, R.~L.
+\newblock Limits for the precision and value of information from dependent
+  sources.
+\newblock \emph{Operations Research}, 33\penalty0 (2):\penalty0 427--442, 1985.
+
+\bibitem[Cloud et~al.(2025)Cloud, Le, Chua, Betley, Sztyber-Betley, Hilton,
+  Marks, and Evans]{cloud2025subliminal}
+Cloud, A., Le, M., Chua, J., Betley, J., Sztyber-Betley, A., Hilton, J., Marks,
+  S., and Evans, O.
+\newblock Subliminal learning: Language models transmit behavioral traits via
+  hidden signals in data.
+\newblock \emph{arXiv preprint arXiv:2507.14805}, 2025.
+
+\bibitem[Coste et~al.(2024)Coste, Anwar, Kirk, and Krueger]{coste2024reward}
+Coste, T., Anwar, U., Kirk, R., and Krueger, D.
+\newblock Reward model ensembles help mitigate overoptimization.
+\newblock In \emph{International Conference on Learning Representations}, 2024.
+
+\bibitem[Cui et~al.(2023)Cui, Yuan, Ding, Yao, Zhu, Ni, Xie, Liu, and
+  Sun]{cui2023ultrafeedback}
+Cui, G., Yuan, L., Ding, N., Yao, G., Zhu, W., Ni, Y., Xie, G., Liu, Z., and
+  Sun, M.
+\newblock {UltraFeedback}: Boosting language models with high-quality feedback.
+\newblock \emph{arXiv preprint arXiv:2310.01377}, 2023.
+
+\bibitem[Dawid \& Skene(1979)Dawid and Skene]{dawid1979maximum}
+Dawid, A.~P. and Skene, A.~M.
+\newblock Maximum likelihood estimation of observer error-rates using the {EM}
+  algorithm.
+\newblock \emph{Journal of the Royal Statistical Society: Series C},
+  28\penalty0 (1):\penalty0 20--28, 1979.
+
+\bibitem[Dietrich \& Spiekermann(2013)Dietrich and
+  Spiekermann]{dietrich2013epistemic}
+Dietrich, F. and Spiekermann, K.
+\newblock Epistemic democracy with defensible premises.
+\newblock \emph{Economics and Philosophy}, 29\penalty0 (1):\penalty0 87--120,
+  2013.
+
+\bibitem[Dorner et~al.(2025)Dorner, Nastl, and Hardt]{dorner2025limits}
+Dorner, F.~E., Nastl, V.~Y., and Hardt, M.
+\newblock Limits to scalable evaluation at the frontier: {LLM} as judge won't
+  beat twice the data.
+\newblock In \emph{International Conference on Learning Representations}, 2025.
+
+\bibitem[Dubois et~al.(2024)Dubois, Galambosi, Liang, and
+  Hashimoto]{dubois2024length}
+Dubois, Y., Galambosi, B., Liang, P., and Hashimoto, T.~B.
+\newblock Length-controlled {AlpacaEval}: A simple way to debias automatic
+  evaluators.
+\newblock \emph{arXiv preprint arXiv:2404.04475}, 2024.
+
+\bibitem[Eisenstein et~al.(2024)Eisenstein, Nagpal, Agarwal, Beirami, D'Amour,
+  Dvijotham, Fisch, Heller, Pfohl, Ramachandran, Shaw, and
+  Berant]{eisenstein2024helping}
+Eisenstein, J., Nagpal, C., Agarwal, A., Beirami, A., D'Amour, A., Dvijotham,
+  D., Fisch, A., Heller, K., Pfohl, S., Ramachandran, D., Shaw, P., and Berant,
+  J.
+\newblock Helping or herding? {R}eward model ensembles mitigate but do not
+  eliminate reward hacking.
+\newblock In \emph{Conference on Language Modeling}, 2024.
+
+\bibitem[Feuer et~al.(2025)Feuer, Goldblum, Datta, Nambiar, Besaleli, Dooley,
+  Cembalest, and Dickerson]{feuer2025style}
+Feuer, B., Goldblum, M., Datta, T., Nambiar, S., Besaleli, R., Dooley, S.,
+  Cembalest, M., and Dickerson, J.~P.
+\newblock Style outweighs substance: Failure modes of {LLM} judges in alignment
+  benchmarking.
+\newblock In \emph{International Conference on Learning Representations}, 2025.
+
+\bibitem[Frick et~al.(2025)Frick, Li, Chen, Chiang, Angelopoulos, Jiao, Zhu,
+  Gonzalez, and Stoica]{frick2025evaluate}
+Frick, E., Li, T., Chen, C., Chiang, W.-L., Angelopoulos, A.~N., Jiao, J., Zhu,
+  B., Gonzalez, J.~E., and Stoica, I.
+\newblock How to evaluate reward models for {RLHF}.
+\newblock In \emph{International Conference on Learning Representations}, 2025.
+
+\bibitem[Gart \& Buck(1966)Gart and Buck]{gart1966comparison}
+Gart, J.~J. and Buck, A.~A.
+\newblock Comparison of a screening test and a reference test in epidemiologic
+  studies. {II}. {A} probabilistic model for the comparison of diagnostic
+  tests.
+\newblock \emph{American Journal of Epidemiology}, 83\penalty0 (3):\penalty0
+  593--602, 1966.
+
+\bibitem[Geirhos et~al.(2020)Geirhos, Meding, and Wichmann]{geirhos2020beyond}
+Geirhos, R., Meding, K., and Wichmann, F.~A.
+\newblock Beyond accuracy: Quantifying trial-by-trial behaviour of {CNN}s and
+  humans by measuring error consistency.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2020.
+
+\bibitem[Gema et~al.(2025)Gema, Leang, Hong, Devoto, Mancino, Saxena, He, Zhao,
+  Du, Madani, Barale, McHardy, Harris, Kaddour, van Krieken, and
+  Minervini]{gema2025mmlu}
+Gema, A.~P., Leang, J. O.~J., Hong, G., Devoto, A., Mancino, A. C.~M., Saxena,
+  R., He, X., Zhao, Y., Du, X., Madani, M. R.~G., Barale, C., McHardy, R.,
+  Harris, J., Kaddour, J., van Krieken, E., and Minervini, P.
+\newblock Are we done with {MMLU}?
+\newblock In \emph{Proceedings of NAACL}, 2025.
+
+\bibitem[Goel et~al.(2025)Goel, Struber, Auzina, Chandra, Kumaraguru, Kiela,
+  Prabhu, Bethge, and Geiping]{goel2025great}
+Goel, S., Struber, J., Auzina, I.~A., Chandra, K.~K., Kumaraguru, P., Kiela,
+  D., Prabhu, A., Bethge, M., and Geiping, J.
+\newblock Great models think alike and this undermines {AI} oversight.
+\newblock In \emph{International Conference on Machine Learning}, 2025.
+
+\bibitem[Gontijo-Lopes et~al.(2022)Gontijo-Lopes, Dauphin, and
+  Cubuk]{gontijo2022no}
+Gontijo-Lopes, R., Dauphin, Y., and Cubuk, E.~D.
+\newblock No one representation to rule them all: Overlapping features of
+  training methods.
+\newblock In \emph{International Conference on Learning Representations}, 2022.
+
+\bibitem[Hadgu(1996)]{hadgu1996discrepancy}
+Hadgu, A.
+\newblock The discrepancy in discrepant analysis.
+\newblock \emph{The Lancet}, 348\penalty0 (9027):\penalty0 592--593, 1996.
+
+\bibitem[Hendrycks et~al.(2021)Hendrycks, Burns, Basart, Zou, Mazeika, Song,
+  and Steinhardt]{hendrycks2021measuring}
+Hendrycks, D., Burns, C., Basart, S., Zou, A., Mazeika, M., Song, D., and
+  Steinhardt, J.
+\newblock Measuring massive multitask language understanding.
+\newblock In \emph{International Conference on Learning Representations}, 2021.
+
+\bibitem[Hogarth(1978)]{hogarth1978note}
+Hogarth, R.~M.
+\newblock A note on aggregating opinions.
+\newblock \emph{Organizational Behavior and Human Performance}, 21\penalty0
+  (1):\penalty0 40--46, 1978.
+
+\bibitem[Hossain et~al.(2026)Hossain, Yousefi, and Lim]{hossain2026agreement}
+Hossain, E., Yousefi, N., and Lim, S.-N.
+\newblock Agreement overstates evidence: Error dependence in {LLM} judge
+  consensus.
+\newblock \emph{arXiv preprint arXiv:2609.22512}, 2026.
+
+\bibitem[Hui \& Walter(1980)Hui and Walter]{hui1980estimating}
+Hui, S.~L. and Walter, S.~D.
+\newblock Estimating the error rates of diagnostic tests.
+\newblock \emph{Biometrics}, 36\penalty0 (1):\penalty0 167--171, 1980.
+
+\bibitem[Jaffe et~al.(2016)Jaffe, Fetaya, Nadler, Jiang, and
+  Kluger]{jaffe2016unsupervised}
+Jaffe, A., Fetaya, E., Nadler, B., Jiang, T., and Kluger, Y.
+\newblock Unsupervised ensemble learning with dependent classifiers.
+\newblock In \emph{International Conference on Artificial Intelligence and
+  Statistics}, 2016.
+
+\bibitem[Joshi et~al.(2017)Joshi, Choi, Weld, and
+  Zettlemoyer]{joshi2017triviaqa}
+Joshi, M., Choi, E., Weld, D.~S., and Zettlemoyer, L.
+\newblock {TriviaQA}: A large scale distantly supervised challenge dataset for
+  reading comprehension.
+\newblock In \emph{Proceedings of ACL}, 2017.
+
+\bibitem[Kim et~al.(2025)Kim, Garg, Peng, and Garg]{kim2025correlated}
+Kim, E., Garg, A., Peng, K., and Garg, N.
+\newblock Correlated errors in large language models.
+\newblock In \emph{International Conference on Machine Learning}, 2025.
+
+\bibitem[Kim et~al.(2024)Kim, Shin, Cho, Jang, Longpre, Lee, Yun, Shin, Kim,
+  Thorne, and Seo]{kim2024prometheus}
+Kim, S., Shin, J., Cho, Y., Jang, J., Longpre, S., Lee, H., Yun, S., Shin, S.,
+  Kim, S., Thorne, J., and Seo, M.
+\newblock Prometheus: Inducing fine-grained evaluation capability in language
+  models.
+\newblock In \emph{International Conference on Learning Representations}, 2024.
+
+\bibitem[Kish(1965)]{kish1965survey}
+Kish, L.
+\newblock \emph{Survey Sampling}.
+\newblock Wiley, 1965.
+
+\bibitem[Kleinberg \& Raghavan(2021)Kleinberg and
+  Raghavan]{kleinberg2021algorithmic}
+Kleinberg, J. and Raghavan, M.
+\newblock Algorithmic monoculture and social welfare.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 118\penalty0
+  (22), 2021.
+
+\bibitem[Kohli(2026)]{kohli2026nine}
+Kohli, G.
+\newblock Nine judges, two effective votes: Correlated errors undermine {LLM}
+  evaluation panels.
+\newblock \emph{arXiv preprint arXiv:2605.29800}, 2026.
+
+\bibitem[Kwiatkowski et~al.(2019)Kwiatkowski, Palomaki, Redfield, Collins,
+  Parikh, Alberti, Epstein, Polosukhin, Devlin, Lee,
+  et~al.]{kwiatkowski2019natural}
+Kwiatkowski, T., Palomaki, J., Redfield, O., Collins, M., Parikh, A., Alberti,
+  C., Epstein, D., Polosukhin, I., Devlin, J., Lee, K., et~al.
+\newblock Natural questions: A benchmark for question answering research.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  7:\penalty0 453--466, 2019.
+
+\bibitem[Ladha(1992)]{ladha1992condorcet}
+Ladha, K.~K.
+\newblock The {C}ondorcet jury theorem, free speech, and correlated votes.
+\newblock \emph{American Journal of Political Science}, 36\penalty0
+  (3):\penalty0 617--634, 1992.
+
+\bibitem[Lambert et~al.(2024{\natexlab{a}})Lambert, Morrison, Pyatkin, Huang,
+  Ivison, Brahman, Miranda, Liu, Dziri, Lyu, et~al.]{lambert2024tulu3}
+Lambert, N., Morrison, J., Pyatkin, V., Huang, S., Ivison, H., Brahman, F.,
+  Miranda, L. J.~V., Liu, A., Dziri, N., Lyu, S., et~al.
+\newblock {T}{\"u}lu 3: Pushing frontiers in open language model post-training.
+\newblock \emph{arXiv preprint arXiv:2411.15124}, 2024{\natexlab{a}}.
+
+\bibitem[Lambert et~al.(2024{\natexlab{b}})Lambert, Pyatkin, Morrison, Miranda,
+  Lin, Chandu, Dziri, Kumar, Zick, Choi, Smith, and
+  Hajishirzi]{lambert2024rewardbench}
+Lambert, N., Pyatkin, V., Morrison, J., Miranda, L., Lin, B.~Y., Chandu, K.,
+  Dziri, N., Kumar, S., Zick, T., Choi, Y., Smith, N.~A., and Hajishirzi, H.
+\newblock {RewardBench}: Evaluating reward models for language modeling.
+\newblock \emph{arXiv preprint arXiv:2403.13787}, 2024{\natexlab{b}}.
+
+\bibitem[Lee et~al.(2024)Lee, Phatale, Mansoor, Mesnard, Ferret, Lu, Bishop,
+  Hall, Carbune, Rastogi, and Prakash]{lee2024rlaif}
+Lee, H., Phatale, S., Mansoor, H., Mesnard, T., Ferret, J., Lu, K., Bishop, C.,
+  Hall, E., Carbune, V., Rastogi, A., and Prakash, S.
+\newblock {RLAIF} vs. {RLHF}: Scaling reinforcement learning from human
+  feedback with {AI} feedback.
+\newblock In \emph{International Conference on Machine Learning}, 2024.
+
+\bibitem[Li et~al.(2025)Li, Sun, Huang, Zhong, Jiang, Han, Zhang, Wang, and
+  Liu]{li2025preference}
+Li, D., Sun, R., Huang, Y., Zhong, M., Jiang, B., Han, J., Zhang, X., Wang, W.,
+  and Liu, H.
+\newblock Preference leakage: A contamination problem in {LLM}-as-a-judge.
+\newblock \emph{arXiv preprint arXiv:2502.01534}, 2025.
+
+\bibitem[Li et~al.(2024)Li, Chiang, Frick, Dunlap, Wu, Zhu, Gonzalez, and
+  Stoica]{li2024crowdsourced}
+Li, T., Chiang, W.-L., Frick, E., Dunlap, L., Wu, T., Zhu, B., Gonzalez, J.~E.,
+  and Stoica, I.
+\newblock From crowdsourced data to high-quality benchmarks: {Arena-Hard} and
+  {BenchBuilder} pipeline.
+\newblock \emph{arXiv preprint arXiv:2406.11939}, 2024.
+
+\bibitem[Liang et~al.(2023)Liang, Bommasani, Lee, Tsipras, Soylu, Yasunaga,
+  Zhang, Narayanan, Wu, Kumar, et~al.]{liang2023holistic}
+Liang, P., Bommasani, R., Lee, T., Tsipras, D., Soylu, D., Yasunaga, M., Zhang,
+  Y., Narayanan, D., Wu, Y., Kumar, A., et~al.
+\newblock Holistic evaluation of language models.
+\newblock \emph{Transactions on Machine Learning Research}, 2023.
+
+\bibitem[Liu et~al.(2024)Liu, Zeng, Liu, Yan, He, Wang, Yan, Liu, and
+  Zhou]{liu2024skywork}
+Liu, C.~Y., Zeng, L., Liu, J., Yan, R., He, J., Wang, C., Yan, S., Liu, Y., and
+  Zhou, Y.
+\newblock Skywork-reward: Bag of tricks for reward modeling in {LLM}s.
+\newblock \emph{arXiv preprint arXiv:2410.18451}, 2024.
+
+\bibitem[Lukasik et~al.(2022)Lukasik, Bhojanapalli, Menon, and
+  Kumar]{lukasik2022teacher}
+Lukasik, M., Bhojanapalli, S., Menon, A.~K., and Kumar, S.
+\newblock Teacher's pet: Understanding and mitigating biases in distillation.
+\newblock \emph{Transactions on Machine Learning Research}, 2022.
+
+\bibitem[Malik et~al.(2026)Malik, Pyatkin, Land, Morrison, Smith, Hajishirzi,
+  and Lambert]{malik2026rewardbench2}
+Malik, S., Pyatkin, V., Land, S., Morrison, J., Smith, N.~A., Hajishirzi, H.,
+  and Lambert, N.
+\newblock {RewardBench} 2: Advancing reward model evaluation.
+\newblock In \emph{International Conference on Learning Representations}, 2026.
+
+\bibitem[Mallen et~al.(2023)Mallen, Asai, Zhong, Das, Khashabi, and
+  Hajishirzi]{mallen2023trust}
+Mallen, A., Asai, A., Zhong, V., Das, R., Khashabi, D., and Hajishirzi, H.
+\newblock When not to trust language models: Investigating effectiveness of
+  parametric and non-parametric memories.
+\newblock In \emph{Proceedings of ACL}, 2023.
+
+\bibitem[Mania et~al.(2019)Mania, Miller, Schmidt, Hardt, and
+  Recht]{mania2019model}
+Mania, H., Miller, J., Schmidt, L., Hardt, M., and Recht, B.
+\newblock Model similarity mitigates test set overuse.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2019.
+
+\bibitem[Nahum et~al.(2025)Nahum, Calderon, Keller, Szpektor, and
+  Reichart]{nahum2025llms}
+Nahum, O., Calderon, N., Keller, O., Szpektor, I., and Reichart, R.
+\newblock Are {LLM}s better than reported? detecting label errors and
+  mitigating their effect on model performance.
+\newblock In \emph{Proceedings of the 2025 Conference on Empirical Methods in
+  Natural Language Processing}, 2025.
+
+\bibitem[Natarajan et~al.(2013)Natarajan, Dhillon, Ravikumar, and
+  Tewari]{natarajan2013learning}
+Natarajan, N., Dhillon, I.~S., Ravikumar, P.~K., and Tewari, A.
+\newblock Learning with noisy labels.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2013.
+
+\bibitem[Northcutt et~al.(2021{\natexlab{a}})Northcutt, Athalye, and
+  Mueller]{northcutt2021pervasive}
+Northcutt, C.~G., Athalye, A., and Mueller, J.
+\newblock Pervasive label errors in test sets destabilize machine learning
+  benchmarks.
+\newblock In \emph{Advances in Neural Information Processing Systems, Datasets
+  and Benchmarks Track}, 2021{\natexlab{a}}.
+
+\bibitem[Northcutt et~al.(2021{\natexlab{b}})Northcutt, Jiang, and
+  Chuang]{northcutt2021confident}
+Northcutt, C.~G., Jiang, L., and Chuang, I.~L.
+\newblock Confident learning: Estimating uncertainty in dataset labels.
+\newblock \emph{Journal of Artificial Intelligence Research}, 70:\penalty0
+  1373--1411, 2021{\natexlab{b}}.
+
+\bibitem[Panickssery et~al.(2024)Panickssery, Bowman, and
+  Feng]{panickssery2024llm}
+Panickssery, A., Bowman, S.~R., and Feng, S.
+\newblock {LLM} evaluators recognize and favor their own generations.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2024.
+
+\bibitem[Parisi et~al.(2014)Parisi, Strino, Nadler, and
+  Kluger]{parisi2014ranking}
+Parisi, F., Strino, F., Nadler, B., and Kluger, Y.
+\newblock Ranking and combining multiple predictors without labeled data.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 111\penalty0
+  (4):\penalty0 1253--1258, 2014.
+
+\bibitem[Ratner et~al.(2017)Ratner, Bach, Ehrenberg, Fries, Wu, and
+  R{\'e}]{ratner2017snorkel}
+Ratner, A., Bach, S.~H., Ehrenberg, H., Fries, J., Wu, S., and R{\'e}, C.
+\newblock Snorkel: Rapid training data creation with weak supervision.
+\newblock \emph{Proceedings of the VLDB Endowment}, 11\penalty0 (3):\penalty0
+  269--282, 2017.
+
+\bibitem[Rogan \& Gladen(1978)Rogan and Gladen]{rogan1978estimating}
+Rogan, W.~J. and Gladen, B.
+\newblock Estimating prevalence from the results of a screening test.
+\newblock \emph{American Journal of Epidemiology}, 107\penalty0 (1):\penalty0
+  71--76, 1978.
+
+\bibitem[Rolnick et~al.(2017)Rolnick, Veit, Belongie, and
+  Shavit]{rolnick2017deep}
+Rolnick, D., Veit, A., Belongie, S., and Shavit, N.
+\newblock Deep learning is robust to massive label noise.
+\newblock \emph{arXiv preprint arXiv:1705.10694}, 2017.
+
+\bibitem[Shankar et~al.(2020)Shankar, Roelofs, Mania, Fang, Recht, and
+  Schmidt]{shankar2020evaluating}
+Shankar, V., Roelofs, R., Mania, H., Fang, A., Recht, B., and Schmidt, L.
+\newblock Evaluating machine accuracy on {I}mage{N}et.
+\newblock In \emph{International Conference on Machine Learning}, 2020.
+
+\bibitem[Sharma et~al.(2024)Sharma, Keh, Mitchell, Finn, Arora, and
+  Kollar]{sharma2024critical}
+Sharma, A., Keh, S., Mitchell, E., Finn, C., Arora, K., and Kollar, T.
+\newblock A critical evaluation of {AI} feedback for aligning large language
+  models.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2024.
+
+\bibitem[Singhal et~al.(2023)Singhal, Goyal, Xu, and Durrett]{singhal2023long}
+Singhal, P., Goyal, T., Xu, J., and Durrett, G.
+\newblock A long way to go: Investigating length correlations in {RLHF}.
+\newblock \emph{arXiv preprint arXiv:2310.03716}, 2023.
+
+\bibitem[Stanton et~al.(2021)Stanton, Izmailov, Kirichenko, Alemi, and
+  Wilson]{stanton2021does}
+Stanton, S., Izmailov, P., Kirichenko, P., Alemi, A.~A., and Wilson, A.~G.
+\newblock Does knowledge distillation really work?
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2021.
+
+\bibitem[Torrance-Rynard \& Walter(1997)Torrance-Rynard and
+  Walter]{torrance1997effects}
+Torrance-Rynard, V.~L. and Walter, S.~D.
+\newblock Effects of dependent errors in the assessment of diagnostic test
+  performance.
+\newblock \emph{Statistics in Medicine}, 16\penalty0 (19):\penalty0 2157--2175,
+  1997.
+
+\bibitem[Tumer \& Ghosh(1996)Tumer and Ghosh]{tumer1996error}
+Tumer, K. and Ghosh, J.
+\newblock Error correlation and error reduction in ensemble classifiers.
+\newblock \emph{Connection Science}, 8\penalty0 (3-4):\penalty0 385--404, 1996.
+
+\bibitem[Vacek(1985)]{vacek1985effect}
+Vacek, P.~M.
+\newblock The effect of conditional dependence on the evaluation of diagnostic
+  tests.
+\newblock \emph{Biometrics}, 41\penalty0 (4):\penalty0 959--968, 1985.
+
+\bibitem[Valenstein(1990)]{valenstein1990evaluating}
+Valenstein, P.~N.
+\newblock Evaluating diagnostic tests with imperfect standards.
+\newblock \emph{American Journal of Clinical Pathology}, 93\penalty0
+  (2):\penalty0 252--258, 1990.
+
+\bibitem[Vasudevan et~al.(2022)Vasudevan, Caine, Gontijo-Lopes, Fridovich-Keil,
+  and Roelofs]{vasudevan2022does}
+Vasudevan, V., Caine, B., Gontijo-Lopes, R., Fridovich-Keil, S., and Roelofs,
+  R.
+\newblock When does dough become a bagel? analyzing the remaining mistakes on
+  {I}mage{N}et.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2022.
+
+\bibitem[Vendrow et~al.(2025)Vendrow, Vendrow, Beery, and
+  Madry]{vendrow2025large}
+Vendrow, J., Vendrow, E., Beery, S., and Madry, A.
+\newblock Do large language model benchmarks test reliability?
+\newblock \emph{arXiv preprint arXiv:2502.03461}, 2025.
+
+\bibitem[Verga et~al.(2024)Verga, Hofstatter, Althammer, Su, Piktus,
+  Arkhangorodsky, Xu, White, and Lewis]{verga2024replacing}
+Verga, P., Hofstatter, S., Althammer, S., Su, Y., Piktus, A., Arkhangorodsky,
+  A., Xu, M., White, N., and Lewis, P.
+\newblock Replacing judges with juries: Evaluating {LLM} generations with a
+  panel of diverse models.
+\newblock \emph{arXiv preprint arXiv:2404.18796}, 2024.
+
+\bibitem[Wang et~al.(2024)Wang, Li, Chen, Cai, Zhu, Lin, Cao, Kong, Liu, Liu,
+  and Sui]{wang2024large}
+Wang, P., Li, L., Chen, L., Cai, Z., Zhu, D., Lin, B., Cao, Y., Kong, L., Liu,
+  Q., Liu, T., and Sui, Z.
+\newblock Large language models are not fair evaluators.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, 2024.
+
+\bibitem[Wataoka et~al.(2024)Wataoka, Takahashi, and Ri]{wataoka2024self}
+Wataoka, K., Takahashi, T., and Ri, R.
+\newblock Self-preference bias in {LLM}-as-a-judge.
+\newblock \emph{arXiv preprint arXiv:2410.21819}, 2024.
+
+\bibitem[Wulczyn et~al.(2017)Wulczyn, Thain, and Dixon]{wulczyn2017ex}
+Wulczyn, E., Thain, N., and Dixon, L.
+\newblock Ex machina: Personal attacks seen at scale.
+\newblock In \emph{Proceedings of the World Wide Web Conference}, 2017.
+
+\bibitem[Yax et~al.(2025)Yax, Oudeyer, and Palminteri]{yax2025phylolm}
+Yax, N., Oudeyer, P.-Y., and Palminteri, S.
+\newblock {PhyloLM}: Inferring the phylogeny of large language models and
+  predicting their performances in benchmarks.
+\newblock In \emph{International Conference on Learning Representations}, 2025.
+
+\bibitem[Yuan et~al.(2024)Yuan, Pang, Cho, Li, Sukhbaatar, Xu, and
+  Weston]{yuan2024self}
+Yuan, W., Pang, R.~Y., Cho, K., Li, X., Sukhbaatar, S., Xu, J., and Weston, J.
+\newblock Self-rewarding language models.
+\newblock In \emph{International Conference on Machine Learning}, 2024.
+
+\bibitem[Yue \& Vance(2026)Yue and Vance]{yue2026blind}
+Yue, L. and Vance, E.~A.
+\newblock Blind spots travel, knowledge stays home: What {RL} inherits from an
+  {LLM} judge.
+\newblock \emph{arXiv preprint arXiv:2611.25191}, 2026.
+
+\bibitem[Zhao et~al.(2026)Zhao, Shin, Huang, Namburi, and Sala]{zhao2026care}
+Zhao, J., Shin, C., Huang, T.-H., Namburi, S. S.~S., and Sala, F.
+\newblock {CARE}: Confounder-aware aggregation for reliable {LLM} evaluation.
+\newblock In \emph{International Conference on Machine Learning}, 2026.
+
+\bibitem[Zheng et~al.(2023)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li,
+  Li, Xing, Zhang, Gonzalez, and Stoica]{zheng2023judging}
+Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., Wu, Z., Zhuang, Y., Lin, Z.,
+  Li, Z., Li, D., Xing, E.~P., Zhang, H., Gonzalez, J.~E., and Stoica, I.
+\newblock Judging {LLM}-as-a-judge with {MT}-bench and chatbot arena.
+\newblock In \emph{Advances in Neural Information Processing Systems, Datasets
+  and Benchmarks Track}, 2023.
+
+\bibitem[Zhu et~al.(2023)Zhu, Wang, and Wang]{zhu2023judgelm}
+Zhu, L., Wang, X., and Wang, X.
+\newblock {JudgeLM}: Fine-tuned large language models are scalable judges.
+\newblock \emph{arXiv preprint arXiv:2310.17631}, 2023.
+
+\end{thebibliography}

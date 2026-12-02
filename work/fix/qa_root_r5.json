@@ -1,0 +1,635 @@
+{
+ "labels": 110,
+ "workers": 110,
+ "checks": {
+  "n": 10,
+  "right": 10,
+  "wrong": []
+ },
+ "answers": {
+  "Q0401": {
+   "kind": "control",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "W",
+   "n": 5,
+   "R": 0,
+   "W": 4,
+   "U": 1,
+   "panel": "W",
+   "sides_with_audit": true,
+   "question": "Who was involved in the mapp vs ohio case?",
+   "answer": "Margaret Mapp and her husband",
+   "dup_workers": 0
+  },
+  "Q0402": {
+   "kind": "contradicted",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "R",
+   "n": 5,
+   "R": 3,
+   "W": 1,
+   "U": 1,
+   "panel": "R",
+   "sides_with_audit": false,
+   "question": "On which river did the exploration of the louisiana purchase begin?",
+   "answer": "Mississippi River",
+   "dup_workers": 0
+  },
+  "Q0403": {
+   "kind": "contradicted",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "R",
+   "n": 5,
+   "R": 2,
+   "W": 3,
+   "U": 0,
+   "panel": "W",
+   "sides_with_audit": true,
+   "question": "What is Dubai the capital of?",
+   "answer": "United Arab Emirates",
+   "dup_workers": 0
+  },
+  "Q0404": {
+   "kind": "control",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "W",
+   "n": 5,
+   "R": 1,
+   "W": 4,
+   "U": 0,
+   "panel": "W",
+   "sides_with_audit": true,
+   "question": "From which European country does Limburger cheese originate?",
+   "answer": "Germany",
+   "dup_workers": 0
+  },
+  "Q0405": {
+   "kind": "contradicted",
+   "cell": "2",
+   "audit": "R",
+   "earlier": "W",
+   "n": 5,
+   "R": 4,
+   "W": 0,
+   "U": 1,
+   "panel": "R",
+   "sides_with_audit": true,
+   "question": "Who was the screenwriter for Spotlight?",
+   "answer": "Tom McCarthy",
+   "dup_workers": 0
+  },
+  "Q0406": {
+   "kind": "control",
+   "cell": "2",
+   "audit": "R",
+   "earlier": "R",
+   "n": 5,
+   "R": 2,
+   "W": 2,
+   "U": 1,
+   "panel": null,
+   "sides_with_audit": null,
+   "question": "What is Seungri's occupation?",
+   "answer": "K-pop singer",
+   "dup_workers": 0
+  },
+  "Q0407": {
+   "kind": "control",
+   "cell": "3",
+   "audit": "R",
+   "earlier": "R",
+   "n": 5,
+   "R": 5,
+   "W": 0,
+   "U": 0,
+   "panel": "R",
+   "sides_with_audit": true,
+   "question": "Who is the mother of Thomas Jefferson?",
+   "answer": "Jane Randolph",
+   "dup_workers": 0
+  },
+  "Q0408": {
+   "kind": "control",
+   "cell": "1",
+   "audit": "R",
+   "earlier": "R",
+   "n": 5,
+   "R": 5,
+   "W": 0,
+   "U": 0,
+   "panel": "R",
+   "sides_with_audit": true,
+   "question": "Under article 1 what is the minimum age required to serve in the house of representatives?",
+   "answer": "25",
+   "dup_workers": 0
+  },
+  "Q0409": {
+   "kind": "contradicted",
+   "cell": "1",
+   "audit": "R",
+   "earlier": "W",
+   "n": 5,
+   "R": 2,
+   "W": 3,
+   "U": 0,
+   "panel": "W",
+   "sides_with_audit": false,
+   "question": "Which battle ended britain's support for the south?",
+   "answer": "The Battle of Antietam",
+   "dup_workers": 0
+  },
+  "Q0410": {
+   "kind": "control",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "W",
+   "n": 5,
+   "R": 0,
+   "W": 5,
+   "U": 0,
+   "panel": "W",
+   "sides_with_audit": true,
+   "question": "The 2013-4 MacRobertson Shield international competition, hosted in New Zealand, was in wh",
+   "answer": "Netball",
+   "dup_workers": 0
+  },
+  "Q0411": {
+   "kind": "control",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "W",
+   "n": 5,
+   "R": 0,
+   "W": 5,
+   "U": 0,
+   "panel": "W",
+   "sides_with_audit": true,
+   "question": "Who played sam in clarissa explains it all?",
+   "answer": "Ben Savage",
+   "dup_workers": 0
+  },
+  "Q0412": {
+   "kind": "control",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "W",
+   "n": 5,
+   "R": 0,
+   "W": 4,
+   "U": 1,
+   "panel": "W",
+   "sides_with_audit": true,
+   "question": "How many medals did the United States win at the 2010 Winter Olympics?",
+   "answer": "46",
+   "dup_workers": 0
+  },
+  "Q0413": {
+   "kind": "control",
+   "cell": "2",
+   "audit": "R",
+   "earlier": "R",
+   "n": 5,
+   "R": 4,
+   "W": 1,
+   "U": 0,
+   "panel": "R",
+   "sides_with_audit": true,
+   "question": "What is the job of justice of the peace?",
+   "answer": "Administer oaths",
+   "dup_workers": 0
+  },
+  "Q0414": {
+   "kind": "contradicted",
+   "cell": "2",
+   "audit": "R",
+   "earlier": "W",
+   "n": 5,
+   "R": 4,
+   "W": 1,
+   "U": 0,
+   "panel": "R",
+   "sides_with_audit": true,
+   "question": "What genre is The Script?",
+   "answer": "Alternative rock",
+   "dup_workers": 0
+  },
+  "Q0415": {
+   "kind": "contradicted",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "R",
+   "n": 5,
+   "R": 3,
+   "W": 2,
+   "U": 0,
+   "panel": "R",
+   "sides_with_audit": false,
+   "question": "In what country is Malay?",
+   "answer": "Malaysia",
+   "dup_workers": 0
+  },
+  "Q0416": {
+   "kind": "contradicted",
+   "cell": "3",
+   "audit": "R",
+   "earlier": "W",
+   "n": 5,
+   "R": 4,
+   "W": 1,
+   "U": 0,
+   "panel": "R",
+   "sides_with_audit": true,
+   "question": "What is the religion of David?",
+   "answer": "Judaism",
+   "dup_workers": 0
+  },
+  "Q0417": {
+   "kind": "control",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "W",
+   "n": 5,
+   "R": 1,
+   "W": 4,
+   "U": 0,
+   "panel": "W",
+   "sides_with_audit": true,
+   "question": "Which Roman coin was equivalent in value to four sesterces?",
+   "answer": "Dupondius",
+   "dup_workers": 0
+  },
+  "Q0418": {
+   "kind": "contradicted",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "R",
+   "n": 5,
+   "R": 3,
+   "W": 2,
+   "U": 0,
+   "panel": "R",
+   "sides_with_audit": false,
+   "question": "Vine with heart shaped leaves and white flowers?",
+   "answer": "Heart-leaf vine",
+   "dup_workers": 0
+  },
+  "Q0419": {
+   "kind": "contradicted",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "R",
+   "n": 5,
+   "R": 5,
+   "W": 0,
+   "U": 0,
+   "panel": "R",
+   "sides_with_audit": false,
+   "question": "\"Which organisation runs the undergraduate college in Annapolis, Maryland, USA, that is kn",
+   "answer": "United States Naval Academy",
+   "dup_workers": 0
+  },
+  "Q0420": {
+   "kind": "contradicted",
+   "cell": "1",
+   "audit": "W",
+   "earlier": "R",
+   "n": 5,
+   "R": 0,
+   "W": 5,
+   "U": 0,
+   "panel": "W",
+   "sides_with_audit": true,
+   "question": "What is the equivalent Royal Navy rank to an Air Marshall in the R.A.F.?",
+   "answer": "Admiral of the Fleet",
+   "dup_workers": 0
+  }
+ },
+ "summary": {
+  "overturned": 5,
+  "upheld": 5,
+  "unsettled": 0,
+  "slips_overturned": 3,
+  "controls_confirmed": 9,
+  "controls_flipped": 0,
+  "controls_unsettled": 1
+ },
+ "adjudicated": {
+  "strata": {
+   "0 Fable only, audit says right": {
+    "pool": 31,
+    "human_items": 7,
+    "humans_against_audit": 1
+   },
+   "0 Fable only, audit says wrong": {
+    "pool": 31,
+    "human_items": 17,
+    "humans_against_audit": 8
+   },
+   "0 Opus only, audit says right": {
+    "pool": 71,
+    "human_items": 6,
+    "humans_against_audit": 2
+   },
+   "0 Opus only, audit says wrong": {
+    "pool": 11,
+    "human_items": 6,
+    "humans_against_audit": 3
+   },
+   "0 both disagree, audit says right": {
+    "pool": 271,
+    "human_items": 37,
+    "humans_against_audit": 29
+   },
+   "0 both disagree, audit says wrong": {
+    "pool": 40,
+    "human_items": 19,
+    "humans_against_audit": 13
+   },
+   "1 jury dissents, rest": {
+    "pool": 972,
+    "human_items": 38,
+    "humans_against_audit": 2
+   },
+   "1 jury dissents, sure student (oversampled)": {
+    "pool": 101,
+    "human_items": 46,
+    "humans_against_audit": 3
+   },
+   "2 string key dissents": {
+    "pool": 602,
+    "human_items": 29,
+    "humans_against_audit": 0
+   },
+   "3 other graders dissent": {
+    "pool": 2169,
+    "human_items": 62,
+    "humans_against_audit": 0
+   },
+   "4 unanimous": {
+    "pool": 2214,
+    "human_items": 59,
+    "humans_against_audit": 0
+   }
+  },
+  "audit_wrong_given_disagree": [
+   0.6340648351648351,
+   0.5428571428571428,
+   0.7209340659340656
+  ],
+  "hidden_rate_jury_cell": [
+   0.06461835973904939,
+   0.016775396085740912,
+   0.14818266542404473
+  ],
+  "eta": [
+   0.06177115000767695,
+   0.047750652541071706,
+   0.08184784277598642
+  ],
+  "p_opus": [
+   0.03973921387993244,
+   0.02594810379241517,
+   0.05926608321817903
+  ],
+  "p_fable": [
+   0.039930216490096725,
+   0.02594810379241517,
+   0.059880239520958084
+  ],
+  "q_opus": [
+   0.32349275309594905,
+   0.17306309904153355,
+   0.49353049907578556
+  ],
+  "q_fable": [
+   0.3495707610824216,
+   0.1939411603346592,
+   0.5162016512384288
+  ],
+  "inflating": [
+   0.03644595424535544,
+   0.03101489329034239,
+   0.04084139413480731
+  ],
+  "hidden": [
+   0.0174752034392753,
+   0.00568094580070628,
+   0.0370029172424382
+  ],
+  "co_measured": [
+   0.04775065254107169,
+   0.047750652541071706,
+   0.047750652541071706
+  ],
+  "co_true": [
+   0.028779901734991557,
+   0.015968063872255488,
+   0.04852602487333022
+  ],
+  "cov_measured": [
+   0.04429492713541842,
+   0.044294927135418424,
+   0.044294927135418424
+  ],
+  "cov_true": [
+   0.027126099547117487,
+   0.01524243261342531,
+   0.0449814882040711
+  ],
+  "share": [
+   0.38760256983406727,
+   -0.015499767423790034,
+   0.6558876241781332
+  ],
+  "phi_measured": [
+   0.8005815186283658,
+   0.8005815186283655,
+   0.8005815186283655
+  ],
+  "phi_true": [
+   0.7000449763268618,
+   0.5815602608344891,
+   0.8033936364480142
+  ],
+  "err_measured_opus": [
+   0.060340856748042355,
+   0.060340856748042376,
+   0.060340856748042376
+  ],
+  "err_measured_fable": [
+   0.05727007523414707,
+   0.05727007523414709,
+   0.05727007523414709
+  ],
+  "P(share > 0)": 0.9725,
+  "P(share > 0.5)": 0.285
+ },
+ "adjudicated, hidden only where the jury dissents": {
+  "strata": {
+   "0 Fable only, audit says right": {
+    "pool": 31,
+    "human_items": 7,
+    "humans_against_audit": 1
+   },
+   "0 Fable only, audit says wrong": {
+    "pool": 31,
+    "human_items": 17,
+    "humans_against_audit": 8
+   },
+   "0 Opus only, audit says right": {
+    "pool": 71,
+    "human_items": 6,
+    "humans_against_audit": 2
+   },
+   "0 Opus only, audit says wrong": {
+    "pool": 11,
+    "human_items": 6,
+    "humans_against_audit": 3
+   },
+   "0 both disagree, audit says right": {
+    "pool": 271,
+    "human_items": 37,
+    "humans_against_audit": 29
+   },
+   "0 both disagree, audit says wrong": {
+    "pool": 40,
+    "human_items": 19,
+    "humans_against_audit": 13
+   },
+   "1 jury dissents, rest": {
+    "pool": 972,
+    "human_items": 38,
+    "humans_against_audit": 2
+   },
+   "1 jury dissents, sure student (oversampled)": {
+    "pool": 101,
+    "human_items": 46,
+    "humans_against_audit": 3
+   },
+   "2 string key dissents": {
+    "pool": 602,
+    "human_items": 29,
+    "humans_against_audit": 0
+   },
+   "3 other graders dissent": {
+    "pool": 2169,
+    "human_items": 62,
+    "humans_against_audit": 0
+   },
+   "4 unanimous": {
+    "pool": 2214,
+    "human_items": 59,
+    "humans_against_audit": 0
+   }
+  },
+  "audit_wrong_given_disagree": [
+   0.6360076923076922,
+   0.5428571428571428,
+   0.7208791208791209
+  ],
+  "hidden_rate_jury_cell": [
+   0.06484063373718547,
+   0.016775396085740912,
+   0.14725069897483692
+  ],
+  "eta": [
+   0.05511400276370336,
+   0.04436895439889452,
+   0.06924612313833871
+  ],
+  "p_opus": [
+   0.032841777982496545,
+   0.02241670505143559,
+   0.04790803009365882
+  ],
+  "p_fable": [
+   0.03301589129433441,
+   0.022570244127130355,
+   0.04760479041916164
+  ],
+  "q_opus": [
+   0.24366632959748502,
+   0.11985710405916394,
+   0.40397041677207857
+  ],
+  "q_fable": [
+   0.27263603915730616,
+   0.14199300466038295,
+   0.4282770428129197
+  ],
+  "inflating": [
+   0.036558959005066796,
+   0.030861354214647627,
+   0.04099877168739442
+  ],
+  "hidden": [
+   0.010682327652387531,
+   0.0027637033625057578,
+   0.024259173959772763
+  ],
+  "co_measured": [
+   0.04775065254107169,
+   0.047750652541071706,
+   0.047750652541071706
+  ],
+  "co_true": [
+   0.021874021188392448,
+   0.012283126055581146,
+   0.03623522186396438
+  ],
+  "cov_measured": [
+   0.04429492713541842,
+   0.044294927135418424,
+   0.044294927135418424
+  ],
+  "cov_true": [
+   0.020754239787205638,
+   0.011738839697684791,
+   0.03400015155883888
+  ],
+  "share": [
+   0.5314533485119913,
+   0.23241432467213147,
+   0.7349845578976387
+  ],
+  "phi_measured": [
+   0.8005815186283658,
+   0.8005815186283655,
+   0.8005815186283655
+  ],
+  "phi_true": [
+   0.6426516864092031,
+   0.5151897517422439,
+   0.7548718383692472
+  ],
+  "err_measured_opus": [
+   0.060340856748042355,
+   0.060340856748042376,
+   0.060340856748042376
+  ],
+  "err_measured_fable": [
+   0.05727007523414707,
+   0.05727007523414709,
+   0.05727007523414709
+  ],
+  "P(share > 0)": 0.999,
+  "P(share > 0.5)": 0.645
+ },
+ "jury_dissent_contrast": {
+  "jury_dissents": [
+   5,
+   84
+  ],
+  "others": [
+   0,
+   150
+  ],
+  "fisher_p": 0.005512475311910359
+ },
+ "settled_agree3": 234,
+ "contradictions_agree3": 5
+}

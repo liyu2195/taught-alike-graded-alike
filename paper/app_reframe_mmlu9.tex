@@ -1,0 +1,34 @@
+
+\subsection{Whose mistake: counts, correlations and unanimity}
+\label{app:whose}
+
+A key counts as wrong here when MMLU-Redux's experts re-keyed it (\mWrongN{} questions) or when a published source shows it wrong (\VsrcWrong{} more; \cref{app:sources}). The experts audited every question; the crowd and source checks covered the questions on which all twelve frontier models agree against a key that the experts left unchanged. Groups of models are therefore compared by the experts' key, and the other two checks are added for the frontier models only. An answer without a letter is a miss. The twelve frontier models are \VaccOrigLo--\VaccOrigHi\% accurate by the original key and \VaccSrcLo--\VaccSrcHi\% by the fully corrected one. Intervals resample the 5{,}406 questions (1{,}000 resamples); \cref{tab:evidence} gives intervals that resample the models as well.
+
+\paragraph{Jointly missed questions.} For a pair of models we count the questions that both miss by the original key and the share of these on which the key is wrong (\cref{tab:whose}). For the frontier pairs, the column ``+ crowd'' adds to the experts' corrections the \VcrowdOv{} keys that the blind crowd check overturned, and ``+ sources'' adds instead the \VsrcWrong{} keys that sources show wrong; if the \VsrcOpenN{} open questions also had wrong keys, the frontier's share would be \VkeyFrontUpper\%. The last two columns give the share of the pairs' measured error covariance that correcting the keys removes (sums over pairs), with the experts' \mWrongN{} corrections and, for the frontier pairs, with all \VknownWrong{} known wrong keys (the question with no fully right option is void under the corrected key).
+
+\begin{table}[h]
+\caption{Questions that two models both miss by the original MMLU key: mean number per pair, share missed with the same answer and share on which the key is wrong (both means over pairs of each pair's share), and share of the pairs' error covariance that correcting the keys removes (\%; 95\% intervals over questions). The crowd and source checks cover only questions on which all twelve frontier models agree against the key, and are applied to the frontier pairs only.}
+\label{tab:whose}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\fitbox{\input{tab_whose10}}
+\end{table}
+
+\paragraph{Correlations by key, and what wrong keys force.} \Cref{tab:phi} gives the mean error correlation of two models by the original key and by the experts' key, and for the frontier pairs by the key with all \VknownWrong{} known wrong keys corrected. By the original key it rises with accuracy through all four groups. The experts' corrections lower it by 0.01 to 0.02 for the HELM groups, which still rise from \VAphiReduxHelmLow{} to \VAphiReduxHelmTop, and from \VphiOrig{} to \VphiRedux{} for the frontier pairs; correcting all known wrong keys lowers the frontier pairs' correlation to \VphiSrc{} \VphiSrcCi. The last two columns apply \cref{eq:forced}: let $F$ mark the questions with a wrong key, and let model $j$ have measured error rates $a_j$ on those questions and $x_j$ elsewhere; if two models err independently given $F$, their measured errors correlate as in \cref{eq:forced}. With the experts' keys, HELM models above 80\% accuracy are marked wrong on \VAerrFlawedReduxHelm\% of the questions with a wrong key and on \VAerrSoundReduxHelm\% of the others, frontier models on \VerrFlawedRedux\% and \VerrSoundRedux\%; the forced correlation is \VforcedReduxHelmTop{} for the mean HELM pair above 80\% and \VforcedRedux{} \VforcedReduxCi{} for the mean frontier pair, \VforcedShareRedux\% of its measured \VphiOrig. With all \VknownWrong{} known wrong keys, frontier models are marked wrong on \VerrFlawed\% and \VerrSound\%, and the forced correlation is \VforcedSrc{} \VforcedSrcCi, \VforcedShare\% \VforcedShareCi{} of the measured \VphiOrig.
+
+\begin{table}[h]
+\caption{Mean error correlation of two models on MMLU by the key that defines an error, and the correlation that wrong keys alone force on models that err independently given whether the key is wrong (\cref{eq:forced}), with the experts' keys and, for the frontier pairs, with the source-settled keys as well. 95\% intervals over questions.}
+\label{tab:phi}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\input{tab_phi10}
+\end{table}
+
+\paragraph{Unanimity as an audit.} For each question we take the largest number of frontier models that give one answer that is not the original key. All twelve do so on \VunanAll{} questions: \VunanRedux{} whose key MMLU-Redux changed (in \VunanReduxHit{} to the models' answer) and the \VunanLeft{} of \cref{tab:unanimous}. Every one of the \VunanSettled{} that are settled has a wrong key; counting the \VsrcOpenN{} open questions as keys not known to be wrong, as \cref{fig:keys}b and \cref{tab:unan} do, the key is known wrong on \VunanWrong{} of the \VunanAll{} (\VAunanKnownAll\%). Of the experts' \mWrongN{} corrections, which were made without looking at any model, unanimity of the twelve flags \VunanRedux{} (\VAunanReduxRecall\%). For $k$ below twelve the row of known wrong keys in \cref{tab:unan} is a lower bound, since keys that the experts left unchanged were checked against sources only where all twelve models agree.
+
+\begin{table}[h]
+\caption{Questions on which at least $k$ of the twelve frontier models give one answer that is not the original key, the share whose key MMLU-Redux's experts corrected, and the share whose key is known to be wrong, by the experts or by a published source (\%; 95\% intervals over questions). The \VsrcOpenN{} open questions count as keys not known to be wrong.}
+\label{tab:unan}
+\centering\small
+\input{tab_unan10}
+\end{table}

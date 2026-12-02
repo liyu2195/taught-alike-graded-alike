@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper."
+title: "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes"
+authors:
+  - family-names: Yue
+    given-names: Liang
+    affiliation: University of Colorado Boulder
+  - family-names: Vance
+    given-names: Eric A.
+    affiliation: University of Colorado Boulder
+date-released: 2026-11-25
+repository-code: "https://github.com/liyu2195/taught-alike-graded-alike"
+license: MIT

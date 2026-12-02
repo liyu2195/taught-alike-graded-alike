@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Two students that share & \makecell{SmolLM2-1.7B and\\OLMo-2-1B} & \makecell{SmolLM2-1.7B and\\SmolLM2-360M} & \makecell{SmolLM2-1.7B and\\Llama-3.1-8B} \\
+\midrule
+neither labels nor base & 0.34 [0.30, 0.42] & 0.35 [0.30, 0.43] & 0.31 [0.24, 0.42] \\
+their labels & 0.55 [0.48, 0.63] & 0.57 [0.50, 0.65] & 0.50 [0.40, 0.61] \\
+their base (on the first; on the second) & 0.46; 0.42 & 0.46; 0.46 & 0.46; 0.44 \\
+both (seeds on SmolLM2-1.7B) & \multicolumn{3}{c}{0.76 [0.72, 0.81]} \\
+\midrule
+Labels, across bases & $+0.21$ [0.15, 0.28] & $+0.22$ [0.17, 0.29] & $+0.19$ [0.12, 0.28] \\
+Labels, within SmolLM2-1.7B & \multicolumn{3}{c}{$+0.30$ [0.23, 0.37]} \\
+Base, other labels & $+0.12$ [0.10, 0.15] & $+0.11$ [0.09, 0.14] & $+0.15$ [0.09, 0.20] \\
+Base, same labels & $+0.21$ [0.18, 0.24] & $+0.19$ [0.16, 0.23] & $+0.26$ [0.16, 0.36] \\
+Labels and base together, beyond their sum & $+0.09$ [0.07, 0.12] & $+0.08$ [0.06, 0.11] & $+0.11$ [0.04, 0.19] \\
+\bottomrule
+\end{tabular}
