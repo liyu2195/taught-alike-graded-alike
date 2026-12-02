@@ -5,7 +5,7 @@ Code and data for the paper
 > **Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes**
 > Liang Yue and Eric A. Vance, University of Colorado Boulder, 2026.
 
-Repository: https://github.com/liyu2195/taught-alike-graded-alike
+Paper: https://arxiv.org/abs/2612.02380 · Repository: https://github.com/liyu2195/taught-alike-graded-alike
 
 When strong models agree, their shared errors and their rankings are read as facts about the models. The paper shows that they are
 made by three parties: the answer keys that grade the models, the teachers whose labels the models learn from, and the graders that
@@ -85,7 +85,7 @@ Code: MIT (`LICENSE`). Data that we produced: CC BY 4.0. Third-party data keep t
 @article{yue2026taught,
   title   = {Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes},
   author  = {Yue, Liang and Vance, Eric A.},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.02380},
   year    = {2026}
 }
 ```
